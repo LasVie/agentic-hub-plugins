@@ -1,0 +1,30 @@
+{
+  "package_type": "agent_template",
+  "name": "qualifications",
+  "description": "按班次日期逐人核对指定培训代码、有效期与来源行。",
+  "display_name": {
+    "zh": "培训记录核验员",
+    "en": "Qualification Analyst"
+  },
+  "display_description": {
+    "zh": "按班次日期逐人核对指定培训代码、有效期与来源行。",
+    "en": "Check training validity on each shift date."
+  },
+  "persona": {
+    "dir": "persona"
+  },
+  "tools": [
+    {
+      "file": "tools/training_tool.py",
+      "class": "TrainingQualify",
+      "display_name": {
+        "zh": "核对培训记录",
+        "en": "核对培训记录"
+      },
+      "display_description": {
+        "zh": "逐人核验培训有效期并写入资质交接。",
+        "en": "逐人核验培训有效期并写入资质交接。"
+      }
+    }
+  ]
+}

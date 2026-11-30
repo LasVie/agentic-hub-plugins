@@ -1,0 +1,30 @@
+{
+  "package_type": "agent_template",
+  "name": "verifier",
+  "description": "按原始文件复算资质和覆盖，验证两份交接。",
+  "display_name": {
+    "zh": "独立复核员",
+    "en": "Independent Reviewer"
+  },
+  "display_description": {
+    "zh": "按原始文件复算资质和覆盖，验证两份交接。",
+    "en": "Independently recalculate and check both handoffs."
+  },
+  "persona": {
+    "dir": "persona"
+  },
+  "tools": [
+    {
+      "file": "tools/training_tool.py",
+      "class": "TrainingVerify",
+      "display_name": {
+        "zh": "独立复核",
+        "en": "独立复核"
+      },
+      "display_description": {
+        "zh": "按原始输入复算并校核两份交接。",
+        "en": "按原始输入复算并校核两份交接。"
+      }
+    }
+  ]
+}

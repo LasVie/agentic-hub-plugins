@@ -1,0 +1,38 @@
+{
+  "name": "training-qualification-coverage-team",
+  "version": "1.0.0",
+  "type": "agent-group",
+  "official_cli_version": "0.0.1",
+  "official_cli_ref": "c8ee4ef44be0453470114aa5a19f4e1017462907",
+  "archives": {
+    "wrapper": {
+      "path": "release/1.0.0/training-qualification-coverage-team-1.0.0-agent-group.zip",
+      "sha256": "48dda21a36c47bbd5882c79aeb8fe3fe351cf79f727d048f85cfca011482d2af"
+    },
+    "native": {
+      "path": "test-packages/history/training-qualification-coverage-team-1.0.0-native.zip",
+      "sha256": "07e87c744c052ef29f5c934d913de6d231c95bdc637a0cea453a8408cfe22da2"
+    }
+  },
+  "payload_sha256": {
+    "agents/coverage/manifest.json": "1ca882dafa26abdb8ba0ce5661ca5dae8a85c0bfef1ce7e186d419d9bbdefdb4",
+    "agents/coverage/persona/coverage.md": "27b29879106084958a152c9c775d0c88ca59e5fdeacb33cd17820616b3bf5d13",
+    "agents/leader/AGENT.md": "f1851bd98fb5f9bdb9ecfe8fb548b7d29eb6a435a216ba937ca2b83e9b3fca7c",
+    "agents/leader/manifest.json": "f871ae1a0fd17a4c75d241c2343e0ba13004fd2a781ce56abe6497101ef5a08c",
+    "agents/leader/persona/leader.md": "f932725bc896bc27cb6775f902713710599f01ec4e93b309549209b2e2514ef7",
+    "agents/qualifications/manifest.json": "ac14ecdcad8a7bc34c33ad573df528955b9b47bc84089570e40e832820833fa9",
+    "agents/qualifications/persona/qualifications.md": "7cc78cfa3768196351dd7aaafc776837fac482cd60636f26907d3819b1be8f1e",
+    "agents/verifier/manifest.json": "a60fc99f9ff6648295024a43b8274b9510caa716b972f4ee19325541809a38dc",
+    "agents/verifier/persona/verifier.md": "5fdce3c1dd2c9fa85d09a3e76af36e3969924d221a02c3a6deb37a29870de551",
+    "examples/credentials.csv": "55b1aed3884d5da2ed21c49aebeda42497ed4923f17b2703e270f6d764b4c79f",
+    "examples/roster.csv": "d0e93668559d2ae89fa444490c2690397d1fb7e01d342d2b893c4b465f0a89d2",
+    "examples/shifts.csv": "a1b24a198c454162c0d87a322605d5fe09f9a903b4e9a8dd032a8b9ca13f0415",
+    "manifest.json": "b07d255a526f915c1f16de9f5b50ac0c3055d1f25d4dab777595b1067a07db32",
+    "README.md": "a4f2b0c1eeb770f28a6f6c279ba1461793bb948bafe7be398b68c506d136292f",
+    "scripts/review.py": "6909253e51744506d7aae26786953feec859145bf5d512a1ed58f61c2ee62e93",
+    "skills/coverage-protocol/SKILL.md": "02f91d7ac256ef3eedaa1a605375ae58c774068cc460fe4797f9609ec3529a8e"
+  },
+  "source_review_sha256": "c40b0daa44faf176fd7a8747702af0b9469788826dc7c429d68c4ef938671512",
+  "test_report_path": "release/1.0.0/TEST_REPORT-at-build.md",
+  "test_report_sha256": "72a1a70238b9c017dcccc27f1cbd0c4a6b84a77b6ca58fb7c95581a50bb658e3"
+}

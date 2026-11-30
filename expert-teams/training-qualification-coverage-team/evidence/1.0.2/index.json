@@ -1,0 +1,23 @@
+{
+  "task_id": "AH-20261127-training-qualification-coverage-team",
+  "asset_version": "1.0.2",
+  "native_zip_sha256": "b4ecdda3f6f20866346bb893d7c597644f6852b28cda34cd40fcf0178da9db74",
+  "originals": [
+    {
+      "original_filename": "jiuwenswarm-share-20261127-161040.png",
+      "path": "originals/jiuwenswarm-share-20261127-161040.png",
+      "description": "Case 1: Chinese staffing report and handoff summary; independent sequencing verified from actual host events",
+      "sha256": "3a7bf7bfd0edb7f5a212d4a764ca95199e31d45417a272e5e4202a38042c1e76",
+      "bytes": 1184395,
+      "dimensions": [2250, 8187]
+    },
+    {
+      "original_filename": "jiuwenswarm-share-20261127-162130.png",
+      "path": "originals/jiuwenswarm-share-20261127-162130.png",
+      "description": "Case 2 repeat: readable Chinese duplicate-roster rejection, with no tasks or output",
+      "sha256": "d7776d2b9deb0335f3d2771751efe3ee0baff51e530621510ecfa4bd3d5bf246",
+      "bytes": 592557,
+      "dimensions": [2250, 4158]
+    }
+  ]
+}

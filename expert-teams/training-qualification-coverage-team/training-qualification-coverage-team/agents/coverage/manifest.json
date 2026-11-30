@@ -1,0 +1,30 @@
+{
+  "package_type": "agent_template",
+  "name": "coverage",
+  "description": "从资质交接汇总名单、合格人数和班次缺口。",
+  "display_name": {
+    "zh": "班次覆盖分析员",
+    "en": "Coverage Analyst"
+  },
+  "display_description": {
+    "zh": "从资质交接汇总名单、合格人数和班次缺口。",
+    "en": "Compute shift-level coverage from the qualification handoff."
+  },
+  "persona": {
+    "dir": "persona"
+  },
+  "tools": [
+    {
+      "file": "tools/training_tool.py",
+      "class": "TrainingCoverage",
+      "display_name": {
+        "zh": "核对班次覆盖",
+        "en": "核对班次覆盖"
+      },
+      "display_description": {
+        "zh": "验证资质交接并汇总班次人数缺口。",
+        "en": "验证资质交接并汇总班次人数缺口。"
+      }
+    }
+  ]
+}
