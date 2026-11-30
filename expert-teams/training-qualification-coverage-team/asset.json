@@ -1,0 +1,13 @@
+{
+  "name": "training-qualification-coverage-team",
+  "version": "1.0.5",
+  "type": "agent-group",
+  "display_name": "岗位培训资质核验专家团",
+  "description": "核对班次要求、排班名单和培训记录，复核资质有效期及合格人数缺口，交付中文报告。",
+  "publisher": "Nguyen Trung Dung",
+  "category": "productivity",
+  "tags": ["岗位培训", "班次覆盖", "资质核验"],
+  "members": ["leader", "qualifications", "coverage", "verifier"],
+  "candidate_id": null,
+  "task_id": "AH-20261127-training-qualification-coverage-team"
+}

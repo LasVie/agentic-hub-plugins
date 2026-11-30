@@ -1,0 +1,7 @@
+{
+  "mode": "native",
+  "permission_status": "not_applicable",
+  "upstreams": [],
+  "license_evidence": [],
+  "notes": "Independently implemented from user-selected requirements. No third-party runtime materials are redistributed; the Hub CLI is a packaging tool only."
+}

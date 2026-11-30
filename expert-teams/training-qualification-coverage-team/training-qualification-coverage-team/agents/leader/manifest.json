@@ -1,0 +1,42 @@
+{
+  "package_type": "agent_template",
+  "name": "leader",
+  "description": "主持预检、分段交接、异常收尾与报告交付。",
+  "display_name": {
+    "zh": "核验负责人",
+    "en": "Review Lead"
+  },
+  "display_description": {
+    "zh": "主持预检、分段交接、异常收尾与报告交付。",
+    "en": "Coordinate validation, handoffs and delivery."
+  },
+  "persona": {
+    "dir": "persona"
+  },
+  "tools": [
+    {
+      "file": "tools/training_tool.py",
+      "class": "TrainingPreflight",
+      "display_name": {
+        "zh": "输入预检",
+        "en": "输入预检"
+      },
+      "display_description": {
+        "zh": "检查输入和空输出目录，不写入文件。",
+        "en": "检查输入和空输出目录，不写入文件。"
+      }
+    },
+    {
+      "file": "tools/training_tool.py",
+      "class": "TrainingPublish",
+      "display_name": {
+        "zh": "发布核验报告",
+        "en": "发布核验报告"
+      },
+      "display_description": {
+        "zh": "校验复核产物后生成中文报告。",
+        "en": "校验复核产物后生成中文报告。"
+      }
+    }
+  ]
+}

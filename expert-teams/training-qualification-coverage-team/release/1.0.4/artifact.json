@@ -1,0 +1,42 @@
+{
+  "name": "training-qualification-coverage-team",
+  "version": "1.0.4",
+  "type": "agent-group",
+  "official_cli_version": "0.0.1",
+  "official_cli_ref": "c8ee4ef44be0453470114aa5a19f4e1017462907",
+  "archives": {
+    "wrapper": {
+      "path": "release/1.0.4/training-qualification-coverage-team-1.0.4-agent-group.zip",
+      "sha256": "c127a5ab5a8798a91700a915c0bb5aec4a81f5431e2c40aefdacf1733b5dfad5"
+    },
+    "native": {
+      "path": "test-packages/history/training-qualification-coverage-team-1.0.4-native.zip",
+      "sha256": "25ac2e5531a8fbeb3f1594048c7c9b0becd266e24fd8683d1b72dbd10becd21b"
+    }
+  },
+  "payload_sha256": {
+    "agents/coverage/manifest.json": "e96c0fec9e26b5cfc24a78a1a272ddb7c480889532a886347f96ccc629245c4d",
+    "agents/coverage/persona/coverage.md": "9eade07adbc06261213159afbe3a73790ea1b46db18128138891cead47964690",
+    "agents/coverage/tools/training_tool.py": "207114a5bb537edda03ad981624633a87a3802d67696c2286205f18ecb0bec61",
+    "agents/leader/AGENT.md": "c785ef277f12c186f06c6a04311754d1c0228684f41400a4b3eb39bdba5ebd00",
+    "agents/leader/manifest.json": "9b534f36344409f89c519a6cdb60e126493fac4710dcd2cc09fe9884a617627b",
+    "agents/leader/persona/leader.md": "f932725bc896bc27cb6775f902713710599f01ec4e93b309549209b2e2514ef7",
+    "agents/leader/tools/training_tool.py": "77e4f04adc0b2bb8075b92b5387e56500aebdf29ddfcb352e019099d22d0ec0c",
+    "agents/qualifications/manifest.json": "865b4ae6437c38b17a8485fa8346edac69f855e1d1c648449a8be71a18a925c6",
+    "agents/qualifications/persona/qualifications.md": "c4ff5c60843bb980d694a3d205b19d054503b28fee36b238e0105e4df7470122",
+    "agents/qualifications/tools/training_tool.py": "ffb94bbbe75e65511830d69cc2114d4abb3e179a2e694ee2f73991894fdbe8be",
+    "agents/verifier/manifest.json": "4840795dd0f2fae2318b5bbf65809690300377fabf83d45c2b81a31360770ab5",
+    "agents/verifier/persona/verifier.md": "56d0e2031263702b6398128a78ad44020ef22258be364e3dc6ef793bf205e851",
+    "agents/verifier/tools/training_tool.py": "497177a2599e52cd94136294f8da328a56072a4b7dc564d2c189d6ae1ab89730",
+    "examples/credentials.csv": "55b1aed3884d5da2ed21c49aebeda42497ed4923f17b2703e270f6d764b4c79f",
+    "examples/roster.csv": "d0e93668559d2ae89fa444490c2690397d1fb7e01d342d2b893c4b465f0a89d2",
+    "examples/shifts.csv": "a1b24a198c454162c0d87a322605d5fe09f9a903b4e9a8dd032a8b9ca13f0415",
+    "manifest.json": "9a0f2c0d869fe2d2164207bc5c9325769e8299f75e97d0732038b92f2942f102",
+    "README.md": "843aa53a92e14ba64039e5861ea04b4c830204c720c555385a6263e03ed9533c",
+    "scripts/review.py": "62c484103b00da6bd697abda3da1a0624667232cfab453fa655229e1343a9a73",
+    "scripts/review_tools.py": "91dc875d5a4c4cbe7c6a673b6cdf495ca9bb59ccff9d2d5b86d3cb32bd301efe",
+    "skills/coverage-protocol/SKILL.md": "570ea8aec222e311e7c0140fc5723eedc3fca02630790f3a0edbdc30e203d2bc"
+  },
+  "source_review_sha256": "86f797b08db336299c82d75032c92d5fffd8d2b39fb3786a25725719e50a3e6a",
+  "test_report_sha256": "456fd89a9ef021ad9882951894de38e955c4f74d3288da2862e5eac1a271adef"
+}

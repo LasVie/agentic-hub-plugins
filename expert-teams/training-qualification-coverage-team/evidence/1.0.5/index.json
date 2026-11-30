@@ -1,0 +1,29 @@
+{
+  "task_id": "AH-20261127-training-qualification-coverage-team",
+  "asset_version": "1.0.5",
+  "native_zip_sha256": "dcd54690a198dd310ba7174806171666284bc6e17dd693e08e4c39612d90e6ff",
+  "originals": [
+    {
+      "original_filename": "jiuwenswarm-share-20261130-095604 (1).png",
+      "path": "originals/jiuwenswarm-share-20261130-095604 (1).png",
+      "description": "Case 1: complete Chinese qualification and coverage report; exact task sequencing and native stage calls independently verified from the matching scoped WorkSwarm runtime events",
+      "sha256": "a0e2a9296e1a61ae638850a4e22053574e2324dd5b1264cb33ca0a6098d56521",
+      "bytes": 2632716,
+      "dimensions": [
+        2250,
+        17445
+      ]
+    },
+    {
+      "original_filename": "jiuwenswarm-share-20261130-095604.png",
+      "path": "originals/jiuwenswarm-share-20261130-095604.png",
+      "description": "Case 2: readable Chinese duplicate-roster rejection at row 8; matching scoped runtime events contain one preflight and zero task events",
+      "sha256": "e578856d9e498bcdd9b586efe5821072b5df09ad5f466ad5147bf18f516654c8",
+      "bytes": 430797,
+      "dimensions": [
+        2250,
+        3420
+      ]
+    }
+  ]
+}
