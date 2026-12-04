@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "输入齐备性与一个数值复算结果",
+  "type": "object",
+  "properties": {
+    "所需文件": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "已核验内容": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "基准": {
+      "type": "number"
+    },
+    "实测": {
+      "type": "number"
+    },
+    "绝对容差": {
+      "type": "number",
+      "minimum": 0
+    }
+  },
+  "required": [
+    "所需文件",
+    "已核验内容",
+    "基准",
+    "实测",
+    "绝对容差"
+  ],
+  "additionalProperties": false
+}

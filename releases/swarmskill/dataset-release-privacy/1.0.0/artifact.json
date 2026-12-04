@@ -1,0 +1,31 @@
+{
+  "name": "dataset-release-privacy",
+  "type": "swarmskill",
+  "display_name": "公开数据匿名化与可用性复核团队",
+  "version": "1.0.0",
+  "zip": "dataset-release-privacy-1.0.0.zip",
+  "sha256": "7f62c9245767479b10decb14b3ba459f6083703df6e5e80fca5601285a5d4ec8",
+  "payload_sha256": {
+    "bind.md": "b141ee58d710a2bb8753e634190545b0e96bfadb5856096400d3726c5033e692",
+    "dependencies.yaml": "e64510391c3bab9c4ea1e3d0ef98572a072e7942e1d5efe293676f0ec8b5de14",
+    "references/input.schema.json": "a5ff0cde448bf037b8a83051bbf94806a58f56308afaa8262667e54e2661851a",
+    "references/source.md": "8259ca2f39ecacf11ff14ccf1dd1d93e47f7b6f649a9b83680e2f9052ff3be42",
+    "references/check.md": "b3aba87a969d67e95233befc4c650c415ca4d57f8b80cd5b43fda822854d55ee",
+    "workflow.md": "23df70622e66218333540b04c7c564717f8e9ee22f02aa25f7d463b8beb1f77f",
+    "roles/transform.md": "573cd6fbbba9c9fb55faf6250bc188d8fc7572f8c1360dab7e9652d11f8f06ea",
+    "roles/risk.md": "fb7491bab228b6e1fefd9a96fc0cec938ef4f99ffe68dde3752fab7bdc1cbccf",
+    "roles/utility.md": "478cdc3326353e6e1830f5171d1c3a19494081bde27a6f47efa2e14beeaa5b90",
+    "skill_display.md": "9d3bd95dd7f1065c0b53be908ae6dc7aa87dd464b085c719111c992056218746",
+    "examples/case-a.json": "ce42f6f9102a7df46f52f6ef4fa39b090b0b807cfdb6178f71b2eb9257f345f0",
+    "examples/case-b.json": "f0a5c50b5ea17ec6b42bc638cacbf5423ecbdd2e87c417c5fb24ddece82298e9",
+    "examples/walkthrough.md": "367b0f9df79c2723571ab9f5f4016f309c1e41530ef0d07a5188f3c6b44ea741",
+    "scripts/check.py": "cff4f57e52610eef79de948b9f24793b5be33641770c3f882b4eebcd1ffc894c",
+    "SKILL.md": "4dbe526b6524af355ddbf67661e288ab9fd18ec59882c97ad37925a63952bb48"
+  },
+  "market_icon_sha256": "4a9f89eb6f0748ace757694feecb9d19b07e1c2ae7c0388154f08914726a9e6b",
+  "source_path": "skills/dataset-release-privacy",
+  "hub_asset_id": "cabed80d10c04c6b8f31b741a702d9cc",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/cabed80d10c04c6b8f31b741a702d9cc",
+  "hub_publisher": "LasVie",
+  "origin": "Original complete archive fetched from Agentic Hub and verified against its official download SHA-256."
+}

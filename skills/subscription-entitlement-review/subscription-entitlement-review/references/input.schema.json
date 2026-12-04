@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "时间区间内权益开关核对",
+  "type": "object",
+  "properties": {
+    "生效": {
+      "type": "string",
+      "minLength": 1
+    },
+    "失效": {
+      "type": "string",
+      "minLength": 1
+    },
+    "检查时间": {
+      "type": "string",
+      "minLength": 1
+    },
+    "即时撤销": {
+      "type": "boolean"
+    },
+    "实际可用": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "生效",
+    "失效",
+    "检查时间",
+    "即时撤销",
+    "实际可用"
+  ],
+  "additionalProperties": false
+}

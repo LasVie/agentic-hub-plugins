@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "同币种归属对账差额",
+  "type": "object",
+  "properties": {
+    "账单总额": {
+      "type": "number"
+    },
+    "归属及未归属金额": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      }
+    }
+  },
+  "required": [
+    "账单总额",
+    "归属及未归属金额"
+  ],
+  "additionalProperties": false
+}

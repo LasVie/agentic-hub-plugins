@@ -1,0 +1,11 @@
+name: private-gpx-share
+version: 1.0.0
+display_name: GPX 轨迹隐私裁剪
+description: 分享运动轨迹前，在本地移除指定隐私圆内的点并切断可能穿过该区的连接，导出精简的 GPX。
+runtime:
+  type: skill
+metadata:
+  author: LasVie
+  tags:
+    - 运动轨迹
+    - 隐私

@@ -1,0 +1,31 @@
+{
+  "name": "print-pdf-preflight",
+  "type": "swarmskill",
+  "display_name": "印刷 PDF 交厂预检团队",
+  "version": "1.0.0",
+  "zip": "print-pdf-preflight-1.0.0.zip",
+  "sha256": "37105604db256fac298ff5e0fa62ecd17d2d4cbf492a9e923365a1381d3b7e8a",
+  "payload_sha256": {
+    "bind.md": "fe25e21e9405585a5829a55473d5711b855c48e2d53f160c538dc6af7507f081",
+    "dependencies.yaml": "e64510391c3bab9c4ea1e3d0ef98572a072e7942e1d5efe293676f0ec8b5de14",
+    "references/input.schema.json": "bfc866a37fc2153ea8892afd76e9412f9dd9288eb46eaf9b30405b857944355f",
+    "references/source.md": "5e58ef895bb4238837cc72e2a31073b4b8135c03e9db908d2823ace3590f55cf",
+    "references/check.md": "2d7151b1d5ab0f4a1387c0d32318421c01e69d73cf74502ebc127f87b24ac8fe",
+    "workflow.md": "6b0cfd3da8cec3d3f36df576ee3bf39a90f9040d79458741dd4cf290fa5cb22d",
+    "roles/preflight.md": "4eff727de59e352a5d08b1a5c77c36183ab21b555b5ecc3f4fe2ed11c1e2542b",
+    "roles/release.md": "c7cfc7da9e687d3afff203d736fa85eec8c3677b711cce95159025b554f1d5d2",
+    "roles/job.md": "84a86f86f34a085db9c99edb465fb47bc8c5fcf59254236f7f1dfc06803af868",
+    "skill_display.md": "fc297974023c7cba4dc51c401d9d2597a7847885425c1e5635e768f165ee54de",
+    "examples/case-a.json": "e2ca00a81165a9f46a42bd66c3feeefb8973065d57e5d41ae6889d72a604108d",
+    "examples/case-b.json": "702331f16a8e9ed1a720a554e36f0c1479ec65b7c0ddfbeb1e0a91955185217c",
+    "examples/walkthrough.md": "5de6e88483d355b6784e8192bba11317bf254db070d44e58b5675d4e935d24b9",
+    "scripts/check.py": "0661af9833002138c0913f4526c5d32f703646f5c133241f5f444aee7d69a59b",
+    "SKILL.md": "adc2704f1f63a359decd40e67cbf46727b6d4cb35699c0ece8506903511bce0e"
+  },
+  "market_icon_sha256": "7baf515c56cdd2d0b4a586c67c10e334eb86662e8b4f255e52852f1e9e8d4a51",
+  "source_path": "skills/print-pdf-preflight",
+  "hub_asset_id": "c7b8aac94d6f4f9895bf1b6e2f4849e0",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/c7b8aac94d6f4f9895bf1b6e2f4849e0",
+  "hub_publisher": "LasVie",
+  "origin": "Original complete archive fetched from Agentic Hub and verified against its official download SHA-256."
+}

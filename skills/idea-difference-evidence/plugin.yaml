@@ -1,0 +1,11 @@
+name: idea-difference-evidence
+version: 1.0.0
+display_name: 创意查新与差异论证团队
+description: 将创意拆成功能要素，检索不同命名下的近邻方案，形成带日期的证据对照与差异论证。
+runtime:
+  type: skill
+metadata:
+  author: LasVie
+  tags:
+    - 查新
+    - 证据检索

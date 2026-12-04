@@ -1,0 +1,7 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:林青
+N:林;青;;;
+UID:example-contact-01
+EMAIL:lin@example.org
+END:VCARD

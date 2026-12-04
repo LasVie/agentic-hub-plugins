@@ -1,0 +1,23 @@
+{
+  "name": "furniture-delivery-fit-advisor",
+  "type": "agent-template",
+  "display_name": "大件家具入户测量顾问",
+  "version": "1.0.0",
+  "zip": "furniture-delivery-fit-advisor-1.0.0.zip",
+  "sha256": "18ca1420b14ffb6aa6a02ecb8e6af2661853148a9f520f493486fdd59ec0802a",
+  "payload_sha256": {
+    "README.md": "a2f19c2d44184f718d587805c72bf4bb7997aa80013c22a172a8540b265c8c02",
+    "assets/icon.png": "81dfca4390e3212b1a9e562cfee701c8735119ce2a32d47a0550acdfed0d2592",
+    "examples/case-1.json": "3b262cb3ed9edac01b6bb674b2d8cac3856b59ab34f27642fd0ec4f82a03da97",
+    "examples/case-2.json": "5b8f0ccdf3adf74c0d7716982539f79b063078686e0f37a7899044ff1bcef1c3",
+    "manifest.json": "aec2f31933c7ce8456861aeec5b727ab399b2d7c47f4c878265b2db2703f0e2c",
+    "persona/persona.md": "27642c07830dceb1c0b8677d461509c80cdf603e8b00543f154fece0b7b937ad",
+    "tools/route.py": "63aa67aaf222f22036d9743e4522bd49b11843aa76af3ff9eb6308247f270f3e"
+  },
+  "market_icon_sha256": "81dfca4390e3212b1a9e562cfee701c8735119ce2a32d47a0550acdfed0d2592",
+  "source_path": "experts/furniture-delivery-fit-advisor",
+  "hub_asset_id": "bf2bd4255bc84151812d44cb97232ded",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/bf2bd4255bc84151812d44cb97232ded",
+  "hub_publisher": "LasVie",
+  "origin": "Original complete archive fetched from Agentic Hub and verified against its official download SHA-256."
+}

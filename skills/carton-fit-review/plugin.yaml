@@ -1,0 +1,11 @@
+name: carton-fit-review
+version: 1.0.0
+display_name: 订单装箱与箱型复核团队
+description: 根据货物尺寸、允许朝向、内箱尺寸与限重，给出可复核的分箱清单与装入顺序。
+runtime:
+  type: skill
+metadata:
+  author: LasVie
+  tags:
+    - 装箱
+    - 物流

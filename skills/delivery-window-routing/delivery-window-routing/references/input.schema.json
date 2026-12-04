@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "一条已排路线的逐站时窗回算",
+  "type": "object",
+  "properties": {
+    "发车分钟": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "各站": {
+      "type": "array",
+      "items": {
+        "type": "array",
+        "minItems": 4,
+        "maxItems": 4,
+        "prefixItems": [
+          {
+            "type": "integer",
+            "minimum": 0
+          },
+          {
+            "type": "integer",
+            "minimum": 0
+          },
+          {
+            "type": "integer",
+            "minimum": 0
+          },
+          {
+            "type": "integer",
+            "minimum": 0
+          }
+        ],
+        "items": false
+      }
+    }
+  },
+  "required": [
+    "发车分钟",
+    "各站"
+  ],
+  "additionalProperties": false
+}

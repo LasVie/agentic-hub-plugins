@@ -1,0 +1,11 @@
+name: bim-change-impact
+version: 1.0.0
+display_name: 建筑模型变更影响核查团队
+description: 对比两版 IFC 模型或导出清单，将对象变化关联到楼层、空间、出图和待核工程量。
+runtime:
+  type: skill
+metadata:
+  author: LasVie
+  tags:
+    - BIM
+    - 工程协同

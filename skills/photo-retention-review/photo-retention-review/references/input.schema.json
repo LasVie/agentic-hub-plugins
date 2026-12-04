@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "逐字节副本与近似版本分流",
+  "type": "object",
+  "properties": {
+    "文件甲摘要": {
+      "type": "string",
+      "pattern": "^[0-9a-fA-F]{64}$"
+    },
+    "文件乙摘要": {
+      "type": "string",
+      "pattern": "^[0-9a-fA-F]{64}$"
+    },
+    "画面相似": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "文件甲摘要",
+    "文件乙摘要",
+    "画面相似"
+  ],
+  "additionalProperties": false
+}

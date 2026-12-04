@@ -1,0 +1,11 @@
+name: lms-courseware-acceptance
+version: 1.0.0
+display_name: 在线课件上 LMS 前验收团队
+description: 对照课件清单和 LMS 运行记录，检验启动、学习进度、测验成绩及中断续学的一致性。
+runtime:
+  type: skill
+metadata:
+  author: LasVie
+  tags:
+    - 在线学习
+    - 课件

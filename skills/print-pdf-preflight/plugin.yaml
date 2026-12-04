@@ -1,0 +1,11 @@
+name: print-pdf-preflight
+version: 1.0.0
+display_name: 印刷 PDF 交厂预检团队
+description: 对照印厂工单复查页面框、出血、颜色、图像和字体，生成逐页问题及交厂条件。
+runtime:
+  type: skill
+metadata:
+  author: LasVie
+  tags:
+    - 印刷
+    - PDF

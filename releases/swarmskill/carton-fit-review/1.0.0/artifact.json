@@ -1,0 +1,31 @@
+{
+  "name": "carton-fit-review",
+  "type": "swarmskill",
+  "display_name": "订单装箱与箱型复核团队",
+  "version": "1.0.0",
+  "zip": "carton-fit-review-1.0.0.zip",
+  "sha256": "65a7bd35da15e6624c05528017f3bd1cbda00d8fb88d42411b729a85ec3993fe",
+  "payload_sha256": {
+    "bind.md": "9682fecf0ce7d18823c16e693b95bba1bebf39def3d0775f6c92513bd2b81d9a",
+    "dependencies.yaml": "e64510391c3bab9c4ea1e3d0ef98572a072e7942e1d5efe293676f0ec8b5de14",
+    "references/input.schema.json": "f9f1389cb15402a20a28ab70fb8419f23935fa37af76d712209b2f89e4ee84d6",
+    "references/source.md": "f9423a9496494fffe275dde9f55447efd06650131729b5fc8b8f19500be384b6",
+    "references/check.md": "354d1ede1d6ab52807361535f90f94648c3fc2528a11892141faaf5f6e2af9c0",
+    "workflow.md": "6b81a7756774c6816303817bf00d2b2eabe92175460bebec8e2dd0e13569ee3b",
+    "roles/geometry.md": "618a0965beaf1f393dc920573bb02e11dc53823e18660b144b58f993d814e829",
+    "roles/normalizer.md": "32866a751d8f4b0510faf3c5444bba9b591f44eaebf02aafe25de6088fad448c",
+    "roles/packer.md": "60ca9ca474b84f86cfc5ecd55143db147a128ed4339c24bd7d6f2139d6ed4122",
+    "skill_display.md": "8c9421da8515fd68d76b626a6aa234fc18ae734622ac8fb4fca846f9d0e9234d",
+    "examples/case-a.json": "b6f22d37632dc18c3d034ca20394d5febdbe11adb951244647ef4644d73ed9de",
+    "examples/case-b.json": "fe4cf8cfcddbe8e6a4a8be28792db4eb1d1aadf608bad110a00258c98c4d133c",
+    "examples/walkthrough.md": "92c8cf420cb5e5b7f3ca480e306f75722bebc7042a85d3cdb1250394edc266c0",
+    "scripts/check.py": "8ea6962c1fae43a81139c6e435bb95ba193b452efbeac7c60e2b1cf5315bb99d",
+    "SKILL.md": "e3b9eeeead2f43fc4c12113eb018d4eb1cf3254ce509af5b24a649ed3283e080"
+  },
+  "market_icon_sha256": "3c2e4a5afc7c5c4e0507b5d54b0e3e8ff83ece2f39f3c80ccbe2e70791f0f840",
+  "source_path": "skills/carton-fit-review",
+  "hub_asset_id": "91e2df10acf44942a7f8fc6ff3b22480",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/91e2df10acf44942a7f8fc6ff3b22480",
+  "hub_publisher": "LasVie",
+  "origin": "Original complete archive fetched from Agentic Hub and verified against its official download SHA-256."
+}

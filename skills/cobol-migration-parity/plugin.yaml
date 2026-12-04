@@ -1,0 +1,11 @@
+name: cobol-migration-parity
+version: 1.0.0
+display_name: 遗留 COBOL 业务迁移验收团队
+description: 将旧程序的字段与批处理规则映射到新系统，通过金样本和金额对账定位迁移偏差。
+runtime:
+  type: skill
+metadata:
+  author: LasVie
+  tags:
+    - COBOL
+    - 迁移

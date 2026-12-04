@@ -1,0 +1,11 @@
+name: editable-conference-poster
+version: 1.0.0
+display_name: 论文转可编辑会议海报团队
+description: 把论文中的研究问题、证据图和结论编排为可编辑会议海报，核对版面尺寸、来源与可编辑对象。
+runtime:
+  type: skill
+metadata:
+  author: LasVie
+  tags:
+    - 会议海报
+    - 科研传播

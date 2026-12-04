@@ -1,0 +1,31 @@
+{
+  "name": "measurement-uncertainty-review",
+  "type": "swarmskill",
+  "display_name": "实验测量不确定度复核团队",
+  "version": "1.0.0",
+  "zip": "measurement-uncertainty-review-1.0.0.zip",
+  "sha256": "6e1257f268651c639581abaf4c74d0527dd1e7358baf69cdb425fef0d9ce7dc8",
+  "payload_sha256": {
+    "bind.md": "281eb275ea23551bf2d27aa4526a3843add1fdc464ac108ef084825d33a281aa",
+    "dependencies.yaml": "e64510391c3bab9c4ea1e3d0ef98572a072e7942e1d5efe293676f0ec8b5de14",
+    "references/input.schema.json": "8b8382d38878591eb5de57712d3a5da77128211a3d037aa16589af7c3a15da4c",
+    "references/source.md": "9036a541d91181dab65bf490502257b86a8f040be5b959182cb93c24f1c3f0b0",
+    "references/check.md": "673540fe01cffb9e5192989168d09f2d95329ffed4677e4299ceac8eb795b7c5",
+    "workflow.md": "182d8f7fa87e201e5a370e6b484a3db6843545c32f972c955517cb66f9337c36",
+    "roles/propagate.md": "25dfd8045832bcb39e63776cefa9de6f7d9714f12619c5c4cf5c752616713edb",
+    "roles/budget.md": "8d8682322cca2dd25cae5b3a1311e7b2db9437d9573c72dc691b417aba813145",
+    "roles/metrology.md": "d09461734eca967d973535f05ee7500ae5c6fe3909a561d38a7336e3cedfc9a7",
+    "skill_display.md": "a9ce68b861814ddaf024cb125603e5cfdf59aa69dc2a46992b02fbc8a730f3bc",
+    "examples/case-a.json": "9dc064ffe98e4e879d6d4ed896e7723471954d1565e77ad3fe96a3ebdac37b32",
+    "examples/case-b.json": "3312992f9c7345bf544bd0948330b0626639681e963d5c66421046409ed98fd6",
+    "examples/walkthrough.md": "2321ac2760711b43300bb2af3e7d6e8b84fe2e3b714673064e844a9bcbda0d7b",
+    "scripts/check.py": "7b005c6accfb54b9f29b7859afc22e31a581112b3269f44dc3803e9009b3bce8",
+    "SKILL.md": "5e155c2ea83a5dcd7691313ed3b75c7f4ea583054d381b0a323cc14b70f75fb9"
+  },
+  "market_icon_sha256": "bf82e48ac318aaa982dc4b651c4723070cff9470c47baa744ac8dcbd0087ec35",
+  "source_path": "skills/measurement-uncertainty-review",
+  "hub_asset_id": "6a7e70a8b4454731802a0bb36ee5bc75",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/6a7e70a8b4454731802a0bb36ee5bc75",
+  "hub_publisher": "LasVie",
+  "origin": "Original complete archive fetched from Agentic Hub and verified against its official download SHA-256."
+}

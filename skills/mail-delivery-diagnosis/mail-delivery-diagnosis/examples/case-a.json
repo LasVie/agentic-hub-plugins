@@ -1,0 +1,6 @@
+{
+  "SPF通过": true,
+  "SPF对齐": false,
+  "DKIM通过": true,
+  "DKIM对齐": true
+}

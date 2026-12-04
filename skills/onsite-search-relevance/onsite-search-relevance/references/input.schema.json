@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "给定相关集合的倒数排名",
+  "type": "object",
+  "properties": {
+    "结果": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "相关文档": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "截断排名": {
+      "type": "integer",
+      "minimum": 1
+    }
+  },
+  "required": [
+    "结果",
+    "相关文档",
+    "截断排名"
+  ],
+  "additionalProperties": false
+}

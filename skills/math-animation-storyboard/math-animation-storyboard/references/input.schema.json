@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "平方函数的割线数值对照",
+  "type": "object",
+  "properties": {
+    "横坐标": {
+      "type": "number"
+    },
+    "步长": {
+      "type": "number"
+    }
+  },
+  "required": [
+    "横坐标",
+    "步长"
+  ],
+  "additionalProperties": false
+}

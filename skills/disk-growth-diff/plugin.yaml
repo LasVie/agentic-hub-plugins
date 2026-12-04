@@ -1,0 +1,11 @@
+name: disk-growth-diff
+version: 1.0.0
+display_name: 磁盘空间增长对比
+description: 记录同一目录在两个时点的逻辑文件大小，找出新增、移除、变大的文件，并解释空间净增来自哪些子目录。
+runtime:
+  type: skill
+metadata:
+  author: LasVie
+  tags:
+    - 磁盘空间
+    - 快照对比

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "前后照片部位与视角的可比性",
+  "type": "object",
+  "properties": {
+    "前部位": {
+      "type": "string",
+      "minLength": 1
+    },
+    "后部位": {
+      "type": "string",
+      "minLength": 1
+    },
+    "前视角": {
+      "type": "string",
+      "minLength": 1
+    },
+    "后视角": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "前部位",
+    "后部位",
+    "前视角",
+    "后视角"
+  ],
+  "additionalProperties": false
+}

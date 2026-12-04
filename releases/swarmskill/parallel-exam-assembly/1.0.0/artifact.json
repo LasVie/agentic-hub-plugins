@@ -1,0 +1,31 @@
+{
+  "name": "parallel-exam-assembly",
+  "type": "swarmskill",
+  "display_name": "同难度 A/B 卷组装与复核团队",
+  "version": "1.0.0",
+  "zip": "parallel-exam-assembly-1.0.0.zip",
+  "sha256": "629ff9e69f9312a870ab9526556ae4d38ae57a7e8740a01af45d780082c210d2",
+  "payload_sha256": {
+    "bind.md": "c5158b7b01729c9f29c433048cd08d7b4f336c75258f2fc6e5249ea1ba579ba8",
+    "dependencies.yaml": "e64510391c3bab9c4ea1e3d0ef98572a072e7942e1d5efe293676f0ec8b5de14",
+    "references/input.schema.json": "0b99a378fd59e86611b55a1bbb646aa166b561c6d30b41afe474cdc4c823ba8a",
+    "references/source.md": "a93166e2ec795666f1d4a3226e6b702625867412d9e1337719a08749e2dc2f14",
+    "references/check.md": "fda1d4665984e98b3ea55d70bcef886ef462db833645f43d6500318f1e0d1c82",
+    "workflow.md": "62d4273abdbe9c2e6333b239f3411ff2ad22b879ad10f40cb9e92589791dbf05",
+    "roles/balance.md": "bc50e941aa0f9ecff8058c4e41730b1547a13b22ed4781142404c1d9f0b6f11f",
+    "roles/assembler.md": "b11e0b4e3ee5fb5e9a878976cf8f00f1f4e89f08bd4f3cc99afac4ab7f26629a",
+    "roles/blueprint.md": "517ad869c5785534d00a1564f4e4c3b6e652ab343710c71fafb9c3beee01ad94",
+    "skill_display.md": "133eb66174f0238666d069b2e1af8e5231bce896f0a112a34b06d6dee64b28ad",
+    "examples/case-a.json": "37c051aa1640a3a6261b247ae7d1efda5a0df55222fe4bdc550e1ad8bde4b7ca",
+    "examples/case-b.json": "8378d9991ff780a7071bf9a957b697232e857085b00fc8b95260c023236aafe2",
+    "examples/walkthrough.md": "b782984360ad0277525cdd78e7da8c75bac73acbeeff6179b43c80743e6e65f0",
+    "scripts/check.py": "dd718e9daa61ece64abe3bf4b4010d5324dd6b1d52cd08d7ada5e7eda3131d4f",
+    "SKILL.md": "ab445c531505a1987360b2fc019ee9c439474dfb15dfe748ed600d50d4bc27f4"
+  },
+  "market_icon_sha256": "095d048f16b877bca4675d555fb70f54c723daa7ae4d3783b8af3eb5cf505d0c",
+  "source_path": "skills/parallel-exam-assembly",
+  "hub_asset_id": "6b481ce627af4a51a4c8955c5e3da01c",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/6b481ce627af4a51a4c8955c5e3da01c",
+  "hub_publisher": "LasVie",
+  "origin": "Original complete archive fetched from Agentic Hub and verified against its official download SHA-256."
+}

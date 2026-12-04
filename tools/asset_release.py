@@ -211,7 +211,8 @@ def safe_zip_entries(archive: zipfile.ZipFile) -> list[zipfile.ZipInfo]:
 def inspect_zip(body: bytes) -> tuple[dict, dict]:
     require(len(body) <= MAX_BYTES, "oversized archive")
     with zipfile.ZipFile(io.BytesIO(body)) as z:
-        names = [i.filename for i in safe_zip_entries(z)]
+        entries = safe_zip_entries(z)
+        names = [entry.filename for entry in entries if not entry.is_dir()]
         wrappers = [n for n in names if n.endswith("/plugin.yaml")]
         require(len(wrappers) == 1 and len(PurePosixPath(wrappers[0]).parts) == 2, "one outer plugin.yaml required")
         c = yaml.safe_load(z.read(wrappers[0]))
@@ -219,8 +220,21 @@ def inspect_zip(body: bytes) -> tuple[dict, dict]:
         name = c["name"]
         require(wrappers[0] == f"{name}/plugin.yaml", "outer name mismatch")
         prefix = f"{name}/{name}/"
-        require(all(n == wrappers[0] or n.startswith(prefix) for n in names), "unexpected market outer entry")
-        require(all(len(PurePosixPath(n).parts) >= 3 for n in names if n != wrappers[0]), "missing inner payload")
+        icon_path = f"{name}/icon.png"
+        require(
+            all(n in {wrappers[0], icon_path} or n.startswith(prefix) for n in names),
+            "unexpected market outer entry",
+        )
+        require(
+            all(entry.filename == f"{name}/" or entry.filename.startswith(prefix)
+                for entry in entries if entry.is_dir()),
+            "unexpected market directory entry",
+        )
+        if icon_path in names:
+            icon = z.getinfo(icon_path)
+            require(icon.file_size <= 5 * 1024 * 1024, "market icon exceeds 5 MiB")
+            with z.open(icon) as source:
+                require(source.read(8) == b"\x89PNG\r\n\x1a\n", "market icon must be PNG")
         payload = {n[len(prefix):]: sha(z.read(n)) for n in names if n.startswith(prefix)}
         runtime = c.get("runtime", {}).get("type")
         require(runtime in {"skill", "agent-plugin"}, "unsupported wrapper runtime")

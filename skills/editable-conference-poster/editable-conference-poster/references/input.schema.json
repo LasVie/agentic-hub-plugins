@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "核对海报对两组发生率的表述",
+  "type": "object",
+  "properties": {
+    "甲组百分数": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "乙组百分数": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "标注差值百分点": {
+      "type": "number"
+    }
+  },
+  "required": [
+    "甲组百分数",
+    "乙组百分数",
+    "标注差值百分点"
+  ],
+  "additionalProperties": false
+}

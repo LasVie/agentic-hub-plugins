@@ -1,0 +1,11 @@
+name: lot-recall-trace
+version: 1.0.0
+display_name: 问题批次召回范围追溯团队
+description: 从已知问题批次追到加工批、发货单和收货方，区分已证实影响、可能影响与无法继续追踪的断点。
+runtime:
+  type: skill
+metadata:
+  author: LasVie
+  tags:
+    - 批次追溯
+    - 供应链

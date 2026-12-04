@@ -1,0 +1,11 @@
+name: pdf-signature-verification
+version: 1.0.0
+display_name: 电子签章 PDF 技术验证团队
+description: 复核签名字节范围、签后修订、证书链和验证时间，分别说明完整性、身份信任与时间证据。
+runtime:
+  type: skill
+metadata:
+  author: LasVie
+  tags:
+    - 电子签名
+    - PDF

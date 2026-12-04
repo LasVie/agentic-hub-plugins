@@ -1,0 +1,11 @@
+name: staff-roster-gap
+version: 1.0.0
+display_name: 多岗位排班与缺口解释团队
+description: 根据岗位需求、资格和可用时段生成候选班表，逐项说明缺人原因以及能消除缺口的最小调整。
+runtime:
+  type: skill
+metadata:
+  author: LasVie
+  tags:
+    - 排班
+    - 人力配置

@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "单节点逐日缺货量",
+  "type": "object",
+  "properties": {
+    "期初": {
+      "type": "number",
+      "minimum": 0
+    },
+    "每天到货和需求": {
+      "type": "array",
+      "items": {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 2,
+        "prefixItems": [
+          {
+            "type": "number",
+            "minimum": 0
+          },
+          {
+            "type": "number",
+            "minimum": 0
+          }
+        ],
+        "items": false
+      }
+    }
+  },
+  "required": [
+    "期初",
+    "每天到货和需求"
+  ],
+  "additionalProperties": false
+}

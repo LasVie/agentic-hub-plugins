@@ -1,0 +1,31 @@
+{
+  "name": "podcast-feed-preflight",
+  "type": "swarmskill",
+  "display_name": "播客 RSS 发布前验收团队",
+  "version": "1.0.0",
+  "zip": "podcast-feed-preflight-1.0.0.zip",
+  "sha256": "1ed39e118b89ca1b6661c18551eb55afd578ce623f8c2df4a86b5a9dd9e09514",
+  "payload_sha256": {
+    "bind.md": "bad806029b2fe7865b82db6e35bead9c176e0d45ebac3bdb1cdb633f84130526",
+    "dependencies.yaml": "e64510391c3bab9c4ea1e3d0ef98572a072e7942e1d5efe293676f0ec8b5de14",
+    "references/input.schema.json": "96c4420cd01277ea561074ef168bf8cf1608a8b12100955f9d113ae723eeb89c",
+    "references/source.md": "47df79c6547421dc3b4c4dd059ff733d3ca23d51eb5d94986dabd2634d7d1f96",
+    "references/check.md": "7fadc3b2bbc63afb71b41428054517828fdcdf66c227c7559372c03cf098e58c",
+    "workflow.md": "abc60803ff6ba43770df97b91b80a36a08c259f1d0fb2c3b22f2f69ba4dc0586",
+    "roles/media.md": "ba837e6c271ee719dae999f35b4b379adc3f227c89191a0b92c4555e1d836b26",
+    "roles/feed.md": "e0dcf9fcf25fee78361356c3a67b8df0ee08f845c9af601beec33c9baae459ea",
+    "roles/syndicate.md": "816e6ee31b675d7021c90ca1bdb7147fa2a19a8a2a68fae3d698a53e023efbac",
+    "skill_display.md": "c6765a32361d0c25e861d3dd55c4a6e8fb4491e78fb4666cdded04d5fe967d85",
+    "examples/case-a.json": "6062daf5b699bf6ca92892b08634a1ce58e0cfe07b6872922714dccc53ce2a7b",
+    "examples/case-b.json": "768662192e07ed87b7e1310da2c6d070227698330f3ea5a1d0c663ca31301379",
+    "examples/walkthrough.md": "4067447ea41c2107133b71d3a3567ca67158de782dc6d72524abbea02cabc408",
+    "scripts/check.py": "2a17ffd06b6354c96d2e29c202161ea45f9a3bd767f10a1da582dd4b734151e2",
+    "SKILL.md": "45cf52a6fa878cacf6b8067151df121e8a3525b079b9417fbcea844c3b514549"
+  },
+  "market_icon_sha256": "4ad54ef9b5dfcd8c93cfb65dbe592e1bfe6b914c320fd14403106aec1c0f7fc3",
+  "source_path": "skills/podcast-feed-preflight",
+  "hub_asset_id": "8c02a0d3621d44fbb2f76aff41624fce",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/8c02a0d3621d44fbb2f76aff41624fce",
+  "hub_publisher": "LasVie",
+  "origin": "Original complete archive fetched from Agentic Hub and verified against its official download SHA-256."
+}

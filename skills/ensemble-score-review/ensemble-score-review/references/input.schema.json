@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "检查正常小节的时值总和",
+  "type": "object",
+  "properties": {
+    "拍号分子": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "拍号分母": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "音符或休止时值": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "required": [
+    "拍号分子",
+    "拍号分母",
+    "音符或休止时值"
+  ],
+  "additionalProperties": false
+}

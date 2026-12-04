@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "四边出血缺口",
+  "type": "object",
+  "properties": {
+    "要求毫米": {
+      "type": "number",
+      "minimum": 0
+    },
+    "实测毫米": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "number"
+      }
+    }
+  },
+  "required": [
+    "要求毫米",
+    "实测毫米"
+  ],
+  "additionalProperties": false
+}

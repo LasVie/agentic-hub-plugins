@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "同一变体同币种报价核对",
+  "type": "object",
+  "properties": {
+    "数据源币种": {
+      "type": "string",
+      "minLength": 1
+    },
+    "页面币种": {
+      "type": "string",
+      "minLength": 1
+    },
+    "数据源变体": {
+      "type": "string",
+      "minLength": 1
+    },
+    "页面变体": {
+      "type": "string",
+      "minLength": 1
+    },
+    "页面价格": {
+      "type": "number",
+      "minimum": 0
+    },
+    "数据源价格": {
+      "type": "number",
+      "minimum": 0
+    }
+  },
+  "required": [
+    "数据源币种",
+    "页面币种",
+    "数据源变体",
+    "页面变体",
+    "页面价格",
+    "数据源价格"
+  ],
+  "additionalProperties": false
+}

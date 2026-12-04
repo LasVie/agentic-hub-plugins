@@ -1,0 +1,11 @@
+name: math-animation-storyboard
+version: 1.0.0
+display_name: 数学概念动画讲解制作团队
+description: 把概念拆成可演示的关键帧与旁白，交付可编辑动画脚本，并检验图形与公式在边界点的一致性。
+runtime:
+  type: skill
+metadata:
+  author: LasVie
+  tags:
+    - 数学动画
+    - 教学

@@ -1,0 +1,31 @@
+{
+  "name": "document-accessibility-delivery",
+  "type": "swarmskill",
+  "display_name": "跨格式文档无障碍交付审查团队",
+  "version": "1.0.0",
+  "zip": "document-accessibility-delivery-1.0.0.zip",
+  "sha256": "238bee681c779e72011d2749823910d51e0bb5e52be2e9c940aa2baa50cf5374",
+  "payload_sha256": {
+    "bind.md": "c871be6ffaab87375fc22b8b5d8c30e058d5ca317663cfef902b2c97340a5ad5",
+    "dependencies.yaml": "e64510391c3bab9c4ea1e3d0ef98572a072e7942e1d5efe293676f0ec8b5de14",
+    "references/input.schema.json": "9f30d51511612b25a4222bb15e8b38e0fceab4226ca67a15628a335128901d77",
+    "references/source.md": "05d7a78c3518f8c9881f55a8e196a3c95721023fd63c476b1fc53d611c1cb404",
+    "references/check.md": "53c6b05eda786ed2132952a824da52f2f6f97dabd7dd53c5eef1ff3d0271e598",
+    "workflow.md": "100ceadd1056ee1b85cf513abeaa3e30175580b41b30bdf7a232329fc9591c82",
+    "roles/structure.md": "3dd61f2e660deb8505218c7b52551ad6d7c6c1bc4358b2c15c6eaa32816fbb42",
+    "roles/export.md": "ea40821d04dd5257a7945e42c00def49b84eec0fec19e6c9e33cf403234d8673",
+    "roles/acceptance.md": "ec9e05888121ba15f5157bc8322e5b564a0b86dd3fd65831b2e9c521d56ff94a",
+    "skill_display.md": "f08ebcc87ad8c711039844366734ecf7a03bb1ee0efaaeddcf00f5d68cc9e46a",
+    "examples/case-a.json": "49d5a88377c805cd57c5ea697eaf6cb5acb64ac7c4f3b0726964012f0996525f",
+    "examples/case-b.json": "481d0fd657ff6e536a8838d969ebd5fd071a90d4421b198d1d75e63f81304af7",
+    "examples/walkthrough.md": "48fcb9cec642b74684382da792119e8a888f4dbe441e29c387235ad93d4db4f5",
+    "scripts/check.py": "084725b1215a904f2cf0622ec56d867f39e18cd0d2857c89bb3b1768ff7b212b",
+    "SKILL.md": "f33df285d91d48c1c6530ea40b5ef9be0c517f5ffac45d80231d4a8babcb07d2"
+  },
+  "market_icon_sha256": "220308e86bc6abdaa17ea8a78db2b89825457bea4b4ce3203512bff73f9c3397",
+  "source_path": "skills/document-accessibility-delivery",
+  "hub_asset_id": "6e8a3e7a3df94c3e896b328dc541c650",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/6e8a3e7a3df94c3e896b328dc541c650",
+  "hub_publisher": "LasVie",
+  "origin": "Original complete archive fetched from Agentic Hub and verified against its official download SHA-256."
+}

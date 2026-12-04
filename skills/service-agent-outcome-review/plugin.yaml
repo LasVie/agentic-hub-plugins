@@ -1,0 +1,11 @@
+name: service-agent-outcome-review
+version: 1.0.0
+display_name: 客服智能体业务办理验收团队
+description: 将客服对话、业务政策和系统前后状态放在同一案例内，核对智能体是否真正完成用户请求。
+runtime:
+  type: skill
+metadata:
+  author: LasVie
+  tags:
+    - 客服评测
+    - 状态核验

@@ -1,0 +1,11 @@
+name: property-handover-evidence
+version: 1.0.0
+display_name: 房屋交接照片核对团队
+description: 按房间和设施整理两次检查的记录，配对可比较照片，输出变化与补拍清单。
+runtime:
+  type: skill
+metadata:
+  author: LasVie
+  tags:
+    - 交接验收
+    - 影像证据

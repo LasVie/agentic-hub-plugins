@@ -1,0 +1,11 @@
+name: verified-file-volumes
+version: 1.0.0
+display_name: 大文件分卷与校验重组
+description: 将大文件拆成指定字节上限的独立分卷，生成逐卷和整文件 SHA-256 清单，标出要重传的分卷并验证还原。
+runtime:
+  type: skill
+metadata:
+  author: LasVie
+  tags:
+    - 文件传输
+    - 完整性

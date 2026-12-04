@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "同一构件统一单位后的轴向移动",
+  "type": "object",
+  "properties": {
+    "旧坐标": {
+      "type": "number"
+    },
+    "旧单位": {
+      "type": "string",
+      "minLength": 1
+    },
+    "新坐标": {
+      "type": "number"
+    },
+    "新单位": {
+      "type": "string",
+      "minLength": 1
+    },
+    "容差毫米": {
+      "type": "number",
+      "minimum": 0
+    }
+  },
+  "required": [
+    "旧坐标",
+    "旧单位",
+    "新坐标",
+    "新单位",
+    "容差毫米"
+  ],
+  "additionalProperties": false
+}

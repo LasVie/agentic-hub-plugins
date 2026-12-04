@@ -1,0 +1,11 @@
+name: building-solar-peak
+version: 1.0.0
+display_name: 楼宇光伏与峰荷用能推演团队
+description: 把分时光伏出力与楼宇负荷对齐，比较自用、电网购电与移峰前后的最大需量。
+runtime:
+  type: skill
+metadata:
+  author: LasVie
+  tags:
+    - 光伏
+    - 能源
