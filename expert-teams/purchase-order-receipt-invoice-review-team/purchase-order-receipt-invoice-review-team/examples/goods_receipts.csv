@@ -1,0 +1,4 @@
+receipt_id,receipt_line,po_number,po_line_number,sku,received_quantity,receipt_date
+GR-1,1,PO-100,1,SKU-A,6,2026-11-03
+GR-2,1,PO-100,1,SKU-A,4,2026-11-04
+GR-3,1,PO-100,2,SKU-B,3,2026-11-05

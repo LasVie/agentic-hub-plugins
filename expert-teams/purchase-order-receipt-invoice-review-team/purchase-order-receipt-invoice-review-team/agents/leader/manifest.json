@@ -1,0 +1,22 @@
+{
+  "package_type": "agent_template",
+  "name": "leader",
+  "description": "主持预检、逐段任务交接、失败收尾和中文报告发布。",
+  "display_name": {"zh": "核对负责人", "en": "Review Lead"},
+  "display_description": {"zh": "主持三单预检、交接和交付。", "en": "Coordinate three-way validation, handoffs and delivery."},
+  "persona": {"dir": "persona"},
+  "tools": [
+    {
+      "file": "tools/three_way_tool.py",
+      "class": "ThreeWayPreflight",
+      "display_name": {"zh": "三单输入预检", "en": "Three-Way Input Preflight"},
+      "display_description": {"zh": "检查四个输入文件并写入绑定预检回执。", "en": "Validate four inputs and write a bound preflight receipt."}
+    },
+    {
+      "file": "tools/three_way_tool.py",
+      "class": "ThreeWayPublish",
+      "display_name": {"zh": "发布三单核对报告", "en": "Publish Three-Way Review"},
+      "display_description": {"zh": "校验全部交接后生成中文交付文件。", "en": "Validate all handoffs and publish the Chinese deliverables."}
+    }
+  ]
+}
