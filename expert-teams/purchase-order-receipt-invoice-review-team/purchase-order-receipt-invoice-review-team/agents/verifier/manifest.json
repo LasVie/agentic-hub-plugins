@@ -1,0 +1,16 @@
+{
+  "package_type": "agent_template",
+  "name": "verifier",
+  "description": "从原始文件独立重算三单结果并核验交接与哈希。",
+  "display_name": {"zh": "独立复核员", "en": "Independent Verifier"},
+  "display_description": {"zh": "独立重算并比较三单匹配结果。", "en": "Independently recompute and compare the three-way result."},
+  "persona": {"dir": "persona"},
+  "tools": [
+    {
+      "file": "tools/three_way_tool.py",
+      "class": "ThreeWayVerify",
+      "display_name": {"zh": "独立复核三单结果", "en": "Independently Verify Three-Way Match"},
+      "display_description": {"zh": "重算原始资料并验证匹配交接。", "en": "Recompute raw evidence and verify the matching handoff."}
+    }
+  ]
+}

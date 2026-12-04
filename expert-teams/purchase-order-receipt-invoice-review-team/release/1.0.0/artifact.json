@@ -1,0 +1,43 @@
+{
+  "name": "purchase-order-receipt-invoice-review-team",
+  "version": "1.0.0",
+  "type": "agent-group",
+  "official_cli_version": "0.0.1",
+  "official_cli_ref": "c8ee4ef44be0453470114aa5a19f4e1017462907",
+  "archives": {
+    "wrapper": {
+      "path": "release/1.0.0/purchase-order-receipt-invoice-review-team-1.0.0-agent-group.zip",
+      "sha256": "414686b7b8c0bf7b7f4b2f7bc5bbe4ec591a2b10747556dea664c368c9642705"
+    },
+    "native": {
+      "path": "test-packages/purchase-order-receipt-invoice-review-team-1.0.0-native.zip",
+      "sha256": "0930f454709b850400da76d3d09b087a789a84f31f566f320779d5525b668bc3"
+    }
+  },
+  "payload_sha256": {
+    "agents/intake/manifest.json": "7bd0ebddb5adfc1a325cf22bd92e5f487b2bdda4a27fc5929e42461675239769",
+    "agents/intake/persona/intake.md": "fa9943633716e0d44e9acd97447ed4f857a3335935fbc32e12bf4398e3cf8803",
+    "agents/intake/tools/three_way_tool.py": "1ade07b2103d6e4d344d401505848008e7165cfc9ed8afac1ea5b8effb488244",
+    "agents/leader/AGENT.md": "d8a54fd95d24781edb9a9227df86e651556d21eea4cbc281b8389e8ed641f8f3",
+    "agents/leader/manifest.json": "cc5f32501425fc7d1998fa1932df453c9a9b591e205a0737e9c8520a4b176575",
+    "agents/leader/persona/leader.md": "974a1d145e65733232ca7ed7d3cea760659a9adeba78cd1b562e3ca336138227",
+    "agents/leader/tools/three_way_tool.py": "2592bd194c0b308d8f1037c37247972c0b7c88b743b3977d8f9b8b2f26be9112",
+    "agents/matcher/manifest.json": "35d695bf9c477857d757c12d3d6e65105b37aab0b750f5777d0d644247416a42",
+    "agents/matcher/persona/matcher.md": "aef6c6927c00731660e202b6915ead938d2aa3e0ea82025632a476087f848397",
+    "agents/matcher/tools/three_way_tool.py": "79d621953a60d58061336247bbbfa2c78047a2a3a332d5e79a86c8a4fcd4e42f",
+    "agents/verifier/manifest.json": "aa0b0f24df1fa0b9a65a19e139c398149645c9accbaa797ed31dc93f80121e0c",
+    "agents/verifier/persona/verifier.md": "42ab3cadd19239b94174b7b075701b1f584008a0d3d1be73d01595749d83d5f5",
+    "agents/verifier/tools/three_way_tool.py": "62a42a6cf1e06b3266da7ee022c40a92197042bb272df4fd8e3252d4a9dea859",
+    "examples/goods_receipts.csv": "181f92a623a4bcba7cf043562156a7493a48af889ea81b730ee8561bec6dda18",
+    "examples/purchase_orders.csv": "1240e6b319b11f9fa5ebc0475ee67c09a6177e6ec74e697185b5929022e29b81",
+    "examples/review_rules.json": "b368e517ed0f6aff84dd71390709b4ffd706691d764833c28abc41f2d9b013fc",
+    "examples/supplier_invoices.csv": "dbb8a7ee26287ec17b3fe20a989d2a43088430c3638db45536933728d5fb3f0d",
+    "manifest.json": "0ae5741f50819cf4640a735909737c3ec2194c6a130b8a32f2412d54e0301599",
+    "README.md": "365c9c0b6c481421ee8545ff76697d83cfc73fbb25c499cb63f6317d3213b268",
+    "scripts/review.py": "d8d0c6495539e0b1d8bb4e64f21fd52f649127a8dda732ed740b37f5add0f64a",
+    "scripts/review_tools.py": "da564d5cecc620102f178860cb72fbfc4892854d1fa24138052215ec95504bbe",
+    "skills/three-way-evidence/SKILL.md": "5559492d63a96c8a3d721d866e82b49c3d99b7c52e41fcc7cbfc660ce5fda717"
+  },
+  "source_review_sha256": "9b791c355d2a5f8e8b18a7f0cca1f200f66dbc514819e82544c9cad466a8f155",
+  "test_report_sha256": "bc500203dc5bca7fc790e034b50d4a8d1fb8c3b66bbddae042e2f40f118897ab"
+}

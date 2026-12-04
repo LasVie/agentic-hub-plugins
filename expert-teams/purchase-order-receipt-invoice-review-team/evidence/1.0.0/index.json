@@ -1,0 +1,27 @@
+{
+  "task_id": "AH-20261130-purchase-order-receipt-invoice-review-team",
+  "candidate": "Not Applicable",
+  "asset_name": "采购三单核对专家团",
+  "asset_version": "1.0.0",
+  "native_zip_sha256": "0930f454709b850400da76d3d09b087a789a84f31f566f320779d5525b668bc3",
+  "wrapper_zip_sha256": "414686b7b8c0bf7b7f4b2f7bc5bbe4ec591a2b10747556dea664c368c9642705",
+  "test_report": "../../TEST_REPORT.md",
+  "originals": [
+    {
+      "original_filename": "jiuwenswarm-share-20261204-141341.png",
+      "path": "originals/jiuwenswarm-share-20261204-141341.png",
+      "description": "Case 01: Chinese reconciliation of the synthetic procurement records, two exceptional PO lines, independent verification and delivery.",
+      "sha256": "7dcc063c6041aec9562eb883e3226957dbe1be26493694ca2e774c53e68f1ab2",
+      "bytes": 1860219,
+      "dimensions": [2250, 14100]
+    },
+    {
+      "original_filename": "jiuwenswarm-share-20261204-141345.png",
+      "path": "originals/jiuwenswarm-share-20261204-141345.png",
+      "description": "Case 02: Chinese preflight rejection of the duplicate invoice line at supplier_invoices.csv:3; no group conversation.",
+      "sha256": "991d05d4b4ae2cb042ca4467aaee75cd91792cee4498a911e389a7b3464adadc",
+      "bytes": 376226,
+      "dimensions": [2250, 3264]
+    }
+  ]
+}

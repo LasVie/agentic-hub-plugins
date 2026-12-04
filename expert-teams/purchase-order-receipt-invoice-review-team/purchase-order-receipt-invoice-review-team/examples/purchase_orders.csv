@@ -1,0 +1,4 @@
+po_number,po_line_number,supplier_id,sku,currency,ordered_quantity,unit_price,order_date
+PO-100,1,SUP-甲,SKU-A,CNY,10,5.00,2026-11-01
+PO-100,2,SUP-甲,SKU-B,CNY,5,20.00,2026-11-01
+PO-200,1,SUP-乙,SKU-C,CNY,2,100.00,2026-11-02

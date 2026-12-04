@@ -1,0 +1,7 @@
+{
+  "mode": "native",
+  "permission_status": "not_applicable",
+  "upstreams": [],
+  "license_evidence": [],
+  "notes": "Independently implemented from the user-selected requirements and synthetic data. No upstream source, prompts, documents, media, brands, or third-party runtime materials are redistributed. The repository guides and existing repository-owned packages were inspected only for format and host-interface conventions."
+}

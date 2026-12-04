@@ -1,0 +1,3 @@
+invoice_number,invoice_line,po_number,po_line_number,sku,currency,invoiced_quantity,unit_price,invoice_date
+INV-1,1,PO-100,1,SKU-A,CNY,10,5.02,2026-11-06
+INV-1,1,PO-100,2,SKU-B,CNY,4,22.00,2026-11-07

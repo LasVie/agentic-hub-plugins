@@ -1,0 +1,16 @@
+{
+  "package_type": "agent_template",
+  "name": "intake",
+  "description": "校验并归集采购订单、收货、发票和规则，保留来源行与输入哈希。",
+  "display_name": {"zh": "资料归集员", "en": "Evidence Intake Analyst"},
+  "display_description": {"zh": "形成可追溯的三单资料交接。", "en": "Prepare a traceable three-way evidence handoff."},
+  "persona": {"dir": "persona"},
+  "tools": [
+    {
+      "file": "tools/three_way_tool.py",
+      "class": "ThreeWayIntake",
+      "display_name": {"zh": "归集三单资料", "en": "Prepare Three-Way Evidence"},
+      "display_description": {"zh": "归一化输入并写入资料交接。", "en": "Normalize inputs and write the evidence handoff."}
+    }
+  ]
+}

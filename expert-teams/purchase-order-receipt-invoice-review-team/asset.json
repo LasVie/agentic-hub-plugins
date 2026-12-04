@@ -1,0 +1,13 @@
+{
+  "name": "purchase-order-receipt-invoice-review-team",
+  "version": "1.0.0",
+  "type": "agent-group",
+  "display_name": "采购三单核对专家团",
+  "description": "核对采购订单、收货记录和供应商发票，发现短收、超收、超开、缺单及价格超差，交付中文报告。",
+  "publisher": "Nguyen Trung Dung",
+  "category": "productivity",
+  "tags": ["采购订单", "收货核对", "发票复核"],
+  "members": ["leader", "intake", "matcher", "verifier"],
+  "candidate_id": null,
+  "task_id": "AH-20261130-purchase-order-receipt-invoice-review-team"
+}

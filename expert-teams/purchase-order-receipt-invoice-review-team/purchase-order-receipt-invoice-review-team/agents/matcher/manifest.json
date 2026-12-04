@@ -1,0 +1,16 @@
+{
+  "package_type": "agent_template",
+  "name": "matcher",
+  "description": "按采购订单行汇总收货与发票，识别数量、价格、主数据和缺单异常。",
+  "display_name": {"zh": "三单匹配员", "en": "Three-Way Match Analyst"},
+  "display_description": {"zh": "计算采购订单、收货和发票差异。", "en": "Calculate PO, receipt and invoice differences."},
+  "persona": {"dir": "persona"},
+  "tools": [
+    {
+      "file": "tools/three_way_tool.py",
+      "class": "ThreeWayMatch",
+      "display_name": {"zh": "执行三单匹配", "en": "Run Three-Way Match"},
+      "display_description": {"zh": "汇总明确引用并写入匹配交接。", "en": "Aggregate explicit references and write the matching handoff."}
+    }
+  ]
+}
