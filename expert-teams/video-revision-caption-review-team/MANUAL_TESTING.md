@@ -1,6 +1,8 @@
 # 用户手工测试 · 视频改版字幕核验专家团 1.0.0
 
-使用 [中文原生 ZIP](test-packages/video-revision-caption-review-team-1.0.0-native.zip)。SHA-256 为 `840382bb741fdf026fc5d8b664d26f75510629aab466c37720a491b7fbdc44b2`。
+> 包存放更新（2026-12-04）：本仓保留[正式交付包](release/)。下文原生安装／测试 ZIP 及专用清单的路径和哈希属于历史记录或本地生成物，不再提供仓内下载。测试时从所选版本正式包提取原生载荷；若宿主要求 ZIP，在本地生成并逐文件核验一致性，记录本地新 ZIP 的实际哈希，不可沿用旧哈希。功能测试及截图要求继续执行。
+
+使用 [中文原生 ZIP（历史）](https://github.com/LasVie/agentic-hub-plugins/blob/f1a66c2f8f7c7e734f563124f3a8c4bd832e97b3/expert-teams/video-revision-caption-review-team/test-packages/video-revision-caption-review-team-1.0.0-native.zip)。SHA-256 为 `840382bb741fdf026fc5d8b664d26f75510629aab466c37720a491b7fbdc44b2`。
 
 1. 在兼容 WorkSwarm 中打开 **专家 → 我的专家 → 专家团 → 创建 → 上传文件创建**，选择这个原生 ZIP，确认显示名和版本。
 2. 找到安装目录，或将 ZIP 解压到以 `video-revision-caption-review-team` 命名的文件夹。选里面直接含有 `manifest.json`、`agents` 和 `examples` 的目录。另选可写的工作父目录。需有 Python 3.10 或以上与既有的本地文件和命令工具。

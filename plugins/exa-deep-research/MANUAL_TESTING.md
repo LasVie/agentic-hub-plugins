@@ -1,5 +1,7 @@
 # User test plan — Exa 深度研究 1.0.1
 
+> Package storage update (2026-12-04): use the [canonical release](../../releases/agent-plugin/exa-deep-research/). Native installation/test ZIPs and companion manifests below are historical or local outputs, no longer tracked downloads. Extract the selected release's native payload; if the host requires a ZIP, generate it locally, compare every payload path/hash, and record its new ZIP hash rather than reusing a historical one. Functional test and screenshot requirements still apply.
+
 Owner Nguyen Trung Dung; task AH-20261022-exa-deep-research; CAND-CLD-017.
 Native ZIP SHA-256: `497d4bd1d51f4476b8cdc8d3dfdcb177c6d052880b73a31e7a79d2c6d2e9b54a`.
 Current ZIP: `plugins/exa-deep-research/test-packages/exa-deep-research-1.0.1-workswarm.zip`.

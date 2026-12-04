@@ -17,18 +17,18 @@ EXPECTED_TESTS = 33
 
 
 class PitwallPackageTests(unittest.TestCase):
-    def test_native_and_market_archives_match_source_and_records(self):
-        expected = {p.relative_to(PAYLOAD).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest() for p in PAYLOAD.rglob('*') if p.is_file()}
-        native = ASSET / 'test-packages/pitwall-f1-1.0.0-native.zip'
+    def test_market_archive_matches_source_and_release_record(self):
+        expected = {p.relative_to(PAYLOAD).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest()
+                    for p in PAYLOAD.rglob('*') if p.is_file()}
         release = ROOT / 'releases/agent-plugin/pitwall-f1/1.0.0/pitwall-f1-1.0.0.zip'
-        for archive, prefix in ((native, ''), (release, 'pitwall-f1/pitwall-f1/')):
-            with zipfile.ZipFile(archive) as z:
-                self.assertIsNone(z.testzip())
-                actual = {name[len(prefix):]: hashlib.sha256(z.read(name)).hexdigest() for name in z.namelist()
-                          if name.startswith(prefix) and (not prefix or name != 'pitwall-f1/plugin.yaml')}
-                self.assertEqual(actual, expected)
-        record = json.loads((ASSET / 'test-packages/native-artifact.json').read_text(encoding='utf-8'))
-        self.assertEqual(record['sha256'], hashlib.sha256(native.read_bytes()).hexdigest())
+        prefix = 'pitwall-f1/pitwall-f1/'
+        with zipfile.ZipFile(release) as archive:
+            self.assertIsNone(archive.testzip())
+            actual = {name[len(prefix):]: hashlib.sha256(archive.read(name)).hexdigest()
+                      for name in archive.namelist() if name.startswith(prefix) and not name.endswith('/')}
+        self.assertEqual(actual, expected)
+        record = json.loads((release.parent / 'artifact.json').read_text(encoding='utf-8'))
+        self.assertEqual(record['sha256'], hashlib.sha256(release.read_bytes()).hexdigest())
         self.assertEqual(record['payload_sha256'], expected)
 
     def test_bundled_license_is_the_pinned_upstream_text(self):

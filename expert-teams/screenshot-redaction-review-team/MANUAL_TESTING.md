@@ -1,5 +1,7 @@
 # 截图外发脱敏复核专家团 v1.0.0 人工测试
 
+> 包存放更新（2026-12-04）：本仓保留[正式交付包](release/)。下文原生安装／测试 ZIP 及专用清单的路径和哈希属于历史记录或本地生成物，不再提供仓内下载。测试时从所选版本正式包提取原生载荷；若宿主要求 ZIP，在本地生成并逐文件核验一致性，记录本地新 ZIP 的实际哈希，不可沿用旧哈希。功能测试及截图要求继续执行。
+
 任务 `AH-20261126-screenshot-redaction-review-team`，负责人 Cai Zhenze。本轮只用两张合成 PNG。
 
 1. 打开 WorkSwarm「我的专家 → 专家团 → 创建 → 上传文件创建」，导入 `test-packages/screenshot-redaction-review-team-1.0.0-native.zip`。核对名称、v1.0.0 以及主理人、截图脱敏员和独立像素复核员三个角色。需要已有 Swift 命令行工具的 macOS。

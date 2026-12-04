@@ -25,7 +25,7 @@ Source: `plugins/<slug>/asset.json`, `provenance.json`, `SOURCE_REVIEW.md`, `TES
 
 ## Build and validation
 
-Use `templates/plugin/` as scaffolding only. The repository's `asset_release.py check`, `pack` and `check-repo` support `agent-plugin`; follow the shared packaging procedure. Canonical wrapped releases belong in `releases/agent-plugin/<slug>/<version>/`; native installation ZIPs stay under `plugins/<slug>/test-packages/`.
+Use `templates/plugin/` as scaffolding only. The repository's `asset_release.py check`, `pack` and `check-repo` support `agent-plugin`; follow the shared packaging procedure. Commit canonical wrapped releases in `releases/agent-plugin/<slug>/<version>/`. Generate native installation/test ZIPs locally only when needed; do not commit them or their companion manifests.
 
 Structural validation is insufficient even when Hub accepts missing capability files. Install the extracted current package in the target WorkSwarm, verify capability discovery, exercise its actual actions and resulting artifacts, and test meaningful invalid input / error paths. Record which capability expands the host and what was actually executed. Do not simulate a tool call with prose or claim success from a manifest alone. Preserve original license texts/notices in the inner payload when applicable.
 

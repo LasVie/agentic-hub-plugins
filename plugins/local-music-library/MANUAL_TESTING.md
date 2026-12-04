@@ -1,5 +1,7 @@
 # 本地音乐库 v1.0.0：人工测试
 
+> 包存放更新（2026-12-04）：本仓保留[正式交付包](../../releases/agent-plugin/local-music-library/)。下文原生安装／测试 ZIP 及专用清单的路径和哈希属于历史记录或本地生成物，不再提供仓内下载。测试时从所选版本正式包提取原生载荷；若宿主要求 ZIP，在本地生成并逐文件核验一致性，记录本地新 ZIP 的实际哈希，不可沿用旧哈希。功能测试及截图要求继续执行。
+
 - 候选：CAND-DSH-335；任务：AH-20261023-local-music-library；负责人：Cai Zhenze。
 - 内部标识：local-music-library；本地分支：feat/local-music-library。
 - 人工测试尚未完成；自动检查和浏览器自测不替代你的确认。

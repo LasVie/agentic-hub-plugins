@@ -25,7 +25,7 @@ connectors/<slug>/
     icon.png                     # optional; mandatory if declared
     skills/<skill>/SKILL.md       # optional except skill-only
   tests/                         # development tests, outside payload
-  test-packages/                 # native host-test ZIPs
+  test-packages/                 # optional local-only outputs, ignored by Git
   release/<version>/             # wrapped ZIP and artifact record
 ```
 
@@ -91,7 +91,7 @@ Example `token-schema.json`:
 
 ## Validation and delivery
 
-Follow Shared Packaging's **Connector / Expert Team procedure**. The current repository packer and CI do not validate `agent-mcp`; save the wrapped ZIP and hash record under `connectors/<slug>/release/<version>/`, and native test ZIPs under its `test-packages/`. Validate clean staging with the official CLI and load the extracted native directory with the target WorkSwarm `load_mcp_package` implementation before exercising real behavior. Do not run a random system Python and report that as a host compatibility test.
+Follow Shared Packaging's **Connector / Expert Team procedure**. The current repository packer and CI do not validate `agent-mcp`; commit the wrapped ZIP and hash record under `connectors/<slug>/release/<version>/`. Native installation/test ZIPs and their companion manifests are local-only outputs, not repository deliverables. Validate clean staging with the official CLI and load the extracted native directory with the target WorkSwarm `load_mcp_package` implementation before exercising real behavior. Do not run a random system Python and report that as a host compatibility test.
 
 Record actual install/configuration, connection and capability discovery, a real read operation, any supported write operation with user authorization, and errors for missing/expired credentials, denied access and service unavailability. Check disable/uninstall behavior as applicable. Avoid destructive service tests; use authorized test data. Confirm Chinese usage/help/results and the exact delivery payload and hashes. Logs and mocked responses alone do not prove a live integration works.
 

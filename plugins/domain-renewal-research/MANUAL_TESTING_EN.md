@@ -1,5 +1,7 @@
 # English prompts for the unchanged Chinese package 1.0.0
 
+> Package storage update (2026-12-04): use the [canonical release](../../releases/agent-plugin/domain-renewal-research/). Native installation/test ZIPs and companion manifests below are historical or local outputs, no longer tracked downloads. Extract the selected release's native payload; if the host requires a ZIP, generate it locally, compare every payload path/hash, and record its new ZIP hash rather than reusing a historical one. Functional test and screenshot requirements still apply.
+
 Import the existing `test-packages/domain-renewal-research-1.0.0-native.zip`, enable **域名续费比价**, and start a new conversation. No separate English port or API key is required for these flows. The tools are language-neutral and the Skill honors an explicit response-language request. Bundled labels/help and raw local errors remain Chinese. An English host UI has not been independently tested.
 
 Native SHA-256: `af6ef3967d0dcb88739abf6bf0df5e88e4eb39f98477b536386d0e93159b0d26`.

@@ -1,5 +1,7 @@
 # 跨时区例会时间核验专家团 1.0.0 手工测试
 
+> 包存放更新（2026-12-04）：本仓保留[正式交付包](release/)。下文原生安装／测试 ZIP 及专用清单的路径和哈希属于历史记录或本地生成物，不再提供仓内下载。测试时从所选版本正式包提取原生载荷；若宿主要求 ZIP，在本地生成并逐文件核验一致性，记录本地新 ZIP 的实际哈希，不可沿用旧哈希。功能测试及截图要求继续执行。
+
 任务 `AH-20261119-recurring-meeting-timezone-review-team`。
 
 ## 打开与安装
@@ -10,7 +12,7 @@
 
 | 文件 | SHA-256 |
 | --- | --- |
-| [原生测试 ZIP](test-packages/recurring-meeting-timezone-review-team-1.0.0-native.zip) | `7fd40e9c9121331ddb268c77434fc522f59074b3fe1ac9ec9cced78bc4a951d9` |
+| [原生测试 ZIP（历史）](https://github.com/LasVie/agentic-hub-plugins/blob/f1a66c2f8f7c7e734f563124f3a8c4bd832e97b3/expert-teams/recurring-meeting-timezone-review-team/test-packages/recurring-meeting-timezone-review-team-1.0.0-native.zip) | `7fd40e9c9121331ddb268c77434fc522f59074b3fe1ac9ec9cced78bc4a951d9` |
 | [同一载荷的市场包装 ZIP](release/1.0.0/recurring-meeting-timezone-review-team-1.0.0-agent-group.zip) | `b3439f95f0d6c6f19cb36015968ce737b70d624fe06b82bac1f4ef7701ee055a` |
 
 ## 首轮测试

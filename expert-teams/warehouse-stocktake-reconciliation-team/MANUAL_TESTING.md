@@ -1,5 +1,7 @@
 # 库存盘点差异复核专家团 1.0.0 手工测试
 
+> 包存放更新（2026-12-04）：本仓保留[正式交付包](release/)。下文原生安装／测试 ZIP 及专用清单的路径和哈希属于历史记录或本地生成物，不再提供仓内下载。测试时从所选版本正式包提取原生载荷；若宿主要求 ZIP，在本地生成并逐文件核验一致性，记录本地新 ZIP 的实际哈希，不可沿用旧哈希。功能测试及截图要求继续执行。
+
 任务 `AH-20261120-warehouse-stocktake-reconciliation-team`。本页是 WorkSwarm 集成检查步骤，不表示该检查已完成。
 
 1. 确认 WorkSwarm 支持专家团及任务、文件和命令工具，且工作环境有 Python 3.10 或以上。比较原生 ZIP 的 SHA-256 与 `release/1.0.0/artifact.json`，通过「专家 → 我的专家 → 专家团 → 创建 → 上传文件创建」导入 `test-packages/warehouse-stocktake-reconciliation-team-1.0.0-native.zip`，不要上传市场包装 ZIP。安装后选择有权使用的模型。

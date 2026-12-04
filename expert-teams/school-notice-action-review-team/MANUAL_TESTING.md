@@ -1,6 +1,8 @@
 # 用户手工测试 — 家校通知变更与待办核验专家团 1.0.0
 
-使用 [中文原生 ZIP](test-packages/school-notice-action-review-team-1.0.0-native.zip)。SHA-256 为 `4f34070f46787c9c57fc421d3ad736d76d9c73c70e023bc3b5ec007c5a1964c0`。
+> 包存放更新（2026-12-04）：本仓保留[正式交付包](release/)。下文原生安装／测试 ZIP 及专用清单的路径和哈希属于历史记录或本地生成物，不再提供仓内下载。测试时从所选版本正式包提取原生载荷；若宿主要求 ZIP，在本地生成并逐文件核验一致性，记录本地新 ZIP 的实际哈希，不可沿用旧哈希。功能测试及截图要求继续执行。
+
+使用 [中文原生 ZIP（历史）](https://github.com/LasVie/agentic-hub-plugins/blob/f1a66c2f8f7c7e734f563124f3a8c4bd832e97b3/expert-teams/school-notice-action-review-team/test-packages/school-notice-action-review-team-1.0.0-native.zip)。SHA-256 为 `4f34070f46787c9c57fc421d3ad736d76d9c73c70e023bc3b5ec007c5a1964c0`。
 
 1. 在兼容 WorkSwarm 打开 **专家 → 我的专家 → 专家团 → 创建 → 上传文件创建**，选此原生 ZIP。确认中文版名称和 1.0.0。以专家团模式开启新对话，选择你获授权使用的模型和现有文件、命令工具。需要 Python 3.10 或以上。
 2. 找到安装目录或本 ZIP 解压后直接含 manifest.json、agents 与 examples 的目录。指定该目录和一个可写的测试父目录。每阶段应使用此前不存在的新子目录。

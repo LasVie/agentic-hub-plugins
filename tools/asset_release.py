@@ -306,7 +306,7 @@ def check_repo(root: Path = ROOT) -> dict:
     misplaced = sorted(root.glob("*.zip")) + sorted((root / "test-packages").rglob("*.zip"))
     require(not misplaced, "archives in wrong repository location: "
             + ", ".join(str(p.relative_to(root)) for p in misplaced)
-            + "; use the owning asset's test-packages/ or canonical releases/ directory")
+            + "; commit canonical release ZIPs only; keep native installation/test ZIPs local and untracked")
     source_count = archive_count = 0
     for area in ("skills", "plugins"):
         for f in sorted((root / area).glob("*/asset.json")):

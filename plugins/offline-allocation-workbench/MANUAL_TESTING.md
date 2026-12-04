@@ -1,5 +1,7 @@
 # 离线资源配置优化台 1.0.0 — 人工测试
 
+> 包存放更新（2026-12-04）：本仓保留[正式交付包](../../releases/agent-plugin/offline-allocation-workbench/)。下文原生安装／测试 ZIP 及专用清单的路径和哈希属于历史记录或本地生成物，不再提供仓内下载。测试时从所选版本正式包提取原生载荷；若宿主要求 ZIP，在本地生成并逐文件核验一致性，记录本地新 ZIP 的实际哈希，不可沿用旧哈希。功能测试及截图要求继续执行。
+
 要求：macOS 26+（Intel/Apple Silicon）、Python 3.11+、兼容的 WorkSwarm 原生插件 SDK。安装 `test-packages/offline-allocation-workbench-1.0.0-workswarm.zip`；市场外层ZIP不用于WorkSwarm本地导入。完整运行说明见同名原生目录内 `README.md`。
 
 本次原生ZIP SHA-256：`5bf081fdd1216bb801d855fedb9642499091cb3901255c8c1f8c3f7d9607d147`。

@@ -9,14 +9,14 @@ Shared Google Sheets tracker: [open and edit](https://docs.google.com/spreadshee
 - [`connectors/<slug>/`](connectors/README.md)：Connector（MCP / CLI / Skill-only）源码、集成及认证规范。
 - [`expert-teams/<slug>/`](expert-teams/README.md)：Expert Team 源码、成员组成、能力归属及协作测试规范；原 `teams/pc-build-team/` 已迁入，文件及已测试 ZIP 内容不变。
 - `releases/<type>/<slug>/<version>/`：当前打包器支持的 Skill / SwarmSkill / Plugin 标准 ZIP、SHA-256 和载荷清单。Connector / Expert Team 暂用各自 `release/<version>/` 保存交付包和校验记录，详见公共打包规则。
-- 各类型 `<slug>/test-packages/`：对应资产的原生安装/测试 ZIP；与当前源码不同的旧包放在 `history/` 并标明版本。装机专家团 0.2.1 保留既有原生交付包和原哈希。
+- 原生安装／测试 ZIP 及其专用清单不再入仓；需要时从正式发布包的载荷在本地生成，放在已忽略的 `.research/` 或资产 `test-packages/` 中。源码、功能测试、测试素材、报告和截图证据继续保留。装机专家团 0.2.1 的既有正式交付包和原哈希保留。
 - `plugins/<slug>/tests/fixtures/`、`skills/<slug>/tests/fixtures/`：可编辑测试输入，位于运行载荷之外。
 - `docs/deliveries/<batch>/`：跨资产交付说明，链接到各资产目录；仓库根目录不放安装 ZIP 或插件测试素材。
 - `templates/`：开发脚手架，不能作为已有成品统计。
 - `tracking/tracker.json`：同一份在线追踪表的页签及字段映射，含 Plugin Candidates；维护时仍须读取实时表头。
 - `docs/FORMAT_RESEARCH.md`：实际下载样包与官方格式依据。
 
-2026-11-03 目录整理的旧路径、新路径和原文件哈希见[迁移记录](docs/maintenance/repository-layout-20261103.json)。历史测试包只移动位置，没有重打包；当前标准发布包仍以 `releases/` 中的版本为准。
+2026-11-03 目录整理的旧路径、新路径和原文件哈希见[迁移记录](docs/maintenance/repository-layout-20261103.json)。该记录反映当时的目录状态；2026-12-04 已清理原生安装／测试包，历史报告中的旧包路径不再是当前下载入口，详见[公共打包规则](docs/PACKAGING.md#repository-locations-and-tool-coverage)。正式发布包按上面的类型目录保存。
 
 ```bash
 python -m pip install -r requirements-dev.txt

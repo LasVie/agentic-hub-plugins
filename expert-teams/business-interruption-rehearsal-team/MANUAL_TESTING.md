@@ -1,5 +1,7 @@
 # 业务中断演练与复工核验专家团 1.0.0 手工测试
 
+> 包存放更新（2026-12-04）：本仓保留[正式交付包](release/)。下文原生安装／测试 ZIP 及专用清单的路径和哈希属于历史记录或本地生成物，不再提供仓内下载。测试时从所选版本正式包提取原生载荷；若宿主要求 ZIP，在本地生成并逐文件核验一致性，记录本地新 ZIP 的实际哈希，不可沿用旧哈希。功能测试及截图要求继续执行。
+
 任务 `AH-20261120-business-interruption-rehearsal-team`。
 
 ## 安装、模型和工作目录
@@ -10,7 +12,7 @@
 
 | 测试包 | SHA-256 |
 | --- | --- |
-| [原生测试 ZIP](test-packages/business-interruption-rehearsal-team-1.0.0-native.zip) | `62d93cb9658846ccc90363cf8a5bc8a0783328b1fad8679bbaa7ffe7ab3fe56e` |
+| [原生测试 ZIP（历史）](https://github.com/LasVie/agentic-hub-plugins/blob/f1a66c2f8f7c7e734f563124f3a8c4bd832e97b3/expert-teams/business-interruption-rehearsal-team/test-packages/business-interruption-rehearsal-team-1.0.0-native.zip) | `62d93cb9658846ccc90363cf8a5bc8a0783328b1fad8679bbaa7ffe7ab3fe56e` |
 | [包装 ZIP](release/1.0.0/business-interruption-rehearsal-team-1.0.0-agent-group.zip) | `edaeadf4a6ca35b21b9bea9a39685e09581758fb1208a3a73796d848e8b6b1b6` |
 
 ## 运行样例

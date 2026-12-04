@@ -20,7 +20,7 @@ Source: `skills/<slug>/asset.json`, `provenance.json`, `SOURCE_REVIEW.md`, `TEST
 - A SwarmSkill describes cooperative skill methods/roles in its Skill format. It is not an `agent_group` package containing executable member AgentTemplates; use the Expert Team guide only if that actual asset type is being developed.
 - Included scripts, references and resources must exist and be usable from the installed payload. Keep development tests/evidence outside it and bundle applicable license/source materials inside it. Do not copy upstream instructions or media without the common source review.
 
-Use `templates/skill/` as scaffolding only. Run `asset_release.py check`, the Skill's actual functional tests and Chinese checks, then `pack` and `check-repo` as described in Shared Packaging. Wrapped releases belong in `releases/skill/<slug>/<version>/` or `releases/swarmskill/<slug>/<version>/`; native test ZIPs belong in `skills/<slug>/test-packages/`.
+Use `templates/skill/` as scaffolding only. Run `asset_release.py check`, the Skill's actual functional tests and Chinese checks, then `pack` and `check-repo` as described in Shared Packaging. Commit wrapped releases in `releases/skill/<slug>/<version>/` or `releases/swarmskill/<slug>/<version>/`. Generate any needed native test ZIP locally; do not commit it or its companion manifest.
 
 Test discovery and invocation in the actual target WorkSwarm, included scripts and resource paths, representative Chinese inputs, outputs and failure cases. For SwarmSkill, exercise the declared roles and handoff behavior instead of checking frontmatter alone. Preserve the exact tested package and collect user confirmation and original screenshots under AGENTS.md.
 

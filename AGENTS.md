@@ -29,6 +29,8 @@ Read this entire AGENTS.md for the common workflow, permissions, licensing, evid
 
 For Build or Submit, also read [the shared packaging contract](docs/PACKAGING.md). Read another type's guide only when changing that type or investigating a concrete integration with it. During candidate screening, use the relevant guide when needed to distinguish capabilities; do not preload all type specifications. For cross-type packages, validate each embedded component under its actual format without creating duplicate tracker records. Pure repository maintenance reads only the guides relevant to the maintenance.
 
+**Archive retention.** Commit the canonical Hub delivery ZIP and its artifact record at the type-specific release path. Do not commit separate native installation/test ZIPs, their historical copies, or companion manifests for those local ZIPs. Generate them locally only when the target host requires them; `test-packages/` is ignored for local work. Preserve source, functional tests, fixtures, test reports, original screenshot evidence and the existing confirmation/acceptance gates. See Shared Packaging for testing the release payload and reading historical package references.
+
 These guides specify package structure and type-specific validation; they do not replace or relax the Review → Build → Submit gates, Chinese editions, source/license review, user test confirmation, screenshot collection, Project Lead acceptance, cancellation rules, or official-catalog-only Asset Ledger updates in this file. Contributors still stop at the GitHub handoff; Song Haoran handles Hub operations.
 
 ## Chinese Test and Final Packages; Functional Naming

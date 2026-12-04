@@ -1,6 +1,8 @@
 # 人工测试 · 分时用电账单复核专家团 v1.0.0
 
-- 安装：[原生 ZIP](test-packages/tou-bill-review-team-1.0.0-native.zip)，SHA-256 `8281f525470dfa86164f444cead9f7320fdd5c779283f64b5791c0f3d142ec9e`。
+> 包存放更新（2026-12-04）：本仓保留[正式交付包](release/)。下文原生安装／测试 ZIP 及专用清单的路径和哈希属于历史记录或本地生成物，不再提供仓内下载。测试时从所选版本正式包提取原生载荷；若宿主要求 ZIP，在本地生成并逐文件核验一致性，记录本地新 ZIP 的实际哈希，不可沿用旧哈希。功能测试及截图要求继续执行。
+
+- 安装：[原生 ZIP（历史）](https://github.com/LasVie/agentic-hub-plugins/blob/f1a66c2f8f7c7e734f563124f3a8c4bd832e97b3/expert-teams/tou-bill-review-team/test-packages/tou-bill-review-team-1.0.0-native.zip)，SHA-256 `8281f525470dfa86164f444cead9f7320fdd5c779283f64b5791c0f3d142ec9e`。
 - [规范 ZIP](release/1.0.0/tou-bill-review-team-1.0.0.zip) SHA-256 `f184969266e41f8f1110ab64f057c3c90c608a19d90102d6ce4e7a55ac87efc6`。
 
 1. 打开已配置授权模型的 WorkSwarm，选择「专家管理 → 我的专家 → 专家团 → 创建 → 上传文件创建」，保持「专家团」，上传原生 ZIP。确认已安装 v1.0.0，显示主理人、电表读数核查员、分时费率计算员及独立费用复核员。

@@ -15,18 +15,19 @@ ASSET = ROOT/'plugins/biorxiv-catalog'
 PAYLOAD = ASSET/'biorxiv-catalog'
 
 class BiorxivPackageTests(unittest.TestCase):
-    def test_native_and_market_archives_match_source_and_records(self):
-        expected = {p.relative_to(PAYLOAD).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in PAYLOAD.rglob('*') if p.is_file()}
-        native = ASSET/'test-packages/biorxiv-catalog-1.0.0-native.zip'
-        release = ROOT/'releases/agent-plugin/biorxiv-catalog/1.0.0/biorxiv-catalog-1.0.0.zip'
-        for archive,prefix in ((native,''),(release,'biorxiv-catalog/biorxiv-catalog/')):
-            with zipfile.ZipFile(archive) as z:
-                self.assertIsNone(z.testzip())
-                actual = {name[len(prefix):]:hashlib.sha256(z.read(name)).hexdigest() for name in z.namelist() if name.startswith(prefix) and (not prefix or name!='biorxiv-catalog/plugin.yaml')}
-                self.assertEqual(actual,expected)
-        record = json.loads((ASSET/'test-packages/native-artifact.json').read_text(encoding='utf-8'))
-        self.assertEqual(record['sha256'],hashlib.sha256(native.read_bytes()).hexdigest())
-        self.assertEqual(record['payload_sha256'],expected)
+    def test_market_archive_matches_source_and_release_record(self):
+        expected = {p.relative_to(PAYLOAD).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest()
+                    for p in PAYLOAD.rglob('*') if p.is_file()}
+        release = ROOT / 'releases/agent-plugin/biorxiv-catalog/1.0.0/biorxiv-catalog-1.0.0.zip'
+        prefix = 'biorxiv-catalog/biorxiv-catalog/'
+        with zipfile.ZipFile(release) as archive:
+            self.assertIsNone(archive.testzip())
+            actual = {name[len(prefix):]: hashlib.sha256(archive.read(name)).hexdigest()
+                      for name in archive.namelist() if name.startswith(prefix) and not name.endswith('/')}
+        self.assertEqual(actual, expected)
+        record = json.loads((release.parent / 'artifact.json').read_text(encoding='utf-8'))
+        self.assertEqual(record['sha256'], hashlib.sha256(release.read_bytes()).hexdigest())
+        self.assertEqual(record['payload_sha256'], expected)
 
     def test_real_sdk_business_suite_in_fresh_process(self):
         if not all(importlib.util.find_spec(name) is not None for name in ('openjiuwen','mcp','jsonschema','httpx')):
