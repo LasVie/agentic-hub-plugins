@@ -1,0 +1,30 @@
+{
+  "package_type": "agent_template",
+  "name": "leader",
+  "description": "核对用户的参赛名单与场地，按顺序派给编排员、复核员，只交付复核通过的赛程。",
+  "display_name": {
+    "zh": "赛务负责人",
+    "en": "Tournament Lead"
+  },
+  "display_description": {
+    "zh": "核对用户的参赛名单与场地，按顺序派给编排员、复核员，只交付复核通过的赛程。",
+    "en": "Check entries, delegate each stage in order and release verified fixtures."
+  },
+  "persona": {
+    "dir": "persona"
+  },
+  "tools": [
+    {
+      "file": "tools/stage.py",
+      "class": "StageTool",
+      "display_name": {
+        "zh": "名单预检",
+        "en": "Check entries"
+      },
+      "display_description": {
+        "zh": "检查队伍与场地名单是否可用于编排。",
+        "en": "Validate team and court lists."
+      }
+    }
+  ]
+}

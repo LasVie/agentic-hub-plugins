@@ -1,0 +1,13 @@
+{
+  "name": "round-robin-tournament-team",
+  "version": "1.0.1",
+  "type": "agent-group",
+  "display_name": "循环赛赛程编排专家团",
+  "description": "根据参赛名单和固定场地编排单循环赛，独立核验对阵覆盖、轮空和场地冲突，交付中文赛程表。",
+  "publisher": "Nguyen Trung Dung",
+  "category": "productivity",
+  "tags": ["赛事编排", "单循环赛", "场地分配"],
+  "members": ["leader", "planner", "reviewer"],
+  "candidate_id": null,
+  "task_id": "AH-20261203-round-robin-tournament-team"
+}

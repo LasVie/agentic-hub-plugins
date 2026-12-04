@@ -1,0 +1,7 @@
+{
+  "mode": "native",
+  "permission_status": "not_applicable",
+  "upstreams": [],
+  "license_evidence": [],
+  "notes": "根据用户选定的独立需求开发。包中不分发第三方工具、SDK、图像或真实赛事数据。打包 CLI 与宿主运行库不随包分发。"
+}

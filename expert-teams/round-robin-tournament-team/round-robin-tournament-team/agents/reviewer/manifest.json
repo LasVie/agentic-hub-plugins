@@ -1,0 +1,30 @@
+{
+  "package_type": "agent_template",
+  "name": "reviewer",
+  "description": "从原始名单独立核对草案的对阵、轮次、轮空和场地占用，报告是否可交付。",
+  "display_name": {
+    "zh": "赛程复核员",
+    "en": "Fixture Reviewer"
+  },
+  "display_description": {
+    "zh": "从原始名单独立核对草案的对阵、轮次、轮空和场地占用，报告是否可交付。",
+    "en": "Check the draft against the original entries, including pairs, byes and court use."
+  },
+  "persona": {
+    "dir": "persona"
+  },
+  "tools": [
+    {
+      "file": "tools/stage.py",
+      "class": "StageTool",
+      "display_name": {
+        "zh": "独立核验赛程",
+        "en": "Verify fixtures"
+      },
+      "display_description": {
+        "zh": "根据两份原始名单独立检查指定的赛程草案。",
+        "en": "Check the supplied fixture draft against the original lists."
+      }
+    }
+  ]
+}
