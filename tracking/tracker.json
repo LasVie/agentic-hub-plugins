@@ -141,14 +141,9 @@
     "Agentic Hub Submission Screenshot"
   ],
   "completion_gates": [
-    "named owner and original/final name mapping verified",
-    "PR actually merged",
-    "functional tests passed",
-    "explicit user test-completion confirmation for the current version and final ZIP SHA-256, with known blocking issues resolved",
-    "real test-screenshot evidence links accessible",
-    "Project Lead acceptance evidenced by Song Haoran's verified corresponding-version Hub submission screenshot or explicit acceptance; no duplicate verbal approval",
-    "linked development task/candidate/report readback verification; Asset Ledger registration is separate",
-    "linked candidate owners, task IDs and delivery state synchronized when applicable"
+    "Verified corresponding asset/version publicly listed on the official Agentic Hub marketplace is sufficient for Completed / Accepted; no missing PR, test evidence, archive or separate confirmation may block or reopen a published task.",
+    "Without a verified public listing, apply pre_publication_completion_gates to the GitHub handoff.",
+    "Synchronize the original task, applicable first-delivery candidate (Delivered), report, actual date basis and Asset Ledger by stable IDs; verify readback without inventing evidence."
   ],
   "asset_identity": {
     "pre_hub": "repo:<type>:<slug>",
@@ -208,7 +203,7 @@
       "Planned": "A linked development task exists; first delivery is still open.",
       "Deferred": "Explicit Project Lead decision to defer the candidate as a whole. A member's personal wish to develop later is released to To Evaluate instead.",
       "Excluded": "Explicit Project Lead rejection, verified full functional coverage, or cancellation due to intrinsic WorkSwarm/host incompatibility or license/permission barriers. Cancellation cases release Owner to Unassigned and remove the cancelled live task link, preserving reasons/evidence and unrelated active work.",
-      "Delivered": "Contributor first-delivery gates and Project Lead acceptance passed; a verified corresponding-version Hub submission screenshot supplied by Song Haoran counts as acceptance without another verbal approval. Synchronize original task/candidate/report records. Official-catalog registration is separate; track later upgrades in separate tasks."
+      "Delivered": "Verified corresponding public marketplace listing is sufficient for first-delivery Delivered and matching task Completed / Accepted, even if historical handoff archives are incomplete. An accepted unpublished handoff may also qualify under pre-publication gates. Preserve distinct later upgrades and other live task scope."
     },
     "finish_fields": [
       "Owner",
@@ -233,7 +228,7 @@
       "Verified Version (Research Snapshot)",
       "Research Provenance"
     ],
-    "evidence": "Test-evidence links stay in the linked development task; record merged PR, version, asset ID and GitHub handoff status in candidate notes. Synchronize real Hub information only when supplied by Song Haoran.",
+    "evidence": "Preserve actual test/PR evidence and record known version/asset IDs in linked records. Independently verified public listing text with the official URL is sufficient for published-task completion; never invent missing archives.",
     "not_applicable": "Independent plugin requirements may have no candidate. Pure repository maintenance skips candidate and task tracking entirely; do not invent either record.",
     "restore_rule": "Never overwrite live claims, owners, statuses, links or notes with the initial import snapshot.",
     "duplicate_check_options_snapshot": [
@@ -372,10 +367,10 @@
         "sync development task, candidate and report records; leave Asset Ledger unchanged",
         "hand off merged release, Chinese display name/naming map, version/hash, instructions and test evidence",
         "record Project Lead acceptance from his verified corresponding-version Hub submission screenshot or explicit acceptance; synchronize actual date and Final Plugin Name",
-        "mark Completed/Delivered only when contributor completion gates pass"
+        "mark Completed / Accepted and applicable first-delivery Delivered immediately after corresponding public marketplace verification; for unpublished handoffs apply pre-publication completion gates"
       ],
       "pending_status": "Awaiting Acceptance",
-      "final_acceptance": "Song Haoran supplying/uploading a verified Hub submission screenshot for the corresponding delivered asset/version counts as Accepted, including an agent explicitly acting at his request. Verify actual images, version/hash association and permanent PR evidence links; do not require another verbal approval or infer authority from a GitHub author name alone. Explicit lead acceptance without a Hub image also remains valid. Preserve all other delivery gates. Official public-catalog inclusion is a separate Asset Ledger gate.",
+      "final_acceptance": "Verified corresponding public Agentic Hub marketplace listing establishes Completed / Accepted without additional handoff/test evidence. Song Haoran's matching verified submission screenshot or explicit handoff acceptance remains valid acceptance before publication; use pre-publication completion gates only for unpublished work.",
       "legacy_tasks": "Preserve historical PRs, merges, claims and progress. Never invent past test confirmation or screenshots. New pushes/PRs/package versions must satisfy the complete gate; for existing open PRs collect and attach missing test evidence before merge. Do not resubmit an identical already merged ZIP. Later Hub submission/ledger registration remain Project Lead-owned.",
       "pre_pr_materials": [
         "confirmed member/owner and linked task/candidate identity",
@@ -391,7 +386,7 @@
         "value": "Accepted",
         "hub_evidence_field": "Agentic Hub Submission Screenshot",
         "date_field": "Completed Date",
-        "date_rule": "Use the actual acceptance/evidence-upload date in Asia/Singapore once all completion gates pass. Backfill existing verified screenshots using their original date and record the new rule/synchronization date in reports. If a date is unknown, report it rather than inventing one.",
+        "date_rule": "Use the evidenced completion/publication date; if unknown use the actual reconciliation date and identify it as reconciliation, without inventing earlier dates. For an accepted unpublished handoff use the actual evidenced acceptance date in Asia/Singapore.",
         "non_qualifying": [
           "blank/broken evidence link",
           "test-only image",
@@ -400,7 +395,7 @@
           "draft screenshot",
           "unresolved explicit rejection or identity conflict"
         ],
-        "sync": "Record evidence basis, date, final name and version/hash in the original task/candidate/report; verify readback. Keep a still-blocked task Awaiting Acceptance and record the actual lead acceptance/date in its report until remaining delivery gates pass."
+        "sync": "Publicly listed matching asset/version: set Completed / Accepted immediately, record public verification text/URL and known or reconciliation date, and synchronize original task/candidate/report. Missing archival evidence never blocks this completion. Apply outstanding handoff gates only to unpublished work."
       }
     },
     "maintenance_exception": "Pure repository maintenance uses a maintenance PR only; plugin user-test confirmation, ZIP/evidence gates, plugin task/report registration and candidate/asset updates do not apply.",
@@ -454,14 +449,14 @@
     "owner": "Song Haoran",
     "scope": "Agentic Hub submission, publication and associated Hub evidence are handled personally by the Project Lead.",
     "contributor_rule": "Contributors and their agents deliver tested Hub-compatible packages through GitHub. Do not perform Hub operations or ask contributors to do them.",
-    "completion_rule": "Hub operations are not contributor responsibilities. Song Haoran's verified submission screenshot counts as lead acceptance; no extra verbal approval is required. Asset Ledger updates wait for actual official public-catalog presence, independently of contributor acceptance."
+    "completion_rule": "Song Haoran owns Hub operations. A verified corresponding public marketplace listing is sufficient for Completed / Accepted and applicable first-delivery Delivered. Missing PR/test archives do not block published work. A matching lead submission screenshot can establish earlier handoff acceptance; ledger registration still requires public catalog verification."
   },
   "screenshot_evidence": {
     "storage": "Original full-resolution images attached to the delivery PR body or dedicated evidence comments.",
-    "tracker_values": "Evidence permalinks only in both screenshot columns; no embedded images, IMAGE formulas, local paths, base64, temporary signed image URLs or Drive links.",
+    "tracker_values": "Test Screenshot uses verified original-image PR permalinks. Agentic Hub Submission Screenshot preserves real evidence links or, for verified public listings, written verification with the official exact-version URL and check date. No embedded images, IMAGE formulas, local paths, base64, temporary signed URLs or Drive links.",
     "test": "After user test completion, proactively request missing/invalid original test screenshots. Verify task/version, readability and key results; receive originals before delivery push/PR creation.",
-    "hub": "Reserved for real corresponding-version Hub evidence supplied by Song Haoran or an agent explicitly acting at his request; verify actual image and PR permalink, then apply Accepted and the actual upload date. Do not ask contributors to supply it.",
-    "completion": "Missing test screenshots block Submit/push/PR; missing verified PR test attachments/links block merge and Completed/Delivered. Test images do not replace explicit user test completion. A verified Hub submission screenshot from Song Haoran establishes lead acceptance; official catalog presence is verified separately before ledger registration.",
+    "hub": "For a verified public marketplace listing, record a written verification and exact official asset/version URL; no additional screenshot is required for Completed / Accepted. Preserve genuine Song Haoran-supplied screenshot permalinks when present. Do not ask contributors to perform Hub submission.",
+    "completion": "Verified corresponding public listing is sufficient for Completed / Accepted regardless of missing PR/test/screenshot archives. Before publication, retain normal original test-image, explicit confirmation, PR creation and merge gates. Do not invent past evidence.",
     "legacy": "Preserve old evidence until originals are safely attached to an allowed delivery PR and replacement links verified.",
     "pre_pr": "Collect original screenshots in the conversation/local handoff before a delivery PR exists. A PR permalink is generated only after the complete materials gate allows PR creation. Record receipt/missing items in reports; never put local paths/images in tracker screenshot fields.",
     "upload_timing": "Attach collected originals when creating the delivery PR, verify actual images/permalinks, and write/read back Test Screenshot links before merging."
@@ -491,7 +486,7 @@
     "write": "Append New Asset or update the matching existing catalog asset once; preserve Historical Asset/New Asset cohorts, stable IDs and existing internal mapping. Use the actual Hub detail URL as source and record the actual catalog-check/registration date. For an unpublished upgrade retain the previously verified public version.",
     "identity": "Real Hub ID/detail URL required for catalog verification; preserve any established internal ID and record the actual Hub ID mapping in linked records. No invented public references or PR-only ledger sources.",
     "reconciliation": "On authorized cleanup, compare against a complete live official catalog and re-read targets by stable ID. Remove confirmed non-catalog ledger rows, retaining development/candidate/PR evidence and audit explanation. Restore the verified public version for an erroneous unpublished upgrade. Do not remove on a network error or name-only absence, or restore cleaned live rows from historical snapshots.",
-    "follow_up": "Synchronize original task/candidate/report links, real evidence and final names. A lead submission screenshot can establish acceptance while catalog registration remains pending. Never create duplicate plugin tasks or reopen accepted work solely for later catalog synchronization."
+    "follow_up": "Verified public catalog listing both qualifies Asset Ledger registration and completes the corresponding task (Completed / Accepted) plus applicable first-delivery candidate (Delivered), regardless of historical archive gaps. Synchronize original records; do not create duplicate tasks or reopen published work for archive backfill."
   },
   "package_language": {
     "test_package": "Simplified Chinese",
@@ -507,5 +502,26 @@
     "stable_identity": "Preserve original research names and established Candidate IDs, Task IDs, Asset IDs and existing internal IDs.",
     "retest": "Changes to packaged names after user testing require rebuilding and renewed user confirmation plus applicable screenshots.",
     "task_field": "Development Tasks / Final Plugin Name: record the actual chosen Chinese package display name; verify the official Hub display name when available and retain any package/Hub difference in naming notes. Applies to Skills/SwarmSkills/Plugins; leave undecided names blank, preserve original candidate names and stable IDs."
+  },
+  "pre_publication_completion_gates": [
+    "named owner and original/final name mapping verified",
+    "PR actually merged",
+    "functional tests passed",
+    "explicit user test-completion confirmation for the current version and final ZIP SHA-256, with known blocking issues resolved",
+    "real test-screenshot evidence links accessible",
+    "Project Lead acceptance evidenced by Song Haoran's verified corresponding-version Hub submission screenshot or explicit acceptance; no duplicate verbal approval",
+    "linked development task/candidate/report readback verification; Asset Ledger registration is separate",
+    "linked candidate owners, task IDs and delivery state synchronized when applicable"
+  ],
+  "public_marketplace_completion": {
+    "priority": "Project Lead instruction 2026-12-04; overrides handoff-material completion holds for already publicly listed assets.",
+    "trigger": "Verify the corresponding asset/version or agreed task scope in the official public Agentic Hub marketplace. An older listing does not complete an unpublished upgrade.",
+    "task_status": "Completed",
+    "project_lead_acceptance": "Accepted",
+    "candidate_status": "Delivered",
+    "hub_evidence": "A written verified-public-listing statement with the exact official asset/version URL and check date may replace a missing Hub screenshot. Preserve existing genuine screenshot links.",
+    "missing_materials": "Missing PR, original test screenshot, archive or separate current-package confirmation records are optional backfill; never keep or reopen an already published task as incomplete for these gaps.",
+    "date": "Use the evidenced completion/publication date; if unknown use the actual reconciliation date and identify it as reconciliation, without inventing earlier dates.",
+    "development": "Normal development, testing, licensing and delivery requirements remain in force for new unpublished work. Never fabricate missing historical evidence."
   }
 }
