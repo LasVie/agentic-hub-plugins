@@ -1,5 +1,7 @@
 # WorkSwarm 实机测试 — 岗位培训资质核验专家团 1.0.5
 
+> 包存放更新（2026-12-04）：本仓保留[正式交付包](release/)。下文原生安装／测试 ZIP 及专用清单的路径和哈希属于历史记录或本地生成物，不再提供仓内下载。测试时从所选版本正式包提取原生载荷；若宿主要求 ZIP，在本地生成并逐文件核验一致性，记录本地新 ZIP 的实际哈希，不可沿用旧哈希。功能测试及截图要求继续执行。
+
 使用 `test-packages/training-qualification-coverage-team-1.0.5-native.zip`，不要导入 Agentic Hub 包装 ZIP。WorkSwarm 英文界面：Experts → My Experts → Expert Teams → Create → Create from file。核对显示名称与版本，偏好回复语言设为简体中文。每个场景开启独立新会话，使用本地磁盘上的独立空输出目录。不要把预期答案放进提示。不要沿用旧版聊天或截图。如果无法加载核验工具，请保存实际错误，不要用终端绕行。
 
 ## 场景 1：正常文件，存在覆盖缺口

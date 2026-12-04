@@ -4,7 +4,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 const repo=path.resolve(fileURLToPath(new URL('../..',import.meta.url)));
-const defs=JSON.parse(fs.readFileSync(path.join(repo,'tools/dev_five_config.json')));
+const defs=JSON.parse(fs.readFileSync(path.join(repo,'tools/dev_five_config.json'))).map(d=>({...d,asset_version:JSON.parse(fs.readFileSync(path.join(repo,'plugins',d.slug,'asset.json'))).version}));
 const own=new Set(defs.map(d=>d.slug));
 export function rpc(method,params={}){
  return new Promise((resolve,reject)=>{
@@ -22,7 +22,8 @@ const before=await rpc('config.get'),beforePlugins=(await rpc('plugin_packages.l
 report.configBeforeSha256=digest(before);
 report.otherCatalogBefore=beforePlugins.filter(p=>!own.has(p.id)).map(p=>({id:p.id,version:p.version,installed:p.installed}));
 for(const d of defs){
- const native=path.join(repo,'plugins',d.slug,'test-packages',d.slug+'-'+d.asset_version+'-workswarm.zip');
+ const native=path.join(repo,'.research/dev-five/native',d.slug+'-'+d.asset_version+'-workswarm.zip');
+ if(!fs.existsSync(native))throw Error('Generate local test ZIPs first: python tools/dev_five/verify_payloads.py --native-output .research/dev-five/native');
  const previous=beforePlugins.find(p=>p.id===d.slug);
  const prior=previous?await rpc('plugin_packages.show',{id:d.slug}):null;
  const currentVersion=prior?(prior.package||prior).version:null;

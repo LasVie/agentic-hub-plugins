@@ -12,4 +12,7 @@ dist/
 !/plugins/postgres-local-lab/postgres-local-lab/vendor/pglite/dist/**
 .pytest_cache/
 
+# Native installation/test archives and companion manifests are local outputs.
+**/test-packages/
+
 # releases/ 下的交付 ZIP 必须进入 PR；不要全局忽略 *.zip。

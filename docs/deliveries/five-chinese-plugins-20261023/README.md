@@ -8,13 +8,15 @@ The remote repository was public when this delivery was prepared; its visibility
 
 ## Assets and exact packages
 
-| Asset | Candidate / task | Native desktop ZIP | Hub-wrapper ZIP |
-| --- | --- | --- | --- |
-| 行动优先表达 (`action-first-mode`) | CAND-DSH-221 / AH-20261023-action-first-mode | [native](../../../plugins/action-first-mode/test-packages/action-first-mode-1.0.0-native.zip) | [Hub](../../../releases/agent-plugin/action-first-mode/1.0.0/action-first-mode-1.0.0.zip) |
-| 交互图谱校验与交付 (`archify-graph-tools`) | CAND-DSH-193 / AH-20261023-archify-graph-tools | [native](../../../plugins/archify-graph-tools/test-packages/archify-graph-tools-1.0.0-native.zip) | [Hub](../../../releases/agent-plugin/archify-graph-tools/1.0.0/archify-graph-tools-1.0.0.zip) |
-| 本地五子棋 (`gomoku-local`) | CAND-DSH-336 / AH-20261023-gomoku-local | [native](../../../plugins/gomoku-local/test-packages/gomoku-local-1.0.0-native.zip) | [Hub](../../../releases/agent-plugin/gomoku-local/1.0.0/gomoku-local-1.0.0.zip) |
-| 电机方案粗筛 (`motor-l0-screening`) | CAND-DSH-135 / AH-20261023-motor-l0-screening | [native](../../../plugins/motor-l0-screening/test-packages/motor-l0-screening-1.0.0-native.zip) | [Hub](../../../releases/agent-plugin/motor-l0-screening/1.0.0/motor-l0-screening-1.0.0.zip) |
-| Qt 开发审校 (`qt-dev-review`) | CAND-CLD-095 / AH-20261023-qt-dev-review | [native](../../../plugins/qt-dev-review/test-packages/qt-dev-review-1.0.0-native.zip) | [Hub](../../../releases/agent-plugin/qt-dev-review/1.0.0/qt-dev-review-1.0.0.zip) |
+Native installation/test ZIPs were removed from the current tree on 2026-12-04. The canonical releases below remain unchanged. Historical hashes and test records remain valid; generate any required installation ZIP locally from the matching release payload.
+
+| Asset | Candidate / task | Hub-wrapper ZIP |
+| --- | --- | --- |
+| 行动优先表达 (`action-first-mode`) | CAND-DSH-221 / AH-20261023-action-first-mode | [Hub](../../../releases/agent-plugin/action-first-mode/1.0.0/action-first-mode-1.0.0.zip) |
+| 交互图谱校验与交付 (`archify-graph-tools`) | CAND-DSH-193 / AH-20261023-archify-graph-tools | [Hub](../../../releases/agent-plugin/archify-graph-tools/1.0.0/archify-graph-tools-1.0.0.zip) |
+| 本地五子棋 (`gomoku-local`) | CAND-DSH-336 / AH-20261023-gomoku-local | [Hub](../../../releases/agent-plugin/gomoku-local/1.0.0/gomoku-local-1.0.0.zip) |
+| 电机方案粗筛 (`motor-l0-screening`) | CAND-DSH-135 / AH-20261023-motor-l0-screening | [Hub](../../../releases/agent-plugin/motor-l0-screening/1.0.0/motor-l0-screening-1.0.0.zip) |
+| Qt 开发审校 (`qt-dev-review`) | CAND-CLD-095 / AH-20261023-qt-dev-review | [Hub](../../../releases/agent-plugin/qt-dev-review/1.0.0/qt-dev-review-1.0.0.zip) |
 
 The full SHA-256 values, pinned sources, licenses, source-to-Chinese naming mappings, session IDs, confirmation Report IDs and per-image hashes are in [delivery.json](delivery.json). Native ZIPs install from WorkSwarm My Extensions; canonical release ZIPs include the Agentic Hub outer wrapper and are reserved for the Project Lead's later Hub work. All213runtime files match across source, native ZIP, Hub ZIP and the actual desktop installations.
 

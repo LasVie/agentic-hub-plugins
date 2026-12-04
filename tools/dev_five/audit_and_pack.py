@@ -101,7 +101,7 @@ Source/distribution evidence is collected; actual final ZIP extraction, runtime 
     for cache in root.rglob('__pycache__'):shutil.rmtree(cache)
     subprocess.run([sys.executable,'tools/asset_release.py','check',str(outer)],cwd=REPO,check=True)
     subprocess.run([sys.executable,'tools/asset_release.py','pack',str(outer)],cwd=REPO,check=True)
-    native=outer/'test-packages'/(d['slug']+'-'+asset_version+'-workswarm.zip');native.parent.mkdir(exist_ok=True)
+    native=REPO/'.research/dev-five/native'/(d['slug']+'-'+asset_version+'-workswarm.zip');native.parent.mkdir(parents=True,exist_ok=True)
     with zipfile.ZipFile(native,'w',zipfile.ZIP_DEFLATED,compresslevel=9) as z:
         for p in sorted(root.rglob('*')):
             if p.is_file():

@@ -1,5 +1,7 @@
 # WorkSwarm 1.1.0 修复版测试
 
+> 包存放更新（2026-12-04）：本仓保留[正式交付包](../../releases/agent-plugin/pdf-viewer/)。下文原生安装／测试 ZIP 及专用清单的路径和哈希属于历史记录或本地生成物，不再提供仓内下载。测试时从所选版本正式包提取原生载荷；若宿主要求 ZIP，在本地生成并逐文件核验一致性，记录本地新 ZIP 的实际哈希，不可沿用旧哈希。功能测试及截图要求继续执行。
+
 导入 `test-packages/pdf-viewer-1.1.0-native.zip`，确认 **PDF阅览与批注助手 / 1.1.0**，新建会话并选择插件。不要用 releases 市场包装 ZIP 导入。新版只有一个原生工具 `pdf_review`，使用 PNG 预览与确认，不会弹出旧 MCP 查看器。
 
 先准备 PDF，再搜索。可将 `test-packages/workswarm-test-files/` 的 sample.pdf、test-form.pdf、test-signature.png 复制到当前工作目录。同名文件已存在时使用新的测试子目录，不覆盖原文件。

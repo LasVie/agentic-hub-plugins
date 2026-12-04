@@ -10,7 +10,7 @@ Owner: Song Haoran. Selected 2026-11-02; final verification 2026-11-03 (Asia/Sin
 | 前端包体积透视台 (`bundle-insight`) | 1.0.4 | CAND-EXT-009 | The installed UI loaded actual Rollup/Visualizer statistics, rendered the treemap, selected /catalog.js and displayed its importer /app.js. |
 | 网页 3D 模型瘦身台 (`web3d-asset-lab`) | 1.0.4 | CAND-EXT-010 | The installed Three.js UI rendered both actual models. |
 
-The native WorkSwarm ZIPs are in each plugin's test-packages/. The canonical Hub wrapper ZIPs and artifact records are in releases/agent-plugin/<slug>/<version>/. Both forms contain exactly the same runtime files. See package-verification.json for all ZIP hashes and byte-for-byte source/canonical/native/installed equality.
+The canonical Hub wrapper ZIPs and artifact records are in releases/agent-plugin/<slug>/<version>/. Native WorkSwarm test ZIPs are no longer tracked. The historical package-verification.json records the original ZIP hashes and byte-for-byte source/canonical/native/installed equality. Current verification uses the canonical release and source; when host installation requires it, generate a new local native ZIP from that same verified payload.
 
 ## Validation
 
@@ -30,6 +30,8 @@ python -m unittest discover -s tests -p test_dev_workbenches.py -v
 python tools/dev_five/verify_payloads.py --extract .research/dev-five/check
 DEV_WORKBENCH_PAYLOAD_ROOT="$PWD/.research/dev-five/check" python -m unittest discover -s tests -p test_dev_workbenches.py -v
 python tools/asset_release.py check-repo
+# Only when native host installation is needed; these outputs stay local.
+python tools/dev_five/verify_payloads.py --native-output .research/dev-five/native
 ```
 
 To compare a running installation, add --installed-root <the actual host plugin_packages/local directory> to verify_payloads.py. Do not guess or write directly to host installation directories. Each plugin's MANUAL_TESTING.md explains the Chinese UI flow and limits.

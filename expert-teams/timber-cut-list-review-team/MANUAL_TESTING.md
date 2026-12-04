@@ -1,8 +1,10 @@
 # v1.0.0 人工测试
 
+> 包存放更新（2026-12-04）：本仓保留[正式交付包](release/)。下文原生安装／测试 ZIP 及专用清单的路径和哈希属于历史记录或本地生成物，不再提供仓内下载。测试时从所选版本正式包提取原生载荷；若宿主要求 ZIP，在本地生成并逐文件核验一致性，记录本地新 ZIP 的实际哈希，不可沿用旧哈希。功能测试及截图要求继续执行。
+
 任务 `AH-20261119-timber-cut-list-review-team` · Cai Zhenze
 
-- [隔离 WorkSwarm](http://127.0.0.1:6585/) 已预装 1.0.0。专家管理 → 我的专家 → 专家团，核对名称与四名成员。若在另一已授权实例测试，使用创建 → 上传文件创建，类别保持「专家团」，选择 [原生 ZIP](test-packages/timber-cut-list-review-team-1.0.0-native.zip)。
+- [隔离 WorkSwarm](http://127.0.0.1:6585/) 已预装 1.0.0。专家管理 → 我的专家 → 专家团，核对名称与四名成员。若在另一已授权实例测试，使用创建 → 上传文件创建，类别保持「专家团」，选择 [原生 ZIP（历史）](https://github.com/LasVie/agentic-hub-plugins/blob/f1a66c2f8f7c7e734f563124f3a8c4bd832e97b3/expert-teams/timber-cut-list-review-team/test-packages/timber-cut-list-review-team-1.0.0-native.zip)。
 - 原生 SHA-256 `917a0db257030bdbea9c82e9debce9994fcefc6ff71625115df3dbc035f9c01e`。规范包装 [ZIP](release/1.0.0/timber-cut-list-review-team-1.0.0.zip) SHA-256 `1f32a70c78847bf6be87641b270148bae1cc29ae4317791bc3145d2fe0335387`。精确文件记录见 [artifact.json](release/1.0.0/artifact.json)。
 - 真实团队测试请选择你授权的模型。6585 的默认模型是本地固定响应测试夹具。可在隔离实例中自行配置授权模型，或使用另一已配置的 WorkSwarm 实例；不需要导入任何其他实例的凭据。
 

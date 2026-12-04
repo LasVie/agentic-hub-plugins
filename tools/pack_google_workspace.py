@@ -1,7 +1,8 @@
-"""Create the connector's exact native and official agent-mcp wrapped ZIPs.
+"""Create the connector's official agent-mcp wrapped release ZIP.
 
 Run only after SOURCE_REVIEW.md and TEST_REPORT.md are ready. No credentials,
 OAuth, provider requests, host modifications or publishing occur here.
+A native ZIP is checked in temporary scratch only and is not a deliverable.
 """
 from __future__ import annotations
 
@@ -138,10 +139,9 @@ def build(asset_dir: Path, cli: Path, cli_python: Path) -> dict:
         "description": manifest["description"], "runtime": {"type": "agent-mcp"},
         "metadata": {"author": asset["owner"], "tags": ["办公协作", "Google Workspace", "浏览器授权"]},
     }
-    native_target = asset_dir / "test-packages" / f"{name}-{version}-native.zip"
     wrapped_target = asset_dir / "release" / version / f"{name}-{version}-agent-mcp.zip"
     artifact_target = wrapped_target.parent / "artifact.json"
-    if any(path.exists() for path in (native_target, wrapped_target, artifact_target)):
+    if any(path.exists() for path in (wrapped_target, artifact_target)):
         raise FileExistsError("Final artifacts already exist; preserve their bytes. Review explicitly before rebuilding a version.")
     commands = []
     checks = []
@@ -205,7 +205,7 @@ def build(asset_dir: Path, cli: Path, cli_python: Path) -> dict:
             commands.append(command)
             checks.append({"step": "javascript_preflight_" + label, "output": run(command)})
         records = []
-        for form, source, target in (("native", native, native_target), ("agent-mcp_wrapped", wrapped, wrapped_target)):
+        for form, source, target in (("agent-mcp_wrapped", wrapped, wrapped_target),):
             records.append({"form": form, "path": target.relative_to(REPOSITORY).as_posix(), "filename": target.name, "sha256": sha256(source.read_bytes()), "size_bytes": source.stat().st_size})
         artifact = {
             "schema_version": 1, "asset_type": "agent-mcp", "name": name,
@@ -221,7 +221,7 @@ def build(asset_dir: Path, cli: Path, cli_python: Path) -> dict:
         }
         created = []
         try:
-            for source, target in ((native, native_target), (wrapped, wrapped_target)):
+            for source, target in ((wrapped, wrapped_target),):
                 target.parent.mkdir(parents=True, exist_ok=True)
                 with target.open("xb") as output:
                     created.append(target)

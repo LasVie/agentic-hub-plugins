@@ -6,13 +6,15 @@ The user explicitly asked: “再选5个，不用和我确认，保证质量和�
 
 ## Exact deliverables
 
-| Chinese name | Candidate / task | WorkSwarm import | Lead's later Hub package |
-| --- | --- | --- | --- |
-| 词汇练习室 | CAND-DSH-154 / AH-20261023-word-vault-local | [native ZIP](../../../plugins/word-vault-local/test-packages/word-vault-local-1.0.0-native.zip) | [Hub ZIP](../../../releases/agent-plugin/word-vault-local/1.0.0/word-vault-local-1.0.0.zip) |
-| 小说创作台 | CAND-DSH-229 / AH-20261023-story-workbench | [native ZIP](../../../plugins/story-workbench/test-packages/story-workbench-1.0.0-native.zip) | [Hub ZIP](../../../releases/agent-plugin/story-workbench/1.0.0/story-workbench-1.0.0.zip) |
-| 流程执行台 | CAND-DSH-227 / AH-20261023-process-workbench | [native ZIP](../../../plugins/process-workbench/test-packages/process-workbench-1.0.0-native.zip) | [Hub ZIP](../../../releases/agent-plugin/process-workbench/1.0.0/process-workbench-1.0.0.zip) |
-| 本机环境探针 | CAND-DSH-155 / AH-20261023-environment-inspector | [native ZIP](../../../plugins/environment-inspector/test-packages/environment-inspector-1.0.0-native.zip) | [Hub ZIP](../../../releases/agent-plugin/environment-inspector/1.0.0/environment-inspector-1.0.0.zip) |
-| Git 分支全景 | CAND-DSH-033 / AH-20261023-git-branch-atlas | [native ZIP](../../../plugins/git-branch-atlas/test-packages/git-branch-atlas-1.0.0-native.zip) | [Hub ZIP](../../../releases/agent-plugin/git-branch-atlas/1.0.0/git-branch-atlas-1.0.0.zip) |
+Native installation/test ZIPs were removed from the current tree on 2026-12-04. The canonical releases below remain unchanged. Historical hashes and test records remain valid; generate any required installation ZIP locally from the matching release payload.
+
+| Chinese name | Candidate / task | Lead's later Hub package |
+| --- | --- | --- |
+| 词汇练习室 | CAND-DSH-154 / AH-20261023-word-vault-local | [Hub ZIP](../../../releases/agent-plugin/word-vault-local/1.0.0/word-vault-local-1.0.0.zip) |
+| 小说创作台 | CAND-DSH-229 / AH-20261023-story-workbench | [Hub ZIP](../../../releases/agent-plugin/story-workbench/1.0.0/story-workbench-1.0.0.zip) |
+| 流程执行台 | CAND-DSH-227 / AH-20261023-process-workbench | [Hub ZIP](../../../releases/agent-plugin/process-workbench/1.0.0/process-workbench-1.0.0.zip) |
+| 本机环境探针 | CAND-DSH-155 / AH-20261023-environment-inspector | [Hub ZIP](../../../releases/agent-plugin/environment-inspector/1.0.0/environment-inspector-1.0.0.zip) |
+| Git 分支全景 | CAND-DSH-033 / AH-20261023-git-branch-atlas | [Hub ZIP](../../../releases/agent-plugin/git-branch-atlas/1.0.0/git-branch-atlas-1.0.0.zip) |
 
 Stable identities, exact hashes, scope and deduplication findings: [delivery.json](delivery.json). Native installation ZIPs have the manifest at the root. Canonical release ZIPs retain the distinct Hub wrapper. All 92 runtime files match source, both ZIP formats and the actual installations. UI apps are purpose-built authenticated loopback workbenches opened by each native tool; no arbitrary local artifact server is used.
 

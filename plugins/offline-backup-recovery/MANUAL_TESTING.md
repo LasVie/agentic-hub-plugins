@@ -1,5 +1,7 @@
 # Manual testing handoff — 离线备份与恢复 1.0.0
 
+> Package storage update (2026-12-04): use the [canonical release](../../releases/agent-plugin/offline-backup-recovery/). Native installation/test ZIPs and companion manifests below are historical or local outputs, no longer tracked downloads. Extract the selected release's native payload; if the host requires a ZIP, generate it locally, compare every payload path/hash, and record its new ZIP hash rather than reusing a historical one. Functional test and screenshot requirements still apply.
+
 Owner Cai Zhenze; candidate CAND-DSH-275; task AH-20261026-offline-backup-recovery; branch feat/offline-backup-recovery. These are the original Build handoff instructions. User subsequently confirmed exact1.0.0 testing passed2026-10-26; current GitHub-only delivery authority and original evidence are in USER_TEST_CONFIRMATION.md. Package bytes remain unchanged.
 
 - Canonical delivery ZIP: `releases/agent-plugin/offline-backup-recovery/1.0.0/offline-backup-recovery-1.0.0.zip`; SHA-256 `eedd7c0ce3b3cf39a09f030d910bfbab7bcbc591a0a0d2839e069df6f741f91a`.

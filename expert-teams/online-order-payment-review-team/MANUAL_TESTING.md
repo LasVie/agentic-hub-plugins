@@ -1,6 +1,8 @@
 # 用户手工测试 — 网购扣款与退款核对专家团 1.0.0
 
-使用 [中文原生 ZIP](test-packages/online-order-payment-review-team-1.0.0-native.zip)。其 SHA-256 为 `d0c5f772c91e44ccb2e895c91c2887a810099b8e87371755d96c36ff48d6fe79`。通过专家团上传入口导入。使用兼容 WorkSwarm、可用的文件和命令工具、Python 3.10 以上及你授权的模型。
+> 包存放更新（2026-12-04）：本仓保留[正式交付包](release/)。下文原生安装／测试 ZIP 及专用清单的路径和哈希属于历史记录或本地生成物，不再提供仓内下载。测试时从所选版本正式包提取原生载荷；若宿主要求 ZIP，在本地生成并逐文件核验一致性，记录本地新 ZIP 的实际哈希，不可沿用旧哈希。功能测试及截图要求继续执行。
+
+使用 [中文原生 ZIP（历史）](https://github.com/LasVie/agentic-hub-plugins/blob/f1a66c2f8f7c7e734f563124f3a8c4bd832e97b3/expert-teams/online-order-payment-review-team/test-packages/online-order-payment-review-team-1.0.0-native.zip)。其 SHA-256 为 `d0c5f772c91e44ccb2e895c91c2887a810099b8e87371755d96c36ff48d6fe79`。通过专家团上传入口导入。使用兼容 WorkSwarm、可用的文件和命令工具、Python 3.10 以上及你授权的模型。
 
 1. 在 WorkSwarm 打开 **专家 → 我的专家 → 专家团 → 创建 → 上传文件创建**，选上述 ZIP 并确认中文名称与 1.0.0。通过 `agent_groups.import_local` 本地导入亦受验证。若手工解压或从源目录指定案例，找到直接包含 manifest.json、agents、examples 的实际内层目录。
 2. 以专家团模式开始新对话，粘贴下方测试提示。只更换包目录和工作父目录。工作父目录可以新建；每阶段使用此前不存在的子目录。
