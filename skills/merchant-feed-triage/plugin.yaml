@@ -1,0 +1,11 @@
+name: merchant-feed-triage
+version: 1.0.0
+display_name: 商品目录拒登排查团队
+description: 对照渠道诊断、商品数据源和落地页，逐个 SKU 定位拒登原因，并形成可以复测的修复单。
+runtime:
+  type: skill
+metadata:
+  author: LasVie
+  tags:
+    - 商品目录
+    - 电商运营

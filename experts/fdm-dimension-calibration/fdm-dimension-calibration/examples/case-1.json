@@ -1,0 +1,26 @@
+{
+  "setup": "PLA／同一台打印机／切片配置 A，试件冷却后测量",
+  "resolution_mm": 0.02,
+  "observations": [
+    {
+      "feature": "外形",
+      "axis": "X",
+      "nominal_mm": 20,
+      "readings_mm": [
+        20.29,
+        20.31
+      ],
+      "tolerance_mm": 0.1
+    },
+    {
+      "feature": "外形",
+      "axis": "X",
+      "nominal_mm": 40,
+      "readings_mm": [
+        40.29,
+        40.31
+      ],
+      "tolerance_mm": 0.1
+    }
+  ]
+}

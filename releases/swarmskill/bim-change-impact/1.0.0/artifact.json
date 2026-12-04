@@ -1,0 +1,31 @@
+{
+  "name": "bim-change-impact",
+  "type": "swarmskill",
+  "display_name": "建筑模型变更影响核查团队",
+  "version": "1.0.0",
+  "zip": "bim-change-impact-1.0.0.zip",
+  "sha256": "7daa7ab1757557cf10e82f95aef9759805d8b549f5bcbb5b9c69475a4bc99b8d",
+  "payload_sha256": {
+    "bind.md": "d4052559a1fb71f2f01620939a9fbf8524f1289c04738ca52d2fa4fe8fe9b459",
+    "dependencies.yaml": "e64510391c3bab9c4ea1e3d0ef98572a072e7942e1d5efe293676f0ec8b5de14",
+    "references/input.schema.json": "7c3e0301757df5bdae6387c7f0a10686ca81f78d12247e7fc29abe646035c71a",
+    "references/source.md": "d32d7c2a533d595add10de043edcce3c5c503e97a21dbdcad4d952ad0fc1abad",
+    "references/check.md": "7da929cf3d4893514dce04949e7f29e303fd630f3aa89b12f5ebba582b7fd013",
+    "workflow.md": "6291402a36d0959c5bdbb551e9efa411ab55b02b21a66dc49b81292cd2835c7e",
+    "roles/delta.md": "0b529d9d5d5c3fc4bb323a71048aeee3c0af4ef9a28363dba44d9863e662ee11",
+    "roles/impact.md": "e2c60af569bc78c0be2e1d24f558e419cc1d1039631cb5b0cca00b08d303d623",
+    "roles/align.md": "7f7560d68752ca9a55998de240bb5d9ce17749c9fc91aecf04443727151c4d31",
+    "skill_display.md": "e7648a0ff44b127771be2d4889b36b063e3800b0830ddab1d8ec835db7745ee8",
+    "examples/case-a.json": "9a077d4499996eb9da3eb03bbf58233c4c4f7ec1ceb2f6c361453d868c78e6ac",
+    "examples/case-b.json": "04910962e853f2514c118a72917368f5209b23e8be77c34875d92bca1f1f4f5f",
+    "examples/walkthrough.md": "4dd51dd3b724159d8707e8f4695d45fd5135e21ae40565d7e683e3ac7aa57d0a",
+    "scripts/check.py": "a57a01642e9b523652179610757b5074ac2db0bf40a0dfff1b89bfe670ca8ec1",
+    "SKILL.md": "fbb5e5b8177939b1bbcf682472012822ab050c2375b6b57d43ff911c641c889a"
+  },
+  "market_icon_sha256": "953ebd966b186a9e5871f48a94fa6de99e56f3e008c99e4043db8d8d546752b1",
+  "source_path": "skills/bim-change-impact",
+  "hub_asset_id": "919ce4e8e5324db0b366b40d9cf410ed",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/919ce4e8e5324db0b366b40d9cf410ed",
+  "hub_publisher": "LasVie",
+  "origin": "Original complete archive fetched from Agentic Hub and verified against its official download SHA-256."
+}

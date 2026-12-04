@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "单个近邻方案的主张要素覆盖",
+  "type": "object",
+  "properties": {
+    "必要要素状态": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "required": [
+    "必要要素状态"
+  ],
+  "additionalProperties": false
+}

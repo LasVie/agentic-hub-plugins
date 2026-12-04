@@ -1,0 +1,11 @@
+name: flood-exposure-evidence
+version: 1.0.0
+display_name: 洪水遥感证据与暴露范围核对团队
+description: 核对事件前后影像、水体判读和资产叠加资料，输出带时间、空间范围与不确定性的暴露清单。
+runtime:
+  type: skill
+metadata:
+  author: LasVie
+  tags:
+    - 遥感
+    - 空间分析

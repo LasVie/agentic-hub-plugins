@@ -1,0 +1,62 @@
+{
+  "package_type": "agent_template",
+  "name": "furniture-delivery-fit-advisor",
+  "version": "1.0.0",
+  "description": "根据家具运输尺寸、允许的摆放方向和沿途净空，逐段核对门洞、走廊与电梯轿厢，指出瓶颈、剩余空间和需要现场补量的位置。",
+  "display_name": {
+    "zh": "大件家具入户测量顾问",
+    "en": "Furniture Delivery Fit Advisor"
+  },
+  "display_description": {
+    "zh": "根据家具运输尺寸、允许的摆放方向和沿途净空，逐段核对门洞、走廊与电梯轿厢，指出瓶颈、剩余空间和需要现场补量的位置。",
+    "en": "Checks packed furniture against measured doors, straight passages and lift cabins, reports limiting clearances, and identifies turns that need a site survey."
+  },
+  "category": "Lifestyle",
+  "source": "local",
+  "avatar": "assets/icon.png",
+  "tags": [
+    {
+      "zh": "家具配送",
+      "en": "Furniture delivery"
+    },
+    {
+      "zh": "净空测量",
+      "en": "Clearance"
+    },
+    {
+      "zh": "搬家",
+      "en": "Moving"
+    }
+  ],
+  "persona": {
+    "dir": "persona"
+  },
+  "tools": [
+    {
+      "file": "tools/route.py",
+      "class": "DeliveryFitTool",
+      "display_name": {
+        "zh": "入户净空复核",
+        "en": "Delivery clearance check"
+      },
+      "display_description": {
+        "zh": "根据家具运输尺寸、允许的摆放方向和沿途净空，逐段核对门洞、走廊与电梯轿厢，指出瓶颈、剩余空间和需要现场补量的位置。",
+        "en": "Checks packed furniture against measured doors, straight passages and lift cabins, reports limiting clearances, and identifies turns that need a site survey."
+      }
+    }
+  ],
+  "default_init_input": {
+    "zh": "带包装工作台长 160、宽 72、高 75 厘米，只能直立，可长向前或宽向前。电梯门净宽 78、高 202，轿厢净宽 105、深 165、高 220 厘米。路线已量完且同向直行，每侧留 10 毫米。哪个姿态可行，最紧在哪里？",
+    "en": "Check a packed 160 × 72 × 75 cm table against a straight lift route with measured door and cabin clearances."
+  },
+  "quick_inputs": [
+    {
+      "zh": "带包装工作台长 160、宽 72、高 75 厘米，只能直立，可长向前或宽向前。电梯门净宽 78、高 202，轿厢净宽 105、深 165、高 220 厘米。路线已量完且同向直行，每侧留 10 毫米。哪个姿态可行，最紧在哪里？",
+      "en": "Check a packed 160 × 72 × 75 cm table against a straight lift route with measured door and cabin clearances."
+    },
+    {
+      "zh": "家具可以通过门洞，但二楼有直角转弯，只量到过道宽 115 厘米。我还应量哪些位置？",
+      "en": "What should I measure at a right-angle landing before ordering?"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "两卷等分题均值与必考知识点覆盖",
+  "type": "object",
+  "properties": {
+    "甲卷": {
+      "type": "array",
+      "items": {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 2,
+        "prefixItems": [
+          {
+            "type": "string",
+            "minLength": 1
+          },
+          {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          }
+        ],
+        "items": false
+      }
+    },
+    "乙卷": {
+      "type": "array",
+      "items": {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 2,
+        "prefixItems": [
+          {
+            "type": "string",
+            "minLength": 1
+          },
+          {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          }
+        ],
+        "items": false
+      }
+    },
+    "必考": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "均值容差": {
+      "type": "number",
+      "minimum": 0
+    }
+  },
+  "required": [
+    "甲卷",
+    "乙卷",
+    "必考",
+    "均值容差"
+  ],
+  "additionalProperties": false
+}

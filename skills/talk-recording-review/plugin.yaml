@@ -1,0 +1,11 @@
+name: talk-recording-review
+version: 1.0.0
+display_name: 演讲录像多模态复盘团队
+description: 按时间码对照讲稿、声音和投影片，给出演讲证据片段、听众理解障碍和可复练动作。
+runtime:
+  type: skill
+metadata:
+  author: LasVie
+  tags:
+    - 演讲
+    - 视频复盘

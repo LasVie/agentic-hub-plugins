@@ -1,0 +1,27 @@
+{
+  "name": "takeout-photo-timeline",
+  "type": "skill",
+  "display_name": "Google 相册导出时间线重建",
+  "version": "1.0.0",
+  "zip": "takeout-photo-timeline-1.0.0.zip",
+  "sha256": "9994550626e3ee4ae680cda26e318a27bd38932a06feef8a7262262ee321411d",
+  "payload_sha256": {
+    "来源说明.md": "5d737b48fc87fa6e6cf7d10e73f3a68194a9e422449a5a9adc7e4dfbaf981022",
+    "skill_display.md": "08cf1545919cdc47c75556d7ae4291a99aad53f6719b86d8da0d2118c551ac91",
+    "examples/album/山丘.jpg": "f8ddfd8c9ad2bcbf120f8cd57a531a0f2d175c2815aedfaf65b5973bd14d9579",
+    "examples/album/未配对.jpg": "ece929c2e933d579088e717ef3428f0b2d4dbf20e58bc8f724ff90625df2f5a4",
+    "examples/album/山丘.jpg.supplemental-metadata.json": "ac555b5367dd3ab1bdc02d32be36de76521498424e352fb881a1aa079ffe399d",
+    "scripts/run.py": "eac085417b4360d099e0f1f6679524a2416aef3eee49c22eefb0109d441e7aa2",
+    "scripts/common.py": "bec46408945f7483c735ccab63fca8ccd099c12645d14afd147c5bf0f090e5aa",
+    "SKILL.md": "9bbf1d02807a07ce88bd30914e203a3834133345175f1276374ca2b2547b4aed",
+    "assets/icon.png": "185534e6bc4e82e103820094f01794f6538a91bf3a6e70cec823f6cfa8da51bf"
+  },
+  "market_icon_sha256": "185534e6bc4e82e103820094f01794f6538a91bf3a6e70cec823f6cfa8da51bf",
+  "source_path": "skills/takeout-photo-timeline",
+  "hub_asset_id": "4fa2b2cd25c64e6e88f7aff9c49cf91c",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/4fa2b2cd25c64e6e88f7aff9c49cf91c",
+  "hub_publisher": "LasVie",
+  "origin": "Original complete archive fetched from Agentic Hub and verified against its official download SHA-256.",
+  "safari_form_checksum_sha256": "9994550626e3ee4ae680cda26e318a27bd38932a06feef8a7262262ee321411d",
+  "safari_form_checksum_matches_hub": true
+}

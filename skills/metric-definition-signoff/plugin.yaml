@@ -1,0 +1,11 @@
+name: metric-definition-signoff
+version: 1.0.0
+display_name: 跨报表业务指标口径会签团队
+description: 对照不同报表的计算口径和样本，找出同名指标差异来自过滤、粒度、时间归属还是聚合方式。
+runtime:
+  type: skill
+metadata:
+  author: LasVie
+  tags:
+    - 指标治理
+    - 报表

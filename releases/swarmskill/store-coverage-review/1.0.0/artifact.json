@@ -1,0 +1,31 @@
+{
+  "name": "store-coverage-review",
+  "type": "swarmskill",
+  "display_name": "门店服务盲区评估团队",
+  "version": "1.0.0",
+  "zip": "store-coverage-review-1.0.0.zip",
+  "sha256": "3ab7dd0ebb26d532dcb876ade98e7c2f27907db86a9dbadc1a94020a635c9c6f",
+  "payload_sha256": {
+    "bind.md": "f21b800bd7e29f6dc2968f1cbf8c1e61d63f0188e58c1d572f8116bf92698e66",
+    "dependencies.yaml": "e64510391c3bab9c4ea1e3d0ef98572a072e7942e1d5efe293676f0ec8b5de14",
+    "references/input.schema.json": "4b144f9f68087322bc628cc7d649587c68b8fb8761a34faa113a439a173b0655",
+    "references/source.md": "3f0b000e2f09540642259bfc6f38359b3f9ccfec7d42ee9f70423c9f261675e8",
+    "references/check.md": "f223db455b993609f3e533c13154272224641716bcc23e8a57e239b7e7c1a53b",
+    "workflow.md": "2e20dfe3e1490631dadf0597e65b9c418185d0db90d16941549cc24c3f15f19a",
+    "roles/routing.md": "3e0b2922fefd473ec029b5c5a35512c21a49a53d8e20ac18f26f12f30ae6d186",
+    "roles/critic.md": "8d0ac04559679295dbb9624d5358ba614772a4396af17dd801c8ad213e9adcbc",
+    "roles/demand.md": "1fd9ff470c63198dfc81d2cbddef8b4bc62309a6b052f3f86ced53bfca9fd364",
+    "skill_display.md": "2d42859cc2630f1c0820e06c276b8cd87c12ccdb764047368ebbf515c981673f",
+    "examples/case-a.json": "7a8d97d373248927851d2e8eb03b2499680bfe23ffc9f5637dbe4342e0765caa",
+    "examples/case-b.json": "024e07bb5bfe12506ff890c3e09ae22538218be2647c06772313f39e87765b23",
+    "examples/walkthrough.md": "607f7b3a488e896fbcd220975d8e672221d1ad9c0bcdd03755586542f66f2a0e",
+    "scripts/check.py": "416e232af7826209049345eac6f24bd8ec484922eb0b9c08c3bc18df95f60b3f",
+    "SKILL.md": "9c5e1e29d0596d2acf9402d8d46457a9f0076dfbe6a76bb0bc386995717dd49e"
+  },
+  "market_icon_sha256": "0500c143e36417f39ccce214f5ec8fc642be9b063d869a8104dc1050dc558aac",
+  "source_path": "skills/store-coverage-review",
+  "hub_asset_id": "c3ff76b94e054363a607723a8559c5a0",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/c3ff76b94e054363a607723a8559c5a0",
+  "hub_publisher": "LasVie",
+  "origin": "Original complete archive fetched from Agentic Hub and verified against its official download SHA-256."
+}

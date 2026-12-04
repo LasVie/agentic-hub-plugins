@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "退出后重新启动的书签保持性",
+  "type": "object",
+  "properties": {
+    "重新登录同一尝试": {
+      "type": "boolean"
+    },
+    "退出前位置": {
+      "type": "string",
+      "minLength": 1
+    },
+    "重进位置": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "重新登录同一尝试",
+    "退出前位置",
+    "重进位置"
+  ],
+  "additionalProperties": false
+}

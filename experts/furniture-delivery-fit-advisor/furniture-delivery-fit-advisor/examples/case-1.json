@@ -1,0 +1,33 @@
+{
+  "item": {
+    "name": "带包装工作台",
+    "state": "带包装",
+    "unit": "cm",
+    "length": 160,
+    "width": 72,
+    "height": 75,
+    "poses": [
+      "LWH",
+      "WLH"
+    ]
+  },
+  "side_margin_mm": 10,
+  "continuous_straight": true,
+  "segments": [
+    {
+      "name": "电梯门",
+      "kind": "直通门洞",
+      "unit": "cm",
+      "width": 78,
+      "height": 202
+    },
+    {
+      "name": "轿厢",
+      "kind": "电梯轿厢",
+      "unit": "cm",
+      "width": 105,
+      "height": 220,
+      "depth": 165
+    }
+  ]
+}

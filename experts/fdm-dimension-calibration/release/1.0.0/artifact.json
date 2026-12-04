@@ -1,0 +1,23 @@
+{
+  "name": "fdm-dimension-calibration",
+  "type": "agent-template",
+  "display_name": "3D 打印尺寸校准专家",
+  "version": "1.0.0",
+  "zip": "fdm-dimension-calibration-1.0.0.zip",
+  "sha256": "32b637c0b74a11ff9a39a2dc1676623e0d1982e0badff3a0fce5084395d76672",
+  "payload_sha256": {
+    "README.md": "6c4de5445f7318dbfe038192ee340a061cf7374fe6260bab017a31d1ef39f32c",
+    "assets/icon.png": "7c6c0f48b8f597af2fab7fbcb54863653e5b5a094c19bdae79282f9fba3cf63d",
+    "examples/case-1.json": "94024265a0a249e07a6b1f7b00dc9148c7cbf89a9a443a9ffb002d8c4ddc7b3d",
+    "examples/case-2.json": "0d83db5c1cd74ef709c5caa6b13e5577e27a49f0d856fa519af514d6432d4f86",
+    "manifest.json": "2633d5161f449d01ce4e309a864f277fae1217a0493ea0ecfb539370feab047f",
+    "persona/persona.md": "2632c9bf97b7f68a31f7dc3cc5ab0b03156b531bf1f8a8cd8f4d45790e4b9185",
+    "tools/calibrate.py": "020f138829231ff2924ee2238b8676d30a5e32ec84210b6def5d379a7c2547c6"
+  },
+  "market_icon_sha256": "7c6c0f48b8f597af2fab7fbcb54863653e5b5a094c19bdae79282f9fba3cf63d",
+  "source_path": "experts/fdm-dimension-calibration",
+  "hub_asset_id": "cca99f5668b243f781feb59c57a9cb84",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/cca99f5668b243f781feb59c57a9cb84",
+  "hub_publisher": "LasVie",
+  "origin": "Original complete archive fetched from Agentic Hub and verified against its official download SHA-256."
+}

@@ -1,0 +1,11 @@
+name: research-dataset-recompute
+version: 1.0.0
+display_name: 科研数据集交接与独立复算团队
+description: 从数据清单、版本和运行指令重建独立复算条件，对照要求的结果及数值容差给出交接记录。
+runtime:
+  type: skill
+metadata:
+  author: LasVie
+  tags:
+    - 科研复现
+    - 数据交接

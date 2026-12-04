@@ -1,0 +1,11 @@
+name: font-glyph-coverage
+version: 1.0.0
+display_name: 发布前字体缺字检查
+description: 逐字符检查待发布文本能否由主字体和指定回退字体显示，列出缺字的 Unicode 码点、次数和实际回退字体。
+runtime:
+  type: skill
+metadata:
+  author: LasVie
+  tags:
+    - 字体
+    - 缺字检查

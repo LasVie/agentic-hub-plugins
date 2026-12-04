@@ -1,0 +1,31 @@
+{
+  "name": "model-promotion-review",
+  "type": "swarmskill",
+  "display_name": "微调模型候选版本晋级复核团队",
+  "version": "1.0.0",
+  "zip": "model-promotion-review-1.0.0.zip",
+  "sha256": "99dbc5bb2151bcc352bc4f50617fd4726c7e1f602e58365701e751fc5a4ba867",
+  "payload_sha256": {
+    "bind.md": "019823f7347c669384fc4eaeff8b81bcfa2fe3de24646e4069b49616ac323bd6",
+    "dependencies.yaml": "e64510391c3bab9c4ea1e3d0ef98572a072e7942e1d5efe293676f0ec8b5de14",
+    "references/input.schema.json": "9bd58e46346b58dcb4ad685f612e1af184c561de222c4da90fed2fae7249c35c",
+    "references/source.md": "557623c5f200a6b9b0d1170d3960cda1a12b1cb35ed00b4d4592f22ce86a9160",
+    "references/check.md": "52a59d9ab41d6b228d3bc06835d13ad8beb2714341119977af7c82d714d4ba77",
+    "workflow.md": "24dbea1bd077549dfb28455b88777fdf23cc4e45ff7a6ce38de33f6ab9d07fc9",
+    "roles/evaluate.md": "3236aa9d9fe9f41072ddf20f539c84b3112dee451cc996c3a9d46ba79dd801bb",
+    "roles/decision.md": "cc4c24e4d4456a99e93b4f54dfaa3833cbff7d40bd566309d2cdb2da83e202f5",
+    "roles/protocol.md": "7e16fb73e0e07a8369c1af986ac32f3870b5f6fc3eee24fd755468035b80d21e",
+    "skill_display.md": "2f1231dde250aa6b301ce1f149f2c78c60623573e55151d94e9540cb24106e74",
+    "examples/case-a.json": "5bdc48d4ca62cd5a550706d8e852d56db91ec759bac0cf1686331933e503252e",
+    "examples/case-b.json": "2883ca345f41daff2fa78982bb3b05680743dcf3ca2857d8d65f458ac58afc7b",
+    "examples/walkthrough.md": "4c7f84bcdac1b7ad53eaa595cc1608359cfac078ed2a2076b9a4027122b7bfc0",
+    "scripts/check.py": "4555043a8b6df5dcd70837cd5973e96ec788a232cdc8e98fc67d53107be2349d",
+    "SKILL.md": "1b77f5d6af8b994abde12a9790ca124170fd97cd9ab1fae568803e993bae6cba"
+  },
+  "market_icon_sha256": "cf8a72fa0620f7af713d809a9e57424f1a4545d2eeb7a9b110a7fb9e65f25093",
+  "source_path": "skills/model-promotion-review",
+  "hub_asset_id": "ae94b3922281454e8f08d39d95b15dc5",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/ae94b3922281454e8f08d39d95b15dc5",
+  "hub_publisher": "LasVie",
+  "origin": "Original complete archive fetched from Agentic Hub and verified against its official download SHA-256."
+}

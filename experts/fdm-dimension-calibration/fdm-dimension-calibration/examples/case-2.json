@@ -1,0 +1,16 @@
+{
+  "setup": "PLA／配置 B，沿 X 测孔",
+  "resolution_mm": 0.02,
+  "observations": [
+    {
+      "feature": "孔径",
+      "axis": "X",
+      "nominal_mm": 10,
+      "readings_mm": [
+        9.71,
+        9.73
+      ],
+      "tolerance_mm": 0.1
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+name: web-archive-replay
+version: 1.0.0
+display_name: 网页归档回放验收团队
+description: 比对网页原始捕获和归档回放，定位子资源缺失、错误重定向及交互状态偏差。
+runtime:
+  type: skill
+metadata:
+  author: LasVie
+  tags:
+    - 网页归档
+    - 回放

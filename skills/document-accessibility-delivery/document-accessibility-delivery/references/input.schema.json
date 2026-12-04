@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "导出件阅读顺序的首个偏差",
+  "type": "object",
+  "properties": {
+    "预期顺序": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "标签顺序": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "required": [
+    "预期顺序",
+    "标签顺序"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,31 @@
+{
+  "name": "cobol-migration-parity",
+  "type": "swarmskill",
+  "display_name": "遗留 COBOL 业务迁移验收团队",
+  "version": "1.0.0",
+  "zip": "cobol-migration-parity-1.0.0.zip",
+  "sha256": "9f7bf6ee9f4b5803e11d711235336d8ce221c185900f2dd1605808c1f4f11ee4",
+  "payload_sha256": {
+    "bind.md": "a97324c6eb062a085b93cf087edea3846c238176c5000ebd660c8f06c3a8ea6b",
+    "dependencies.yaml": "e64510391c3bab9c4ea1e3d0ef98572a072e7942e1d5efe293676f0ec8b5de14",
+    "references/input.schema.json": "96dcf9a719efe4840ac2b3d4cc8c4d2366b9e000868cae57e72b7598de441131",
+    "references/source.md": "933a05d168b1452a5691fa543bf9e88dca34f80f6c5cabfbf0f8351b9f941bed",
+    "references/check.md": "f21914a462604bb63bbd29303f498b418594fa8984256fa8b908620b37f74902",
+    "workflow.md": "67040739d44b73bbd5f309d595b07025c59952e3da4e8508ba19b5e73fbcf507",
+    "roles/mapping.md": "382a72fa16c59161b0d8fb1846c3ccc8da46113b14261ae990cf5bcb92b65349",
+    "roles/runner.md": "04d6dd9ec63ad6009846e0f523a1aaea333db908f5ce86a87a5c8da6651e4155",
+    "roles/ledger.md": "208e0bae5fa2a811edc277de66b9be9d3b4204efb61825532a2c5de66cb74910",
+    "skill_display.md": "321a2385e824d209c2573f5ccf6f8f093e3d78f57c1558744dcd43e1f5de912b",
+    "examples/case-a.json": "846f2ccdd14d25cb90263d803f4c35c81c30c172bac0868a9fdefe977868ac19",
+    "examples/case-b.json": "535b655e03d30e8d35c19209854b6c0c687c4c34e318b4a6df1abf00b6333953",
+    "examples/walkthrough.md": "86ba77220477f76f7b2cf6b483714fac2ff5c0033d566527635c2b09237934db",
+    "scripts/check.py": "7f6c3a1262a762023cf1134d5d1f3502e7bd9d2acfc0883ba9c6f16f27d339cf",
+    "SKILL.md": "a98824b2a6b33e9e2ce4cec23b4f132dc4905380b7f7b61f7b86dddeae766d88"
+  },
+  "market_icon_sha256": "1d280db254068fe3128413993c70760fbb78d756150b8cee2c2eb53fa0eb7358",
+  "source_path": "skills/cobol-migration-parity",
+  "hub_asset_id": "8f6fd13ecc40481dbd02e49ba9a47378",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/8f6fd13ecc40481dbd02e49ba9a47378",
+  "hub_publisher": "LasVie",
+  "origin": "Original complete archive fetched from Agentic Hub and verified against its official download SHA-256."
+}

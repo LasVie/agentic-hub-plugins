@@ -1,0 +1,11 @@
+name: document-accessibility-delivery
+version: 1.0.0
+display_name: 跨格式文档无障碍交付审查团队
+description: 对同一内容的源文件和导出件复查阅读顺序、语义结构和替代文本，交付定位到页或对象的修复清单。
+runtime:
+  type: skill
+metadata:
+  author: LasVie
+  tags:
+    - 无障碍
+    - 文档交付

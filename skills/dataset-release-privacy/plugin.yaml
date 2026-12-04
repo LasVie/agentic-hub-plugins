@@ -1,0 +1,11 @@
+name: dataset-release-privacy
+version: 1.0.0
+display_name: 公开数据匿名化与可用性复核团队
+description: 比较匿名化前后群组大小与统计误差，输出可发布字段候选、抑制行和仍需数据负责方确认的风险。
+runtime:
+  type: skill
+metadata:
+  author: LasVie
+  tags:
+    - 隐私
+    - 数据发布

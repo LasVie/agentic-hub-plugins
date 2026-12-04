@@ -1,0 +1,11 @@
+name: photo-retention-review
+version: 1.0.0
+display_name: 相似照片留存复核团队
+description: 把完全相同、视觉近似和必须分别保留的照片分组，生成逐张可人工勾选的留存建议。
+runtime:
+  type: skill
+metadata:
+  author: LasVie
+  tags:
+    - 照片管理
+    - 重复检测

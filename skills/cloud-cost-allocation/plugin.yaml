@@ -1,0 +1,11 @@
+name: cloud-cost-allocation
+version: 1.0.0
+display_name: 多云账单成本归属复核团队
+description: 将多家云账单按周期、币种和成本口径对齐，输出直接归属、共享分摊、未归属和勾稽差额。
+runtime:
+  type: skill
+metadata:
+  author: LasVie
+  tags:
+    - FinOps
+    - 成本分摊

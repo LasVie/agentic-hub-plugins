@@ -1,0 +1,12 @@
+name: furniture-delivery-fit-advisor
+display_name: 大件家具入户测量顾问
+version: 1.0.0
+runtime:
+  type: agent-template
+description: 根据家具运输尺寸、允许的摆放方向和沿途净空，逐段核对门洞、走廊与电梯轿厢，指出瓶颈、剩余空间和需要现场补量的位置。
+metadata:
+  author: LasVie
+  tags:
+  - 家具配送
+  - 净空测量
+  - 搬家

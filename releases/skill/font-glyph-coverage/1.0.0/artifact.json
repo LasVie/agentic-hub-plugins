@@ -1,0 +1,26 @@
+{
+  "name": "font-glyph-coverage",
+  "type": "skill",
+  "display_name": "发布前字体缺字检查",
+  "version": "1.0.0",
+  "zip": "font-glyph-coverage-1.0.0.zip",
+  "sha256": "e9f52e2004eecd513e6428e2609d51edadcdd8f67ffb9118746e4bc156bd6bd8",
+  "payload_sha256": {
+    "来源说明.md": "1b38d7256e227964e5b3b3f6a450b819bcd612edd027bc42ac34c82d4b44000d",
+    "skill_display.md": "23ee749a6ee08f6cd0d45a2ae015807f4c0c8b42217b023400fa3d3fc194a307",
+    "examples/demo.ttf": "341b3f20c0459c52ccd17fba06ebf1e82c1df0cf26143dac1236f3eddbbe2b35",
+    "examples/text.txt": "453d76a9589523512c840ee7d2a73daf371797ce3b60d822d4cf70b564fe441b",
+    "scripts/run.py": "285782c160558b014461ac446746087f7068965c303a77d790e63cc33dee0bc0",
+    "scripts/common.py": "bec46408945f7483c735ccab63fca8ccd099c12645d14afd147c5bf0f090e5aa",
+    "SKILL.md": "6679ae6150793ed4658292c5a71323822c624d805815b9ae0f5d42d45e19629f",
+    "assets/icon.png": "5573f28883cfe8097b34aaa75b2131f07e1b81b0b996f48518b0ca8edff45f11"
+  },
+  "market_icon_sha256": "5573f28883cfe8097b34aaa75b2131f07e1b81b0b996f48518b0ca8edff45f11",
+  "source_path": "skills/font-glyph-coverage",
+  "hub_asset_id": "6444a5529e48479aa571f2aeb9f9277f",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/6444a5529e48479aa571f2aeb9f9277f",
+  "hub_publisher": "LasVie",
+  "origin": "Original complete archive fetched from Agentic Hub and verified against its official download SHA-256.",
+  "safari_form_checksum_sha256": "e9f52e2004eecd513e6428e2609d51edadcdd8f67ffb9118746e4bc156bd6bd8",
+  "safari_form_checksum_matches_hub": true
+}

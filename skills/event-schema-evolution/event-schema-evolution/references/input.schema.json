@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Avro 平坦记录中新增字段的默认值检查",
+  "type": "object",
+  "properties": {
+    "写方字段": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "读方字段": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "读方带默认值字段": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "required": [
+    "写方字段",
+    "读方字段",
+    "读方带默认值字段"
+  ],
+  "additionalProperties": false
+}

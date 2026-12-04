@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "关键子组准确率回归门槛",
+  "type": "object",
+  "properties": {
+    "基线百分数": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "候选百分数": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "最大退化百分点": {
+      "type": "number",
+      "minimum": 0
+    }
+  },
+  "required": [
+    "基线百分数",
+    "候选百分数",
+    "最大退化百分点"
+  ],
+  "additionalProperties": false
+}

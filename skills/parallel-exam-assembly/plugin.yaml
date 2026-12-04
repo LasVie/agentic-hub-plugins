@@ -1,0 +1,11 @@
+name: parallel-exam-assembly
+version: 1.0.0
+display_name: 同难度 A/B 卷组装与复核团队
+description: 从标定题库组装内容、分值和难度对齐的两份试卷，给出约束违反与候补题。
+runtime:
+  type: skill
+metadata:
+  author: LasVie
+  tags:
+    - 组卷
+    - 教育测评

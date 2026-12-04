@@ -1,0 +1,11 @@
+name: measurement-uncertainty-review
+version: 1.0.0
+display_name: 实验测量不确定度复核团队
+description: 把观测值、校准信息和测量模型形成不确定度预算，核对单位、相关性及结果表达。
+runtime:
+  type: skill
+metadata:
+  author: LasVie
+  tags:
+    - 计量
+    - 不确定度

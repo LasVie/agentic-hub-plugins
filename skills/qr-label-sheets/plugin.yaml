@@ -1,0 +1,11 @@
+name: qr-label-sheets
+version: 1.0.0
+display_name: 网址二维码标签排版
+description: 把带名称和网址的 CSV 制成可印刷的 A4 标签页，同时导出每枚二维码的 SVG 和对应目标清单。
+runtime:
+  type: skill
+metadata:
+  author: LasVie
+  tags:
+    - 二维码
+    - 标签打印

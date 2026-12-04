@@ -1,0 +1,11 @@
+name: delivery-window-routing
+version: 1.0.0
+display_name: 多车限时配送排程团队
+description: 按运力、客户时间窗和停车服务时长排配送顺序，给出逐站时间表、剩余运力和未排订单。
+runtime:
+  type: skill
+metadata:
+  author: LasVie
+  tags:
+    - 路径规划
+    - 配送

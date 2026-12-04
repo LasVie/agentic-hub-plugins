@@ -1,0 +1,11 @@
+name: subscription-entitlement-review
+version: 1.0.0
+display_name: 付费会员权益验收团队
+description: 按购买、到期、退款和恢复购买的状态矩阵，检查用户实际得到的功能权益。
+runtime:
+  type: skill
+metadata:
+  author: LasVie
+  tags:
+    - 订阅测试
+    - 移动应用

@@ -1,0 +1,31 @@
+{
+  "name": "talk-recording-review",
+  "type": "swarmskill",
+  "display_name": "演讲录像多模态复盘团队",
+  "version": "1.0.0",
+  "zip": "talk-recording-review-1.0.0.zip",
+  "sha256": "1dccc3a3000aef6c9a46b347410be0794a781dbb1a66d59962b36c4c009c706c",
+  "payload_sha256": {
+    "bind.md": "5d05e138e6ee27c4de06160be6e6c3d580c142daed2ae15a4998497753f55f88",
+    "dependencies.yaml": "e64510391c3bab9c4ea1e3d0ef98572a072e7942e1d5efe293676f0ec8b5de14",
+    "references/input.schema.json": "9a22e22f9c4e42e03c5094f991ed80e3776cbd44da2669cf4401c46fc6d2a7ed",
+    "references/source.md": "9cc33ee4392ea5d8eb55114d179cf5d8d2170bd663daae0b36bb88338de882e2",
+    "references/check.md": "fc95c4bb114b38ce3de02c2fef9bbcd73c827b4ac53023e11e8632eb1d9e6334",
+    "workflow.md": "21f941094df95a6080de233d30c2ebcced5531eec8309315274a48aa3daed8ae",
+    "roles/visual.md": "661bd60863380ac6589ae71517d3e640c6e03986b23667277208457c523e5952",
+    "roles/speech.md": "baf56f17b651358fbaa40d427c58b3ff02740d9394a50623bb4a2b0366c88bd4",
+    "roles/coach.md": "998a76bc47ac0dc1ea9eb0128d7947287c6d335d024cc1becbb79b757795f1a4",
+    "skill_display.md": "6bb4ce3e48eaebb6da01bcf0ae412b1fd6ca8aafa55561f08abd81ec5d1177fb",
+    "examples/case-a.json": "8c270b3247081bf5bf07b5bb6635b608451fd5a045d1b8b1079fa19c09efb720",
+    "examples/case-b.json": "e8e168f148ac30d4730352960d52581cc026f1fd56ec9199e9a70e1ee2ec1799",
+    "examples/walkthrough.md": "cec46f7738376029f6bb4de32ff3fc0fb24387b56ba8de5f27d0b9ff28af2bb4",
+    "scripts/check.py": "3d9622f46786f482ace3082291fdd0edd12d8dd1e4cd0f766384be689ce24d6f",
+    "SKILL.md": "40e273e1306cffc3d8bf18db09cd77f114a114bb7c48686a1d9b9907a04d849c"
+  },
+  "market_icon_sha256": "9e5b66589ddddc85f8c151a9716190720bc3fbd33c982af2b36052d5e9196a78",
+  "source_path": "skills/talk-recording-review",
+  "hub_asset_id": "79c2abac270c4e27bf4fae2b4787b026",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/79c2abac270c4e27bf4fae2b4787b026",
+  "hub_publisher": "LasVie",
+  "origin": "Original complete archive fetched from Agentic Hub and verified against its official download SHA-256."
+}

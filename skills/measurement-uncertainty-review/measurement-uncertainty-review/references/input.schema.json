@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "两个线性分量与相关系数的合成",
+  "type": "object",
+  "properties": {
+    "带符号标准贡献甲": {
+      "type": "number"
+    },
+    "带符号标准贡献乙": {
+      "type": "number"
+    },
+    "相关系数": {
+      "type": "number"
+    }
+  },
+  "required": [
+    "带符号标准贡献甲",
+    "带符号标准贡献乙",
+    "相关系数"
+  ],
+  "additionalProperties": false
+}

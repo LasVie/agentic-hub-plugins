@@ -1,0 +1,31 @@
+{
+  "name": "pcb-fab-handoff",
+  "type": "swarmskill",
+  "display_name": "电路板投产资料会签团队",
+  "version": "1.0.0",
+  "zip": "pcb-fab-handoff-1.0.0.zip",
+  "sha256": "6456a80206c0c5869734a04379a975c2fa044ea969c96d8c388daa3dfffcfd1b",
+  "payload_sha256": {
+    "bind.md": "5ec53a5d0ec5ed37d07934e59a52584d66e4f20ced07c755d73a7057bee181de",
+    "dependencies.yaml": "e64510391c3bab9c4ea1e3d0ef98572a072e7942e1d5efe293676f0ec8b5de14",
+    "references/input.schema.json": "9f2f6f6120c2482ff0f53637ccc0aee5549a7b1015a99fa53001d4e77ed6ccbb",
+    "references/source.md": "7eb3cd32db1ab7cc09ec7ba102820bfc47db98f28d040c90cd92466cfd3a1a5a",
+    "references/check.md": "3b31c145fb8f756d98d1e43c270a6d0cab756d7a5ce5c4b88ec949b9bb1ef196",
+    "workflow.md": "282fb8c44e4bda2f4412fd7b391f45ced8400dcb1d0f7c9a6dcbb82fb07f84cb",
+    "roles/signoff.md": "e9447bda369bc1ee475703c4805b4f0e6b88bf2546dc854ae9125df94cc148de",
+    "roles/assembly.md": "61824160d8a6d70c3dadc93c649531d7f9669b9387468bce8a2ce7a87cebef6b",
+    "roles/fabricator.md": "d9c2ea58c12d67642f26b8823af16c30b0bee732140e5195e73efbbb8ad70280",
+    "skill_display.md": "3048fdc1921391bb489d8caf9fe302eee10e3550451e9b921684add9193bed09",
+    "examples/case-a.json": "f8d5f471d06f04416dc91e8420dd9af4c6d2501e9af10c083ccfc3b7854f15cd",
+    "examples/case-b.json": "516ac78b96c9bdc1099d033e3c34ce9a7e39e9fec4cae02ade4ff2e6d635469a",
+    "examples/walkthrough.md": "228735706af87e24d257c784c6301344bb6cd670c55f5961aea79bc7b313686f",
+    "scripts/check.py": "5769ee183827a5fb145309bf94db4228031e031954c518c0c79a325ebcae10c6",
+    "SKILL.md": "6a74915f95cb42d8fcae4884fbf8f36446e36a7c7a75d60c9cee7f2ca63bba11"
+  },
+  "market_icon_sha256": "d5edc59652a76abef7cfb37f8fdd5ad27a39b5b60659128ad8d4a4519861ec23",
+  "source_path": "skills/pcb-fab-handoff",
+  "hub_asset_id": "937d194560804757b6b5a97ef78d269d",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/937d194560804757b6b5a97ef78d269d",
+  "hub_publisher": "LasVie",
+  "origin": "Original complete archive fetched from Agentic Hub and verified against its official download SHA-256."
+}

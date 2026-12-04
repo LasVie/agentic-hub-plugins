@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "给定 k 阈值下的小组抑制成本",
+  "type": "object",
+  "properties": {
+    "组人数": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 1
+      }
+    },
+    "阈值": {
+      "type": "integer",
+      "minimum": 1
+    }
+  },
+  "required": [
+    "组人数",
+    "阈值"
+  ],
+  "additionalProperties": false
+}

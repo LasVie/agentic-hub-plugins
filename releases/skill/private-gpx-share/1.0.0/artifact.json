@@ -1,0 +1,25 @@
+{
+  "name": "private-gpx-share",
+  "type": "skill",
+  "display_name": "GPX 轨迹隐私裁剪",
+  "version": "1.0.0",
+  "zip": "private-gpx-share-1.0.0.zip",
+  "sha256": "818b20ff8c1c3e9a7b9b4fb459a60cc9ccf2fba1c01a3a2133af6ff5f0985d89",
+  "payload_sha256": {
+    "来源说明.md": "996ef45f3cb8f58bf27eb618e3d9f97bf3a6d2b49c4c1a0eb43e7c9bce2e6cf5",
+    "skill_display.md": "ca8dc5c2f7f76ceb4a35e273d24d049be7eb5d6720f6ad3811ffebb90096349c",
+    "examples/track.gpx": "91120d47c786972164da43ba20f628d59582997e00d5c4765724e99756686dd5",
+    "scripts/run.py": "b22a270be34ad739d440ed54810d9e2ae8368d32e03b63850f6d38f96ba6e907",
+    "scripts/common.py": "bec46408945f7483c735ccab63fca8ccd099c12645d14afd147c5bf0f090e5aa",
+    "SKILL.md": "25cd8bf9a27e87afa0694a02857ebec5e137c1ffc9cf668527c9538d2fe7be29",
+    "assets/icon.png": "4ffe54a56c62c54d20b1beb94b29e9c9ca002b31d6aef4c70655ce5c263fe55c"
+  },
+  "market_icon_sha256": "4ffe54a56c62c54d20b1beb94b29e9c9ca002b31d6aef4c70655ce5c263fe55c",
+  "source_path": "skills/private-gpx-share",
+  "hub_asset_id": "d9d267ca42044f31a1f2bad5b8596fc9",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/d9d267ca42044f31a1f2bad5b8596fc9",
+  "hub_publisher": "LasVie",
+  "origin": "Original complete archive fetched from Agentic Hub and verified against its official download SHA-256.",
+  "safari_form_checksum_sha256": "818b20ff8c1c3e9a7b9b4fb459a60cc9ccf2fba1c01a3a2133af6ff5f0985d89",
+  "safari_form_checksum_matches_hub": true
+}

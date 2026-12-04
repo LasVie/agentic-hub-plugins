@@ -1,0 +1,11 @@
+name: vcard-contact-merge
+version: 1.0.0
+display_name: 离线通讯录合并去重
+description: 合并一份或多份本地 vCard 通讯录，同时保留多个联系方式，遇到身份或字段冲突时保留分卡并列明原因。
+runtime:
+  type: skill
+metadata:
+  author: LasVie
+  tags:
+    - 通讯录
+    - vCard

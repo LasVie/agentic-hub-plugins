@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "对已知认证与对齐结果复算 DMARC",
+  "type": "object",
+  "properties": {
+    "SPF通过": {
+      "type": "boolean"
+    },
+    "SPF对齐": {
+      "type": "boolean"
+    },
+    "DKIM通过": {
+      "type": "boolean"
+    },
+    "DKIM对齐": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "SPF通过",
+    "SPF对齐",
+    "DKIM通过",
+    "DKIM对齐"
+  ],
+  "additionalProperties": false
+}

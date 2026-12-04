@@ -1,0 +1,31 @@
+{
+  "name": "property-handover-evidence",
+  "type": "swarmskill",
+  "display_name": "房屋交接照片核对团队",
+  "version": "1.0.0",
+  "zip": "property-handover-evidence-1.0.0.zip",
+  "sha256": "63ab08ac6df7284ec1a7db08a3d04a2e739697885d3f6972b6c02a66602f5696",
+  "payload_sha256": {
+    "bind.md": "5e7c8eab4164062cfa97e6e6d7d746522a4d3d3123aa51ed7a055477521d3160",
+    "dependencies.yaml": "e64510391c3bab9c4ea1e3d0ef98572a072e7942e1d5efe293676f0ec8b5de14",
+    "references/input.schema.json": "985e9db9c14bf2b88793f8eb9f263aaa6f52233bcf9fdd426edbd88c49a40e9b",
+    "references/source.md": "6721965af69b5070d8302c7fe5b9f2f73e798ac6a352dfbb7bb60aefba8749a1",
+    "references/check.md": "58ffbd7ce615fc501403f8a707915b5da07851b8d3c79b53c6b430dd44c59eab",
+    "workflow.md": "771ffea025043b63646168cde834c2ef1a1260d6079063fbd173a4a5720f75bf",
+    "roles/inventory.md": "7f2d5b7295e99c5f188edf20b26212ecf0728eb08a2b1162ea896dd24b3d9694",
+    "roles/pairing.md": "62a7dedade408b3715016fac705126e11607f8be492e871a08a7fb9132717c41",
+    "roles/witness.md": "fb102098cf1ff9ac59fef104165f419a5ec075c4cfaaed8afd66c9104cdf2e6e",
+    "skill_display.md": "a4fcea2b2f371bdfc6828aef03ac4211a336742ccc83744f61d8764a3311bfbf",
+    "examples/case-a.json": "bc1ed8e73e3de16dd5d193f2700afd4cd669a51d835d5eb198e86ee791284f15",
+    "examples/case-b.json": "90c6b89b4a58b795153494f3ca39f73e91f1fb23d3f30d56b8e22cb25d9cd524",
+    "examples/walkthrough.md": "473c7c97622ecf7bfd64dd9b6362e78346f095cdc03ec355d00a6e2288bc2e72",
+    "scripts/check.py": "8ee2c51a636af490d84b5a9e0f562f43845982d0b62cc57c3fd2fae675b9bc6e",
+    "SKILL.md": "0695f683650993a9d0a51a6658754fae93cf6565e2cc6b9e383b47aba2482b73"
+  },
+  "market_icon_sha256": "77a0a6e7e1c36ce78cd4c3230c5159ba2820006fd556ed0a7929eb5510d78b87",
+  "source_path": "skills/property-handover-evidence",
+  "hub_asset_id": "cd950c6ee0ee4dde834acf85068ecd5e",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/cd950c6ee0ee4dde834acf85068ecd5e",
+  "hub_publisher": "LasVie",
+  "origin": "Original complete archive fetched from Agentic Hub and verified against its official download SHA-256."
+}

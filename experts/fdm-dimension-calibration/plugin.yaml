@@ -1,0 +1,12 @@
+name: fdm-dimension-calibration
+display_name: 3D 打印尺寸校准专家
+version: 1.0.0
+runtime:
+  type: agent-template
+description: 按特征和轴向复算 FDM 试件的卡尺读数，区分固定尺寸偏差、比例偏差和证据不足，核对图纸公差并给出下一轮单变量复验方案。
+metadata:
+  author: LasVie
+  tags:
+  - 3D打印
+  - 尺寸校准
+  - 公差

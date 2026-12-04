@@ -1,0 +1,31 @@
+{
+  "name": "inventory-echelon-plan",
+  "type": "swarmskill",
+  "display_name": "多级库存补货推演团队",
+  "version": "1.0.0",
+  "zip": "inventory-echelon-plan-1.0.0.zip",
+  "sha256": "004a607d5a852ae9f50faa401c31194d6ba24b3760eae2bc7ce82916882891a7",
+  "payload_sha256": {
+    "bind.md": "3f34e65d41cdeac5a64bbf174472e57c9e4cd4f9c4297a25c5aa63fdc9546355",
+    "dependencies.yaml": "e64510391c3bab9c4ea1e3d0ef98572a072e7942e1d5efe293676f0ec8b5de14",
+    "references/input.schema.json": "266b2cdea4968fe66028b6aa7fa90b118b5d2ae4fa05104bde7e68e9b2e69671",
+    "references/source.md": "444c4ac131f02cbd234ba3ad38e58a56c2f68f34e3c8309382bf324849e8ea26",
+    "references/check.md": "9d87e12b31f9fb8f7b226fcff9b5cb1b4b793de9fd91d40723959bb62011e736",
+    "workflow.md": "14d93bbbb7ad3cd3cad0e2b41b267e899982369fe45688d6c87cadf1fec33733",
+    "roles/stress.md": "0c8e874ea33645161df5354eaba089f046c1546d92bc2db4d9073b7f9f8b9fd8",
+    "roles/planner.md": "86e8bd448f265f0abfd9db54612b9ab4e714d5d7827c195866b21f1abdd36f66",
+    "roles/ledger.md": "57c8bb828fff2d899a700170a1c5a5b1803f4cc7f970070688908f8bab88a8e1",
+    "skill_display.md": "dadbb2406bcc2a4373b24d0beffddfd44c421979ca1032cf133ff23357f0d8b3",
+    "examples/case-a.json": "4d9470db05e42c817bbe93ef2645887529f73cdb51989dad094b11fcf08c0ace",
+    "examples/case-b.json": "df81db4ed6d21d0adc8aa3800dd7ce7c0774e87780482975fa91e15351558ed4",
+    "examples/walkthrough.md": "e6fa7a0781a0b0f82145adb69279a61665976c62854ae70b257395eb0b50861b",
+    "scripts/check.py": "981cf4db0a8b4f14a948ff147595bb7aff8ae6326d421f7ab9b42a66f9114a5a",
+    "SKILL.md": "ebf5c59d9786fef86b6d130301b9a4ba1b122d113a08bdde480f5ef188c7bc17"
+  },
+  "market_icon_sha256": "a24e5a4a70892b00d564630133bba1b021a1ad566ea59e18f2ff8ea29270c4e4",
+  "source_path": "skills/inventory-echelon-plan",
+  "hub_asset_id": "8dac13032b7b46e9abea89d69b8aaf4b",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/8dac13032b7b46e9abea89d69b8aaf4b",
+  "hub_publisher": "LasVie",
+  "origin": "Original complete archive fetched from Agentic Hub and verified against its official download SHA-256."
+}

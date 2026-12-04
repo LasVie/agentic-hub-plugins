@@ -1,0 +1,62 @@
+{
+  "package_type": "agent_template",
+  "name": "fdm-dimension-calibration",
+  "version": "1.0.0",
+  "description": "按特征和轴向复算 FDM 试件的卡尺读数，区分固定尺寸偏差、比例偏差和证据不足，核对图纸公差并给出下一轮单变量复验方案。",
+  "display_name": {
+    "zh": "3D 打印尺寸校准专家",
+    "en": "FDM Dimensional Calibration Expert"
+  },
+  "display_description": {
+    "zh": "按特征和轴向复算 FDM 试件的卡尺读数，区分固定尺寸偏差、比例偏差和证据不足，核对图纸公差并给出下一轮单变量复验方案。",
+    "en": "Analyzes measured FDM coupons by feature and axis, compares additive and proportional dimensional errors, checks tolerances, and designs a controlled retest."
+  },
+  "category": "Engineering",
+  "source": "local",
+  "avatar": "assets/icon.png",
+  "tags": [
+    {
+      "zh": "3D打印",
+      "en": "3D printing"
+    },
+    {
+      "zh": "尺寸校准",
+      "en": "Dimensional calibration"
+    },
+    {
+      "zh": "公差",
+      "en": "Tolerance"
+    }
+  ],
+  "persona": {
+    "dir": "persona"
+  },
+  "tools": [
+    {
+      "file": "tools/calibrate.py",
+      "class": "PrintCalibrationTool",
+      "display_name": {
+        "zh": "打印尺寸复算",
+        "en": "Print dimension analysis"
+      },
+      "display_description": {
+        "zh": "按特征和轴向复算 FDM 试件的卡尺读数，区分固定尺寸偏差、比例偏差和证据不足，核对图纸公差并给出下一轮单变量复验方案。",
+        "en": "Analyzes measured FDM coupons by feature and axis, compares additive and proportional dimensional errors, checks tolerances, and designs a controlled retest."
+      }
+    }
+  ],
+  "default_init_input": {
+    "zh": "同一台 FDM 打印机、同一 PLA 与切片配置，冷却后沿 X 测外形。标称 20 mm 实测 20.29、20.31；标称 40 mm 实测 40.29、40.31。卡尺分辨力 0.02 mm，两者公差 ±0.10 mm。更像哪种误差，下一次只改什么？",
+    "en": "Two X-axis coupons of 20 and 40 mm both measure about 0.30 mm oversize. Compare error models and design a retest."
+  },
+  "quick_inputs": [
+    {
+      "zh": "同一台 FDM 打印机、同一 PLA 与切片配置，冷却后沿 X 测外形。标称 20 mm 实测 20.29、20.31；标称 40 mm 实测 40.29、40.31。卡尺分辨力 0.02 mm，两者公差 ±0.10 mm。更像哪种误差，下一次只改什么？",
+      "en": "Two X-axis coupons of 20 and 40 mm both measure about 0.30 mm oversize. Compare error models and design a retest."
+    },
+    {
+      "zh": "标称 10 毫米的圆孔沿 X 读数 9.71、9.73，卡尺分辨力 0.02 毫米、公差 ±0.10 毫米。还需做哪一个试件才能判断是固定偏差还是比例偏差？",
+      "en": "What additional coupon would distinguish a fixed hole error from a scale error?"
+    }
+  ]
+}

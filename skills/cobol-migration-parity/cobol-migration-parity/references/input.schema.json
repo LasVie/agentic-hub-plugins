@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "按稳定业务键检测金额偏差",
+  "type": "object",
+  "properties": {
+    "旧金额": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "number"
+      }
+    },
+    "新金额": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "number"
+      }
+    }
+  },
+  "required": [
+    "旧金额",
+    "新金额"
+  ],
+  "additionalProperties": false
+}

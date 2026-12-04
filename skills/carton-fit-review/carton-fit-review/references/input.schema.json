@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "单件允许朝向与箱内净尺寸比较",
+  "type": "object",
+  "properties": {
+    "内尺寸": {
+      "type": "array",
+      "items": {
+        "type": "number",
+        "exclusiveMinimum": 0
+      }
+    },
+    "允许朝向尺寸": {
+      "type": "array",
+      "items": {
+        "type": "array",
+        "items": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      }
+    }
+  },
+  "required": [
+    "内尺寸",
+    "允许朝向尺寸"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,11 @@
+name: store-coverage-review
+version: 1.0.0
+display_name: 门店服务盲区评估团队
+description: 以路网等时圈核算需求点覆盖、重叠与候选门店增量，为网点选择提供可查证的比较。
+runtime:
+  type: skill
+metadata:
+  author: LasVie
+  tags:
+    - 地理分析
+    - 门店运营

@@ -1,0 +1,31 @@
+{
+  "name": "flood-exposure-evidence",
+  "type": "swarmskill",
+  "display_name": "洪水遥感证据与暴露范围核对团队",
+  "version": "1.0.0",
+  "zip": "flood-exposure-evidence-1.0.0.zip",
+  "sha256": "dd5777effab94e9e75344db1ac7ad1f248dbcfb101abe3410d200469634ff090",
+  "payload_sha256": {
+    "bind.md": "dae23bc9f3fc965a5cb009b295337db8db886f5db0d7ada4b3d745c3c3858f6d",
+    "dependencies.yaml": "e64510391c3bab9c4ea1e3d0ef98572a072e7942e1d5efe293676f0ec8b5de14",
+    "references/input.schema.json": "1f13b8deadad6b84277f63a3f10e80bfda6fd17a018cf0b69e04fb98b1444300",
+    "references/source.md": "413f85d8c085d9be4da05f9eb8312e15b592617b1d3f721ac5fa81fe90a4507a",
+    "references/check.md": "407f761b2908182f0bd68fb3a69977508a91bbffd3f07f527d9ba88faafb00a4",
+    "workflow.md": "e03a8f14118b20f19ecf36f3a87971bf8c9fe2514c095e18b519e27677be9dee",
+    "roles/imagery.md": "ad572730cbcc07f6e4dd0c43eea6ff9bcb744271b676fca08950ccde6c17f211",
+    "roles/interpret.md": "984569be7c1365ea78891740fbff60c709cdff45b90268c2f7654915b1bfcf96",
+    "roles/overlay.md": "6f4a4e92c208fd670041099bd293a43e9f841d571acdeaf5ce3a769b0758be4b",
+    "skill_display.md": "805b0fca8cf80c7772a4bcb541692991c4744ad02f41ea4efc08b5005c275e80",
+    "examples/case-a.json": "cf407b1358e68b47b1f5cf9e9f59eb0e6da2516225fd166fcbbf88c285b6ca71",
+    "examples/case-b.json": "c6fcaf98e087a17bdb8b57fff9a96a86380690698e3b5909e568c08f1fafd2e4",
+    "examples/walkthrough.md": "6e8d5e6716215cdbb7b68a0d8ecb7548b1dde6e329348fe8afe2e3a670122f68",
+    "scripts/check.py": "97ddd80f4faf75d46bb83fd893502e97fded629e9829d234796d814639203c74",
+    "SKILL.md": "4dafec6c54482355c2d6d2c53b69a741f20fea0bc479a781f23bfbb070cbf2c0"
+  },
+  "market_icon_sha256": "89913ee7f86bdf0b43637dbaa8490b1e99cf87ba85517fcf0882cf10b76bd390",
+  "source_path": "skills/flood-exposure-evidence",
+  "hub_asset_id": "3f50e836ee9142da80c9da51192f75a5",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/3f50e836ee9142da80c9da51192f75a5",
+  "hub_publisher": "LasVie",
+  "origin": "Original complete archive fetched from Agentic Hub and verified against its official download SHA-256."
+}

@@ -1,0 +1,25 @@
+{
+  "name": "web-app-icon-kit",
+  "type": "skill",
+  "display_name": "网站图标套件生成",
+  "version": "1.0.0",
+  "zip": "web-app-icon-kit-1.0.0.zip",
+  "sha256": "4fec154f8ad72ade3895aeb4afd19c64165051e4521fc20df631d9536e3ff9c0",
+  "payload_sha256": {
+    "来源说明.md": "f5d62e58f45847613769ed55285b0f3a165b6a9d20138151e0ee2481848a1b04",
+    "skill_display.md": "dc3f0ca8290931ca8be3c9d3ebc0c10325184cacd5ec975a8472f50abd4927d9",
+    "examples/master.png": "bf97aa871036c5eef4534315762c64bcfcdd35921e5dbae8c1810efdbe095245",
+    "scripts/run.py": "5e74d9449cd661b7ec4599b8f7fede40d3de5cfd3b1ccf16bfb879d4e5d37c3d",
+    "scripts/common.py": "bec46408945f7483c735ccab63fca8ccd099c12645d14afd147c5bf0f090e5aa",
+    "SKILL.md": "31ae16b1b362765a9dc761b36fdac90925636b61581783b983b9281ed440f5b2",
+    "assets/icon.png": "ec17aa67935ac19e902610efcbe63d5cb77d3748deb6641b2884eb514973e84f"
+  },
+  "market_icon_sha256": "ec17aa67935ac19e902610efcbe63d5cb77d3748deb6641b2884eb514973e84f",
+  "source_path": "skills/web-app-icon-kit",
+  "hub_asset_id": "98dc805d47274571b5248de778488049",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/98dc805d47274571b5248de778488049",
+  "hub_publisher": "LasVie",
+  "origin": "Original complete archive fetched from Agentic Hub and verified against its official download SHA-256.",
+  "safari_form_checksum_sha256": "4fec154f8ad72ade3895aeb4afd19c64165051e4521fc20df631d9536e3ff9c0",
+  "safari_form_checksum_matches_hub": true
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "逐时购电与最大购电功率",
+  "type": "object",
+  "properties": {
+    "负荷千瓦": {
+      "type": "array",
+      "items": {
+        "type": "number",
+        "minimum": 0
+      }
+    },
+    "光伏千瓦": {
+      "type": "array",
+      "items": {
+        "type": "number",
+        "minimum": 0
+      }
+    },
+    "间隔小时": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    }
+  },
+  "required": [
+    "负荷千瓦",
+    "光伏千瓦",
+    "间隔小时"
+  ],
+  "additionalProperties": false
+}

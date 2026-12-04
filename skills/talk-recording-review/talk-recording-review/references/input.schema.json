@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "对照口头指代与画面出现时点",
+  "type": "object",
+  "properties": {
+    "说出指代秒": {
+      "type": "number",
+      "minimum": 0
+    },
+    "画面出现秒": {
+      "type": "number",
+      "minimum": 0
+    },
+    "允许偏移秒": {
+      "type": "number",
+      "minimum": 0
+    }
+  },
+  "required": [
+    "说出指代秒",
+    "画面出现秒",
+    "允许偏移秒"
+  ],
+  "additionalProperties": false
+}

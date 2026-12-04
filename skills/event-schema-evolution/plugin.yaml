@@ -1,0 +1,11 @@
+name: event-schema-evolution
+version: 1.0.0
+display_name: 事件模式升级兼容性裁决团队
+description: 按实际序列化格式、读写版本和兼容方向执行升级预检，输出读写矩阵和可回退的发布顺序。
+runtime:
+  type: skill
+metadata:
+  author: LasVie
+  tags:
+    - 事件流
+    - 模式兼容

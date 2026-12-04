@@ -1,0 +1,5 @@
+skills: []
+tools:
+- name: python3
+  required: false
+  purpose: 运行随包的专项检查，复算示例数据。没有 Python 时可按说明手工核查并记录执行方式。

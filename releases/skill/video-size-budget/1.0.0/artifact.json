@@ -1,0 +1,25 @@
+{
+  "name": "video-size-budget",
+  "type": "skill",
+  "display_name": "限大小视频压缩",
+  "version": "1.0.0",
+  "zip": "video-size-budget-1.0.0.zip",
+  "sha256": "d4be48542f08d81a952d8e1e121fd4c4a3ee5e2623754b76b7b53ed040982211",
+  "payload_sha256": {
+    "来源说明.md": "53fb59223ebcd0350d8c2d92184c6c16e7bd1f30f8760b3cce3b1996922ede13",
+    "skill_display.md": "9d3d214c8353461743b59429baaf76c10f69a470a294f26e43708fe0805e8e0a",
+    "examples/demo.mp4": "c9dbed3be2ef4f321c0ab93eac8555b9c52086123229cf8da6f8efb76a068984",
+    "scripts/run.py": "f0537ffc1a72cbc97093dfaf730ab1b6138a47622e9f91d50431757ad1b3457b",
+    "scripts/common.py": "bec46408945f7483c735ccab63fca8ccd099c12645d14afd147c5bf0f090e5aa",
+    "SKILL.md": "05484e70e6d9121b84a8c796e025c9f7812e7cfb8eafa2f53feec2a5378cc192",
+    "assets/icon.png": "2d378e48e36451a843351cd9c1f204de07a67b57b67c017c5a551c44b5e762b6"
+  },
+  "market_icon_sha256": "2d378e48e36451a843351cd9c1f204de07a67b57b67c017c5a551c44b5e762b6",
+  "source_path": "skills/video-size-budget",
+  "hub_asset_id": "466fdce4e78a4d2c917163c495f37c12",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/466fdce4e78a4d2c917163c495f37c12",
+  "hub_publisher": "LasVie",
+  "origin": "Original complete archive fetched from Agentic Hub and verified against its official download SHA-256.",
+  "safari_form_checksum_sha256": "d4be48542f08d81a952d8e1e121fd4c4a3ee5e2623754b76b7b53ed040982211",
+  "safari_form_checksum_matches_hub": true
+}

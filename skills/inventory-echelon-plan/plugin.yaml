@@ -1,0 +1,11 @@
+name: inventory-echelon-plan
+version: 1.0.0
+display_name: 多级库存补货推演团队
+description: 将仓库与门店的现存、在途和预测需求放到同一时间轴，比较调拨和新增采购的缺货风险。
+runtime:
+  type: skill
+metadata:
+  author: LasVie
+  tags:
+    - 供应链
+    - 库存

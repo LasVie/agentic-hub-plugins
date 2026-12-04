@@ -1,0 +1,31 @@
+{
+  "name": "metric-definition-signoff",
+  "type": "swarmskill",
+  "display_name": "跨报表业务指标口径会签团队",
+  "version": "1.0.0",
+  "zip": "metric-definition-signoff-1.0.0.zip",
+  "sha256": "c3ecc5136d0fc5df056da47ca0fe50aa910daa8603269ebd2d5889eb7ab37992",
+  "payload_sha256": {
+    "bind.md": "b4287ea6f3986bd279175fa0239efa7e1a7409ea8f60121d4843e40d17063c42",
+    "dependencies.yaml": "e64510391c3bab9c4ea1e3d0ef98572a072e7942e1d5efe293676f0ec8b5de14",
+    "references/input.schema.json": "4cbc788fc773604c7175fe289ceeb8f213dd90e1e7c22fdffc455d5dd1f77b69",
+    "references/source.md": "3a93f9ee528c13aeb271e0ce8842385f41a29f29553b9814ecb48b4c78acb79f",
+    "references/check.md": "22effc32d993ea40791385c317779aa78d802a34d09e57b24f4d8f9c70d7136e",
+    "workflow.md": "86437fefbf2bb0c73ae42936f398cf433b38abd626d384e7229f6a987db8b622",
+    "roles/definition.md": "72982aa59765423415cdb9436b4f5a860cf28a4b7b37bc5a7882fa09a3972755",
+    "roles/recompute.md": "7ed3e32c36f0ce793e8ac6347bda37889c0dcd4db5ad1d07291a80eb4d0d25f8",
+    "roles/owner.md": "5f0bc31c555e3c543a0ea2a3e0193cb836b12f65591d9bf307c85f306dc3cf8f",
+    "skill_display.md": "9eea7def9d098efd0145a60d998761e430b4cb02eea767fb1c1ed5345d433b84",
+    "examples/case-a.json": "91779ad5b145f1cc0d35ac5696a9c4d1ab2c05558478c481cfd6edee32da91e5",
+    "examples/case-b.json": "8fa7bf7074d2feaee48d4668d30bbe1c700f227025b7337ea4a8e60d88d45e2b",
+    "examples/walkthrough.md": "229b2de0791d44aef5dfcbed972b834f2df35617b5d7e96ee62fba28a2562985",
+    "scripts/check.py": "64445b995330b6ce3db718533ed43751c1375c74ffb102392a5b34bfafd45f95",
+    "SKILL.md": "6f6bf8c5fd630fb4e614445772268d1d2b3869b9c06beac778a67b11ba13a8aa"
+  },
+  "market_icon_sha256": "ed69b491343ea35a7d3c16a5136f34b05b2cb5200fdfcb6d9d86407ef07b0880",
+  "source_path": "skills/metric-definition-signoff",
+  "hub_asset_id": "6a55f3fd759945f5a14d25c5f2f515ca",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/6a55f3fd759945f5a14d25c5f2f515ca",
+  "hub_publisher": "LasVie",
+  "origin": "Original complete archive fetched from Agentic Hub and verified against its official download SHA-256."
+}

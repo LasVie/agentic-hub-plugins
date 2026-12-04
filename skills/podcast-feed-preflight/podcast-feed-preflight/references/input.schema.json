@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "找出订阅源中的重复单集 GUID",
+  "type": "object",
+  "properties": {
+    "单集标识": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "required": [
+    "单集标识"
+  ],
+  "additionalProperties": false
+}

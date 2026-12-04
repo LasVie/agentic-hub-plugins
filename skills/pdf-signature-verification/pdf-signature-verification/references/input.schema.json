@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "从现成验签报告区分失败与证据不全",
+  "type": "object",
+  "properties": {
+    "摘要": {
+      "type": "string",
+      "minLength": 1
+    },
+    "信任链": {
+      "type": "string",
+      "minLength": 1
+    },
+    "吊销": {
+      "type": "string",
+      "minLength": 1
+    },
+    "签后变更": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "摘要",
+    "信任链",
+    "吊销",
+    "签后变更"
+  ],
+  "additionalProperties": false
+}

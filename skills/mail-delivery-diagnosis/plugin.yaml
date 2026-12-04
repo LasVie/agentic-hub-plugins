@@ -1,0 +1,11 @@
+name: mail-delivery-diagnosis
+version: 1.0.0
+display_name: 邮件投递故障会诊团队
+description: 从收件端认证结果、退信和发信批次区分身份验证、地址、策略与暂时投递问题。
+runtime:
+  type: skill
+metadata:
+  author: LasVie
+  tags:
+    - 电子邮件
+    - 投递诊断

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "分开汇总新增水体、未观测及其他覆盖",
+  "type": "object",
+  "properties": {
+    "资产观测": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "required": [
+    "资产观测"
+  ],
+  "additionalProperties": false
+}

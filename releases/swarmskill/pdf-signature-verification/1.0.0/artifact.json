@@ -1,0 +1,31 @@
+{
+  "name": "pdf-signature-verification",
+  "type": "swarmskill",
+  "display_name": "电子签章 PDF 技术验证团队",
+  "version": "1.0.0",
+  "zip": "pdf-signature-verification-1.0.0.zip",
+  "sha256": "311ebac78b99f603cad2465ebb07d46078ea62fbad5c73917249f19c1844fcdc",
+  "payload_sha256": {
+    "bind.md": "9d85fd0b89435df726cea34c8c072626f5a28e15ec0c71b9aac1fa81b93b4201",
+    "dependencies.yaml": "e64510391c3bab9c4ea1e3d0ef98572a072e7942e1d5efe293676f0ec8b5de14",
+    "references/input.schema.json": "392674ec2cda89fafcc85ef717edf19601934cd094ca8aaf771127e72edc3270",
+    "references/source.md": "e2416e852c00ee71f62e0022c4db54a5a4e0509d014b08da35e89834020bc402",
+    "references/check.md": "2aa66f91c5534bbc514728a76241575803aa941f27f2520d2e6cf204e2a4911b",
+    "workflow.md": "4f0f1cc034947c8312831992ab0dc90b8163621b13aef577bccb91dd1e3df1dd",
+    "roles/trust.md": "8eeb5749b09e18f35bc11adef4681e39813a72267812b605740d24e5ce60d159",
+    "roles/report.md": "40c5a5f88b9db672228be30b232592c901701ae17089deb83f08d5a30ac6a419",
+    "roles/integrity.md": "695183fa1f325fab9fa8b206068c1d910b495222242d5fa34044acc725b69e38",
+    "skill_display.md": "0ecfa4dde2db85ba71e8819ebb12293694b69963b7a16181191ca766d28918c3",
+    "examples/case-a.json": "5c7dc7cb6b55ca7151dc922575e5ccbe0b45e9601b85021fbf3d81103c22b7a5",
+    "examples/case-b.json": "ce7c8acca1ee824ab2152b79dd12067ababd3a22863ce8fdeac56fff56dfc5a2",
+    "examples/walkthrough.md": "15fcfcf1419547897b5ee9f3987e9b90a0cf2b46d3772de10af19e502ac35040",
+    "scripts/check.py": "9a7f2085bd712eea3e9113c11a56cb2efae8040dbe3b0cd3b50fdd5fb372cd1d",
+    "SKILL.md": "e4a8934123e15eb1b29f476348d18e054dc429f7c02bf927be1bb148bf75035e"
+  },
+  "market_icon_sha256": "867d49fca23ccea2adfb77158a15e7fb70ada4b79604f8af8f73943cbe2fc20d",
+  "source_path": "skills/pdf-signature-verification",
+  "hub_asset_id": "26ea300559d0445d9d6973d239398d9a",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/26ea300559d0445d9d6973d239398d9a",
+  "hub_publisher": "LasVie",
+  "origin": "Original complete archive fetched from Agentic Hub and verified against its official download SHA-256."
+}

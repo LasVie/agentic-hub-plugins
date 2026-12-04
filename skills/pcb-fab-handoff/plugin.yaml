@@ -1,0 +1,11 @@
+name: pcb-fab-handoff
+version: 1.0.0
+display_name: 电路板投产资料会签团队
+description: 核对电路板制造包的外形、层、钻孔、物料及贴片坐标的版本一致性，交付工厂可复核的缺件清单。
+runtime:
+  type: skill
+metadata:
+  author: LasVie
+  tags:
+    - PCB
+    - 制造交付

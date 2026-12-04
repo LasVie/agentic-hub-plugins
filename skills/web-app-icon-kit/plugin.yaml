@@ -1,0 +1,11 @@
+name: web-app-icon-kit
+version: 1.0.0
+display_name: 网站图标套件生成
+description: 从一张主图生成多尺寸网站 favicon、Apple 触屏图标、普通及可遮罩 PWA 图标，并输出 Web Manifest 和 HTML 引用片段。
+runtime:
+  type: skill
+metadata:
+  author: LasVie
+  tags:
+    - 网站图标
+    - PWA
