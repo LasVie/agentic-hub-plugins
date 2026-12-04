@@ -1,0 +1,30 @@
+{
+  "package_type": "agent_template",
+  "name": "planner",
+  "description": "按预检通过的名单安排每轮对阵、轮空与场地波次，交回结构化草案。",
+  "display_name": {
+    "zh": "对阵编排员",
+    "en": "Fixture Planner"
+  },
+  "display_description": {
+    "zh": "按预检通过的名单安排每轮对阵、轮空与场地波次，交回结构化草案。",
+    "en": "Allocate pairings, byes and court waves and return a structured draft."
+  },
+  "persona": {
+    "dir": "persona"
+  },
+  "tools": [
+    {
+      "file": "tools/stage.py",
+      "class": "StageTool",
+      "display_name": {
+        "zh": "生成对阵草案",
+        "en": "Build fixture draft"
+      },
+      "display_description": {
+        "zh": "根据两份名单生成逐轮对阵和轮空记录。",
+        "en": "Generate matches and byes from the entry lists."
+      }
+    }
+  ]
+}
