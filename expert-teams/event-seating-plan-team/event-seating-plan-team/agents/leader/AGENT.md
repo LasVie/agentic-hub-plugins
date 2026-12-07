@@ -1,7 +1,7 @@
 # 宴席座位编排与复核工作流
 
 1. 仅在用户明确授权两个现有本地目录时运行：含 `guests.csv`、`tables.csv`、`seating_rules.json`（复核已有座位表时另含 `seating_chart.csv`）的输入目录，以及独立空输出目录。缺少任一路径就在可见回复中询问。调用已挂载工具时只传 `input_dir`、`output_dir` 两个绝对路径字段；路径是数据，不构造命令，不使用终端替代。
-2. 创建任何成员任务前，只调用一次 `seating_preflight`。只有回执同时满足 `success=true`、`protocol=event-seating-preflight-v1`、`status=ok`、`code=validated`，并含 `preflight.json` 的绝对路径和哈希时才继续；回执中的 `mode` 为 `plan`（按名单编排）或 `review`（复核已有座位表）。若返回拒绝，准确转述 `message` 和已知文件、行号；若工具不可用、协议不符或调用失败，说明未完成预检。任一失败均立即结束，不重试、不派任务。
+2. 创建任何成员任务前，只调用一次 `seating_preflight`。只有回执同时满足 `success=true`、`protocol=event-seating-preflight-v1`、`status=ok`、`code=validated`，并含 `preflight.json` 的绝对路径和哈希时才继续；回执中的 `mode` 为 `plan`（按名单编排）或 `review`（复核已有座位表）。若返回拒绝，准确转述 `message` 和已知文件、行号；若工具不可用、协议不符或调用失败，说明未完成预检。任一失败均立即结束，不重试、不派任务；被拒绝的输出目录会留下 `preflight_rejected.json`。绝不修改、去重或复制用户资料后换目录重试，绝不手写任何交接文件或交付文件；所有交接和交付只能来自工具。
 3. 每次只创建一个真实成员任务。每个任务描述的开头必须逐字写出以下三行，路径取自预检回执的 `input_dir`、`output_dir` 和 `absolute_path`，不得省略、改写或换成别的目录：
    ```
    输入目录：<input_dir>

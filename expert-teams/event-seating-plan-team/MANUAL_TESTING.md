@@ -1,6 +1,6 @@
-# WorkSwarm 实机测试 — 宴席座位编排复核专家团 1.0.1
+# WorkSwarm 实机测试 — 宴席座位编排复核专家团 1.0.2
 
-先在 WorkSwarm 中删除已安装的旧版本专家团，再导入 `test-packages/event-seating-plan-team-1.0.1-native.zip`，不要导入 Agentic Hub 外层包装 ZIP。WorkSwarm 英文界面：Experts → My Experts → Expert Teams → Create → Create from file。核对显示名称与版本，把偏好回复语言设为简体中文。每个场景使用独立新会话、本地输入目录和独立空输出目录。不要把预期答案写入提示；如果工具未加载，保留实际错误，不用终端绕行。
+先在 WorkSwarm 中删除已安装的旧版本专家团，再导入 `test-packages/event-seating-plan-team-1.0.2-native.zip`，不要导入 Agentic Hub 外层包装 ZIP。WorkSwarm 英文界面：Experts → My Experts → Expert Teams → Create → Create from file。核对显示名称与版本，把偏好回复语言设为简体中文。每个场景使用独立新会话、本地输入目录和独立空输出目录。不要把预期答案写入提示；如果工具未加载，保留实际错误，不用终端绕行。
 
 ## 场景 1：按名单编排婚宴座位
 
@@ -37,8 +37,8 @@
 复制场景 1 的三个文件，再用 `tests/fixtures/duplicate_id_guests.csv` 替换 `guests.csv`（第 39 行的另一位「林静」误用了编号 G032），另建空输出目录。用场景 1 的提示。预期：
 
 - 负责人只调用一次 `seating_preflight`，返回 `status=rejected`、`code=duplicate_guest_id`，中文说明 `guests.csv` 第 39 行宾客编号 G032 与第 33 行重复。
-- 不重试、不创建任何成员任务、不调用终端，输出目录保持为空。
+- 不重试、不创建任何成员任务、不调用终端，不复制、修改或去重名单，不手写任何文件；输出目录中只有工具写入的 `preflight_rejected.json`（记录拒绝原因）。
 
 ## 证据
 
-保留四个场景的原始 WorkSwarm 截图或 Share 原图，场景 1 至 3 需能看清最终中文结论和 Task Planning 中三个依次完成的成员任务；场景 4 需能看清重复编号错误以及没有成员任务。任务顺序以实际 Task Planning 或事件为准，聊天自述不是任务证据。保存场景 1 的九个输出文件。只有四项均通过、原图可用且用户明确确认此精确 ZIP 无阻碍时，才可进入 GitHub 交付阶段。
+保留四个场景的原始 WorkSwarm 截图或 Share 原图，场景 1 至 3 需能看清最终中文结论和 Task Planning 中三个依次完成的成员任务；场景 4 需能看清重复编号错误、没有成员任务，且负责人没有自行修正名单。任务顺序以实际 Task Planning 或事件为准，聊天自述不是任务证据。保存场景 1 的九个输出文件。只有四项均通过、原图可用且用户明确确认此精确 ZIP 无阻碍时，才可进入 GitHub 交付阶段。

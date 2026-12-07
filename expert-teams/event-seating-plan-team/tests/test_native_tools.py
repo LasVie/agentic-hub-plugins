@@ -117,7 +117,36 @@ class NativeToolAdapterTests(Workspace):
         receipt = self.invoke("leader", "seating_preflight")
         self.assertEqual((receipt["success"], receipt["status"], receipt["code"]), (False, "rejected", "duplicate_guest_id"))
         self.assertEqual((receipt["file"], receipt["line"]), ("guests.csv", 3))
-        self.assertEqual(list(self.output.iterdir()), [])
+        self.assertIn("告诉用户并结束", receipt["message"])
+        self.assertIn("不要手写", receipt["message"])
+        self.assertEqual([p.name for p in self.output.iterdir()], ["preflight_rejected.json"])
+        retry = self.invoke("leader", "seating_publish")
+        self.assertEqual((retry["success"], retry["code"]), (False, "preflight_rejected"))
+
+    def test_receipts_guide_the_next_step_with_real_values(self):
+        first = self.invoke("leader", "seating_preflight")
+        header = first["task_header"].splitlines()
+        self.assertEqual(header, [f"输入目录：{first['input_dir']}", f"输出目录：{first['output_dir']}",
+                                  f"预检回执：{first['absolute_path']}"])
+        self.assertIn(first["task_header"], first["message"])
+        self.assertIn("build_team", first["message"])
+        self.invoke("intake", "seating_intake")
+        plan = self.invoke("planner", "seating_plan")
+        self.assertIn("已安排 40 人，硬性规则违规 0 项，未安排的同桌单元 0 个", plan["message"])
+        early = self.invoke("leader", "seating_publish")
+        self.assertFalse(early["success"])
+        self.assertIn("不要手写", early["message"])
+        member = self.invoke("verifier", "seating_verify", {"input_dir": str(PAYLOAD / "examples"), "output_dir": str(self.output)})
+        self.assertIn("team-leader", member["message"])
+
+    def test_tool_descriptions_carry_the_rules_without_build_team(self):
+        cards = {name: tool.card.description for tools in self.tools.values() for name, tool in tools.items()}
+        self.assertIn("build_team", cards["seating_preflight"])
+        for name in ("seating_preflight", "seating_publish"):
+            self.assertIn("告诉用户并结束", cards[name])
+            self.assertIn("手写", cards[name])
+        for name in ("seating_intake", "seating_plan", "seating_verify"):
+            self.assertIn("team-leader", cards[name])
 
     def test_member_cannot_switch_to_bundled_examples(self):
         receipt = self.invoke("intake", "seating_intake", {"input_dir": str(PAYLOAD / "examples"), "output_dir": str(self.output)})

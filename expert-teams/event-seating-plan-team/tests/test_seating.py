@@ -58,6 +58,10 @@ class SeatingCase(unittest.TestCase):
         with self.assertRaises(SeatingError) as caught:
             self.run_stage(stage)
         self.assertEqual(caught.exception.code, code)
+        record = self.output / "preflight_rejected.json"
+        if stage == "preflight" and caught.exception.status == "rejected":
+            self.assertEqual(json.loads(record.read_text(encoding="utf-8"))["code"], code)
+            record.unlink()
         return caught.exception
 
 
@@ -337,6 +341,26 @@ class InputValidationTests(SeatingCase):
         self.assertEqual((error.file, error.line), ("guests.csv", 39))
         self.assertIn("G032 与第 33 行重复", str(error))
         self.assertEqual(list(self.output.iterdir()), [])
+
+    def test_rejection_is_recorded_and_locks_the_output_directory(self):
+        shutil.copy(FIXTURES / "duplicate_id_guests.csv", self.source / "guests.csv")
+        with self.assertRaises(SeatingError):
+            self.run_stage("preflight")
+        self.assertEqual([p.name for p in self.output.iterdir()], ["preflight_rejected.json"])
+        record = self.read_json("preflight_rejected.json")
+        self.assertEqual((record["code"], record["file"], record["line"]), ("duplicate_guest_id", "guests.csv", 39))
+        fixed = self.source.parent / "input_fixed"
+        shutil.copytree(PAYLOAD / "examples", fixed)
+        for stage in STAGES:
+            with self.subTest(stage=stage), self.assertRaises(SeatingError) as caught:
+                ENGINE["run"](stage, fixed.resolve(), self.output.resolve())
+            self.assertEqual(caught.exception.code, "preflight_rejected")
+        self.assertEqual([p.name for p in self.output.iterdir()], ["preflight_rejected.json"])
+
+    def test_directory_problems_do_not_write_a_rejection_record(self):
+        (self.output / "已有文件.txt").write_text("x", encoding="utf-8")
+        self.assert_rejected("output_not_empty")
+        self.assertEqual([p.name for p in self.output.iterdir()], ["已有文件.txt"])
 
     def test_rule_file_problems(self):
         original = (self.source / "seating_rules.json").read_text(encoding="utf-8")

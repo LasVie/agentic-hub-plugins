@@ -10,6 +10,9 @@ from openjiuwen.core.foundation.tool import Tool, ToolCard  # pyright: ignore[re
 
 _engine = run_path(str(Path(__file__).with_name("seating.py")))
 LOCAL_DRIVE_TYPES = {2, 3, 5, 6}
+LEADER_STOP = ("下一步：把上述原因原样告诉用户并结束本次运行，请用户修正资料后使用新的空输出目录重新开始。"
+               "不要修改、去重或复制用户资料后换目录重试，也不要手写任何交接文件或座位表、餐食统计、座位卡、核验报告。")
+MEMBER_STOP = "下一步：用 send_message 把此错误原样报告给 team-leader 并停止；不要改用其他目录、终端或手写产物。"
 
 
 class SeatingStageTool(Tool):
@@ -51,7 +54,12 @@ class SeatingStageTool(Tool):
             result = _engine["run"](self.stage, input_dir, output_dir)
             if isinstance(result, dict):
                 mode = "按名单编排" if result["mode"] == "plan" else "复核已有座位表"
-                return {"success": True, **result, "message": f"输入预检通过（{mode}），已写入目录绑定回执。"}
+                header = (f"输入目录：{result['input_dir']}\n输出目录：{result['output_dir']}\n"
+                          f"预检回执：{result['absolute_path']}")
+                return {"success": True, **result, "task_header": header, "message": (
+                    f"输入预检通过（{mode}），已写入目录绑定回执。下一步：若尚未调用 build_team 先调用；"
+                    "然后每次只创建一个成员任务，依次为 intake → planner → verifier，"
+                    f"每个任务描述开头逐字写入以下三行：\n{header}")}
             payload = result.read_bytes()
             if not payload:
                 return failure("invalid_result", "阶段产物为空；请勿继续交接。")
@@ -59,7 +67,8 @@ class SeatingStageTool(Tool):
                 "success": True,
                 "status": "ok",
                 "code": "stage_complete",
-                "message": f"已写入并核对阶段产物：{result.name}。",
+                "message": f"已写入并核对阶段产物：{result.name}。" + (
+                    f"实际结果：{summary}。" if (summary := _engine["stage_summary"](result)) else ""),
                 "absolute_path": str(result),
                 "exists": True,
                 "format": result.suffix.lstrip("."),
@@ -68,12 +77,15 @@ class SeatingStageTool(Tool):
             }
         except _engine["SeatingError"] as error:
             return {
-                **failure(error.code, str(error), error.status),
+                **failure(error.code, f"{error}。{self.next_step()}", error.status),
                 "file": error.file,
                 "line": error.line,
             }
         except (OSError, ValueError, RuntimeError):
-            return failure("io_error", "无法访问目录或确认安全写入；请检查权限与目录状态。")
+            return failure("io_error", f"无法访问目录或确认安全写入；请检查权限与目录状态。{self.next_step()}")
+
+    def next_step(self):
+        return LEADER_STOP if self.stage in ("preflight", "publish") else MEMBER_STOP
 
     async def stream(self, inputs, **kwargs):
         yield await self.invoke(inputs, **kwargs)

@@ -16,3 +16,11 @@ WorkSwarm must mount the role-scoped native tools and route real member tasks. E
 - Every stage refuses directories inside the installed team package (including its bundled `examples/`) and any path under a WorkSwarm `.agent_teams` workspace (`reserved_directory`). This stops a member from substituting sample data for the user's authorized folders.
 - The leader must start every member task with three lines copied verbatim from the preflight receipt (`输入目录`, `输出目录`, `预检回执`). A member whose task lacks them reports to `team-leader` with `send_message` and waits. It does not ask the user, search the disk, use bundled examples, run preflight itself or use a terminal. The leader checks that every handoff path sits in the receipt's output directory and always ends with a visible reply to the user.
 
+## Revisions in 1.0.2 (after WorkSwarm desktop testing of 1.0.1)
+
+WorkSwarm only gives the leader its workflow (`AGENT.md`) and persona in the result of `build_team`. A leader that skips `build_team` sees only the tool descriptions and tool results. Version 1.0.2 therefore puts the essential rules where every leader sees them:
+
+- The tool descriptions say to call `build_team` first. They forbid editing, de-duplicating or copying user data and retrying, and they forbid hand-writing handoff or deliverable files. Member tool descriptions say to use only the task's directory lines and to report missing ones to `team-leader`.
+- A passing preflight returns `task_header`, the three task lines with the real paths, and the next steps. Every failure message ends with an explicit stop instruction: leader tools say to tell the user and end; member tools say to report to `team-leader`. Member success messages carry the real counts from the artifact, so summaries are not guessed.
+- A content rejection writes `preflight_rejected.json` (code, message, file, line, directories) into the output directory. Every stage then refuses that output directory (`preflight_rejected`), including with a different input directory. Directory problems such as a non-empty output folder write nothing.
+- The shared Skill and the leader workflow repeat the bans.

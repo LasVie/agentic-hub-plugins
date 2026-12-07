@@ -17,7 +17,7 @@ import sys
 from tempfile import TemporaryDirectory
 from uuid import uuid4
 
-VERSION = "1.0.1"
+VERSION = "1.0.2"
 REQUIRED_FILES = ("guests.csv", "tables.csv", "seating_rules.json")
 CHART_FILE = "seating_chart.csv"
 SCHEMAS = {
@@ -34,6 +34,7 @@ ID_PATTERN = re.compile(r"[A-Za-z0-9_-]{1,32}")
 LOCAL_DRIVE_TYPES = {2, 3, 5, 6}
 SEARCH_BUDGET = 20000
 PACKAGE_ROOT = Path(__file__).resolve().parents[1]
+REJECTION_RECORD = "preflight_rejected.json"
 PREFLIGHT_PROTOCOL = "event-seating-preflight-v1"
 DELIVERY_FILES = ("座位表.csv", "每桌餐食统计.csv", "座位卡清单.csv", "核验报告.md", "审计记录.json")
 
@@ -977,7 +978,16 @@ def preflight(input_dir: Path, output_dir: Path) -> dict:
         raise SeatingError("invalid_output_dir", "输出目录不存在或不是普通目录", status="unavailable")
     if any(output_dir.iterdir()):
         raise SeatingError("output_not_empty", "预检要求使用空输出目录", status="unavailable")
-    intake = load_input(input_dir)
+    try:
+        intake = load_input(input_dir)
+    except SeatingError as error:
+        if error.status == "rejected":
+            write_json(output_dir / REJECTION_RECORD, {
+                "protocol": PREFLIGHT_PROTOCOL, "status": "rejected", "code": error.code,
+                "message": str(error), "file": error.file, "line": error.line,
+                "input_dir": str(input_dir), "output_dir": str(output_dir),
+            })
+        raise
     receipt = {
         "protocol": PREFLIGHT_PROTOCOL,
         "status": "ok",
@@ -1001,6 +1011,8 @@ def reserved_directory(path: Path) -> bool:
 def run(stage: str, input_dir: Path, output_dir: Path) -> Path | dict:
     if any(reserved_directory(path) for path in (input_dir, output_dir)):
         raise SeatingError("reserved_directory", "请使用用户自己授权的资料目录；不能使用专家团安装目录（含自带示例）或 WorkSwarm 内部工作区")
+    if (output_dir / REJECTION_RECORD).exists():
+        raise SeatingError("preflight_rejected", f"此输出目录已记录预检拒绝（{REJECTION_RECORD}），本次运行已结束；请用户自行修正资料后使用新的空输出目录重新开始")
     if stage == "preflight":
         return preflight(input_dir, output_dir)
     if output_dir.is_symlink() or not output_dir.is_dir():
@@ -1015,6 +1027,22 @@ def run(stage: str, input_dir: Path, output_dir: Path) -> Path | dict:
     if stage == "publish":
         return publish(input_dir, output_dir)
     raise SeatingError("invalid_stage", "未知阶段", status="unavailable")
+
+
+def stage_summary(path: Path) -> str:
+    """从刚写入的阶段产物读取真实数量，供回执转述，避免凭印象概括。"""
+    if path.suffix != ".json":
+        return ""
+    data = json.loads(path.read_text(encoding="utf-8"))
+    if path.name == "intake.json":
+        mode = "复核已有座位表" if data["mode"] == "review" else "按名单编排"
+        return f"宾客 {len(data['guests'])} 位，桌位 {len(data['tables'])} 张，模式：{mode}"
+    if path.name == "plan.json":
+        return (f"已安排 {len(data['assignments'])} 人，硬性规则违规 {len(data['violations'])} 项，"
+                f"未安排的同桌单元 {len(data['unplaced'])} 个")
+    if path.name == "verification.json":
+        return f"结论：{data['conclusion']}，违规 {data['violation_count']} 项"
+    return ""
 
 
 class ChineseParser(argparse.ArgumentParser):

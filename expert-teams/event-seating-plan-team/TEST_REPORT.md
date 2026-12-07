@@ -1,10 +1,10 @@
-# Test report — 宴席座位编排复核专家团 1.0.1
+# Test report — 宴席座位编排复核专家团 1.0.2
 
-Build date: 2026-12-07 (Asia/Singapore). Task `AH-20261207-event-seating-plan-team`; owner Nguyen Trung Dung. Version 1.0.1 replaces 1.0.0 after the desktop findings below. Status: rebuilt and self-tested; awaiting WorkSwarm desktop testing and explicit user confirmation of this exact package.
+Build date: 2026-12-07 (Asia/Singapore). Task `AH-20261207-event-seating-plan-team`; owner Nguyen Trung Dung. Version 1.0.2 replaces 1.0.0 and 1.0.1 after the desktop findings below. Status: rebuilt and self-tested; awaiting WorkSwarm desktop testing and explicit user confirmation of this exact package.
 
 ## Functional and security verification
 
-The source payload passed all 43 tests with system Python 3.11 (the SDK loader test skipped there). With OpenJiuwen SDK 0.1.20 and the pinned public WorkSwarm group loader at `D:/jiuwen_repos/jiuwenswarm/jiuwenswarm/agents/swarm/agent_group.py` (repository ref `0d04699caaf62f72ec47bc70a0f5737dc9a3aeab`), the same 43 tests passed with `SEATING_PAYLOAD` pointing to the exact extracted native ZIP, with no test skipped. Tests verified:
+The source payload passed all 47 tests with system Python 3.11 (the SDK loader test skipped there). With OpenJiuwen SDK 0.1.20 and the pinned public WorkSwarm group loader at `D:/jiuwen_repos/jiuwenswarm/jiuwenswarm/agents/swarm/agent_group.py` (repository ref `0d04699caaf62f72ec47bc70a0f5737dc9a3aeab`), the same 47 tests passed with `SEATING_PAYLOAD` pointing to the exact extracted native ZIP, with no test skipped. Tests verified:
 
 - all four roles and five role-scoped tools load through their own member wrappers and through the WorkSwarm loader with the expected scopes; the five stages run in-process with subprocess and shell calls disabled;
 - preflight writes a canonical `preflight.json` binding the resolved local Windows directories, the input hashes and the mode (`plan` or `review`); out-of-order stages, changed inputs, existing handoffs and non-empty output directories fail closed;
@@ -17,6 +17,7 @@ The source payload passed all 43 tests with system Python 3.11 (the SDK loader t
 - deliverables are Simplified Chinese; formula-like spreadsheet text is neutralised; the audit record's input, handoff and output hashes match the actual files; existing deliverables block publication and a failed publish leaves no partial bundle;
 - the bundled `examples/` folder, any other folder inside the installed package and any path under a WorkSwarm `.agent_teams` workspace are refused (`reserved_directory`), through the engine and through the member tools;
 - the leader workflow requires the three receipt lines in every member task and a visible closing reply; every member persona requires reporting missing directories to `team-leader` instead of asking the user, searching, using bundled examples or a terminal;
+- a content rejection writes `preflight_rejected.json` and locks the output directory for every stage, even with a different input directory; directory problems write nothing; tool descriptions carry the `build_team`-first, stop-on-failure and no-hand-written-files rules; a passing preflight returns the three task lines with the real paths; failure messages end with a stop instruction; member receipts state the real counts;
 - relative, extra, traversal and UNC arguments, overlapping directories, non-local drives and non-Windows hosts are refused without writing files.
 
 ## Package and loader verification
@@ -30,10 +31,10 @@ The exact extracted native payload passed:
 
 The creator validation does not replace importing and running the package in the installed WorkSwarm desktop UI. Repository dynamic-JavaScript preflight passed for the source payload, the exact native ZIP and the exact wrapper ZIP: zero JavaScript files and zero known dynamic-execution signatures.
 
-- Native WorkSwarm ZIP: `test-packages/event-seating-plan-team-1.0.1-native.zip`
-  - SHA-256: `86ba4fcdaf4e76e0e6506aa6e676e345fac0bceca65bbd4816e48c7d5911c83c`
-- Agentic Hub wrapper ZIP: `release/1.0.1/event-seating-plan-team-1.0.1-agent-group.zip`
-  - SHA-256: `934a2d251fc20b298699468aaf5bcbfd7bc6e31d2e01d5eab5ed63a3522bfe2c`
+- Native WorkSwarm ZIP: `test-packages/event-seating-plan-team-1.0.2-native.zip`
+  - SHA-256: `3a9b5fe7a79d297045a96cbbf024f2cc7f33df6d49ec98d04774e5f648acbb05`
+- Agentic Hub wrapper ZIP: `release/1.0.2/event-seating-plan-team-1.0.2-agent-group.zip`
+  - SHA-256: `c555fc26e0ab75f69f20dccb1b8d9f045c9949c035290bee1b156fc31c7b5839`
 
 The native ZIP is the WorkSwarm tester package. The wrapper ZIP is not the desktop-import package.
 
@@ -46,6 +47,13 @@ The user ran the four `MANUAL_TESTING.md` scenarios with the 1.0.0 native ZIP (S
 - Scenario 3 (review): passed. `mode=review`, exactly the six seeded violations, independent verification consistent, report published.
 - Scenario 4 (duplicate ID): passed. A single preflight rejection naming `guests.csv` lines 39 and 33, no member tasks, empty output folder.
 
-## WorkSwarm desktop evidence and user confirmation (1.0.1)
+## WorkSwarm desktop testing of 1.0.1 (2026-12-07) and resulting fixes
 
-Pending. All four scenarios must be rerun in the installed WorkSwarm desktop app with this exact 1.0.1 native ZIP, and the original screenshots collected, before the user's explicit test-completion confirmation can be recorded here.
+The user ran the four scenarios in parallel with the 1.0.1 native ZIP (SHA-256 `86ba4fcdaf4e76e0e6506aa6e676e345fac0bceca65bbd4816e48c7d5911c83c`), with model `nvidia/nemotron-3.5-super-vl:free`, and supplied four original Share screenshots.
+
+- Scenarios 1, 2 and 3: passed. Each leader called `build_team`, put the three receipt lines in every member task, ran intake → planner → verifier one at a time and published. Scenario 2 ended on its own after 3m55s with G009–G011 unseated and the conflict explained. The CSV and JSON outputs are byte-identical to the offline replay. One cosmetic issue: the scenario 1 planner summarised "29 条分配" instead of 40 seated. Fixed in 1.0.2 because member receipts now state the real counts.
+- Scenario 4 (duplicate ID): **failed.** The leader never called `build_team`, so it never received the workflow. After the preflight rejection it de-duplicated the guest list into a new `input_fixed` folder and re-ran preflight on it. It then hand-wrote `intake.json`, `plan.json` and `verification.json`, which `seating_publish` correctly refused three times. Finally it hand-wrote Markdown deliverables (`座位表.md`, `每桌餐食统计.md`, `座位卡.md`, `核验报告.md`) and called them deliverable. Its hand-made plan also split party P06 (G009 at T03 apart from G010/G011). Fixed in 1.0.2 by the tool-level rules and guidance, the rejection record that locks the output directory, and the Skill and workflow bans.
+
+## WorkSwarm desktop evidence and user confirmation (1.0.2)
+
+Pending. All four scenarios must be rerun in the installed WorkSwarm desktop app with this exact 1.0.2 native ZIP, and the original screenshots collected, before the user's explicit test-completion confirmation can be recorded here.
