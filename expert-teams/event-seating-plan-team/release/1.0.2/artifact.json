@@ -1,0 +1,42 @@
+{
+  "name": "event-seating-plan-team",
+  "version": "1.0.2",
+  "type": "agent-group",
+  "official_cli_version": "0.0.1",
+  "official_cli_ref": "c8ee4ef44be0453470114aa5a19f4e1017462907",
+  "archives": {
+    "wrapper": {
+      "path": "release/1.0.2/event-seating-plan-team-1.0.2-agent-group.zip",
+      "sha256": "c555fc26e0ab75f69f20dccb1b8d9f045c9949c035290bee1b156fc31c7b5839"
+    },
+    "native": {
+      "path": "test-packages/event-seating-plan-team-1.0.2-native.zip",
+      "sha256": "3a9b5fe7a79d297045a96cbbf024f2cc7f33df6d49ec98d04774e5f648acbb05"
+    }
+  },
+  "payload_sha256": {
+    "agents/intake/manifest.json": "a7f843e172d2c41f3cbe8a5293d3d49e3e3c2d2561b38439562b45970fc26bc9",
+    "agents/intake/persona/intake.md": "feddc338f0f2afef70cb764b357bb3bc13517c86d17a4b0920e9695d59e9b909",
+    "agents/intake/tools/seating_tool.py": "ae558ed92df673513812ec35110083416f48339cbb7600df7a4721a1e154df3d",
+    "agents/leader/AGENT.md": "450f3bd20c19101f0bd8ba686bbec8ed4f8a9b438929a7b409ee4a8565dd9bdd",
+    "agents/leader/manifest.json": "25169f381ba5c256d9939f4a3cc0d4458fc39b0a61b7e0dac9e52fe9f44af801",
+    "agents/leader/persona/leader.md": "2faa36c55835654a3cddc1f759016700195b6f3a0db08ece00b1382d414854bc",
+    "agents/leader/tools/seating_tool.py": "ff277b020bb01e854849a17794a5d1d94d4971b60fddd0172f9175fea7654782",
+    "agents/planner/manifest.json": "314589de9b40f60dcbb036e86b3e213bc4ffdf79465da808832429bc298ee0d1",
+    "agents/planner/persona/planner.md": "d823bdb2f1e5eb0488ce8c1da7d12c43995a65337864766d7d48d3f018c867c9",
+    "agents/planner/tools/seating_tool.py": "19be41b252eab7dcc25041ab121fb45ebd1613bbc14b732a5290e4be01367bc9",
+    "agents/verifier/manifest.json": "96d3377f61d61a02bce5badedd6b8c7d84e65bfe27f40d94ec5fd5e04fc51214",
+    "agents/verifier/persona/verifier.md": "56d308c65974d5419604aac7b6b6b980861bec518eeae30a197470a089f5a87f",
+    "agents/verifier/tools/seating_tool.py": "e77a9fec927e41ef44bfa8cae95b6a034c3b37b8c9245230afed0d9d2917d004",
+    "examples/guests.csv": "81275776468a8795e590caa5925cf88ad444c3cdfd067f567dfc26d97301f8c4",
+    "examples/seating_rules.json": "5a9575dd2da60405bf64ded1dee90846679f4b54a477767392907cdcf02a0e26",
+    "examples/tables.csv": "a0ed98d93695b1b3108e3ab3fbce7c36bb69cbfc12b5b97d3367c792de057e41",
+    "manifest.json": "e0baa071607600b5e585d7f9d97cc9cc9f1ec5c5f6bd25df9cc6312e94b7585e",
+    "README.md": "c36f590858a314d919e51d907be988b59994ab9c2bac05fffab9f3d60693487f",
+    "scripts/seating.py": "e1215d6d3d6b7bf90234935cd163d72d0a4db729248221c10d0a3604beaa62b6",
+    "scripts/seating_tools.py": "0baac0f776174315df70664dbf4717ed7980225af84230c1eeea04ca85712f91",
+    "skills/seating-evidence/SKILL.md": "69589717e50626fc252e915897106f9d0ee4c2909cce5e5401fcfbccff8ad300"
+  },
+  "source_review_sha256": "1afa855824f1577395dfe7862a632f7787d4df012223dbbd67cdc42106a57872",
+  "test_report_sha256": "571c0c8cb56a3713929cfb8eb49a6b9810174eb15ad1e81ead5bd25990538478"
+}

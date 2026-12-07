@@ -1,6 +1,6 @@
 # Test report — 宴席座位编排复核专家团 1.0.2
 
-Build date: 2026-12-07 (Asia/Singapore). Task `AH-20261207-event-seating-plan-team`; owner Nguyen Trung Dung. Version 1.0.2 replaces 1.0.0 and 1.0.1 after the desktop findings below. Status: rebuilt and self-tested; awaiting WorkSwarm desktop testing and explicit user confirmation of this exact package.
+Build date: 2026-12-07 (Asia/Singapore). Task `AH-20261207-event-seating-plan-team`; owner Nguyen Trung Dung. Version 1.0.2 replaces 1.0.0 and 1.0.1 after the desktop findings below. Status: desktop-tested and confirmed by the user for this exact package (see the last section).
 
 ## Functional and security verification
 
@@ -56,4 +56,12 @@ The user ran the four scenarios in parallel with the 1.0.1 native ZIP (SHA-256 `
 
 ## WorkSwarm desktop evidence and user confirmation (1.0.2)
 
-Pending. All four scenarios must be rerun in the installed WorkSwarm desktop app with this exact 1.0.2 native ZIP, and the original screenshots collected, before the user's explicit test-completion confirmation can be recorded here.
+The installed team matched all 21 files in the tested 1.0.2 native ZIP byte for byte. The user ran the four scenarios on 2026-12-07 (Asia/Singapore), each in its own session, with model `nvidia/nemotron-3.5-super-vl:free`. The four original WorkSwarm Share PNGs, in `evidence/1.0.2/`, were matched to their desktop sessions and traces. The scenario inputs were unchanged from the test kit, and no session called `bash`, `powershell` or `write_file`. In scenarios 1–3, `座位表.csv`, `每桌餐食统计.csv`, `座位卡清单.csv`, `plan.json` and `verification.json` are byte-identical to the offline replay of the same inputs.
+
+- Scenario 1 (`jiuwenswarm-share-20261207-113615.png`): the Leader called `build_team`, then preflight. Each member task began with the three receipt lines; intake, planner and verifier each completed before the next task was created, and the Leader published. 40 of 40 attending guests were seated with 0 hard-rule violations and no empty-seat warning. The Chinese reply listed the two `待定` guests, the duplicate-name 林静 pair and the group splits, and the planner reported the real count of 40.
+- Scenario 2 (`jiuwenswarm-share-20261207-113618.png`): the same sequence ended on its own after about 2.5 minutes. 37 were seated, and G009–G011 were left unseated with the conflict explained. The Leader asked the user to decide and did not change the inputs.
+- Scenario 3 (`jiuwenswarm-share-20261207-113621.png`): review mode listed exactly the six seeded violations, and independent verification agreed. G041 was reported as unseated; the user's chart was not changed.
+- Scenario 4 (`jiuwenswarm-share-20261207-113629.png`): after `build_team`, a single preflight rejected `guests.csv:39` (`duplicate_guest_id`, G032 duplicates line 33). The Chinese reply quoted the reason, stated that no member task or seating file was produced, and asked the user to fix the list and use a new empty output directory. The output directory holds only the tool's `preflight_rejected.json`; there was no retry, data edit or extra folder.
+- Non-blocking host behaviour observed: one member tried to complete its task before claiming it (WorkSwarm refused, and it claimed first); members sometimes also messaged the user directly; one Leader sent redundant reminder messages.
+
+User test confirmation: In the current conversation, Nguyen Trung Dung replied “confirm” when asked to confirm that testing of version 1.0.2 (all four scenarios) was complete with no blocking issues. Recorded 2026-12-07 11:38 UTC+08:00. Task `AH-20261207-event-seating-plan-team`; tested native ZIP SHA-256 `3a9b5fe7a79d297045a96cbbf024f2cc7f33df6d49ec98d04774e5f648acbb05`; corresponding wrapper SHA-256 `c555fc26e0ab75f69f20dccb1b8d9f045c9949c035290bee1b156fc31c7b5839`. Known blocking test issues: none. All four original screenshots were received; no further screenshots or reruns are needed for this package.
