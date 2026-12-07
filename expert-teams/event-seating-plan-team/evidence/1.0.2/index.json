@@ -1,0 +1,55 @@
+{
+  "task_id": "AH-20261207-event-seating-plan-team",
+  "candidate": "Not Applicable",
+  "asset_name": "宴席座位编排复核专家团",
+  "asset_version": "1.0.2",
+  "native_zip_sha256": "3a9b5fe7a79d297045a96cbbf024f2cc7f33df6d49ec98d04774e5f648acbb05",
+  "wrapper_zip_sha256": "c555fc26e0ab75f69f20dccb1b8d9f045c9949c035290bee1b156fc31c7b5839",
+  "test_report": "../../TEST_REPORT.md",
+  "originals": [
+    {
+      "original_filename": "jiuwenswarm-share-20261207-113615.png",
+      "path": "originals/jiuwenswarm-share-20261207-113615.png",
+      "description": "Case 1 (plan): build_team, preflight, intake → planner → verifier in sequence, then publish; 40 of 40 attending guests seated, 0 hard-rule violations, no empty-seat warning; Chinese report with pending guests and the duplicate-name note.",
+      "sha256": "6428c625686703710a0095f26c2522157a9ad28959d3d4eb644958bc24eb680c",
+      "bytes": 2192550,
+      "dimensions": [
+        2250,
+        14979
+      ]
+    },
+    {
+      "original_filename": "jiuwenswarm-share-20261207-113618.png",
+      "path": "originals/jiuwenswarm-share-20261207-113618.png",
+      "description": "Case 2 (contradictory rules): full sequential run ended on its own; 37 seated, G009–G011 left unseated with the keep-apart vs. party/guardian conflict explained; user asked to decide.",
+      "sha256": "8c92fb14580712ec966252a6cb1d340f20e0a7b6a2ddff3f0fd9f3e32d912a80",
+      "bytes": 1902358,
+      "dimensions": [
+        2250,
+        13437
+      ]
+    },
+    {
+      "original_filename": "jiuwenswarm-share-20261207-113621.png",
+      "path": "originals/jiuwenswarm-share-20261207-113621.png",
+      "description": "Case 3 (review an existing chart): review mode, the six seeded violations listed and independently confirmed; the user's chart was not changed.",
+      "sha256": "6080557d84be81cf925addce66da42969e4c60018718e52dc3b5be4f808880ba",
+      "bytes": 2277710,
+      "dimensions": [
+        2250,
+        15075
+      ]
+    },
+    {
+      "original_filename": "jiuwenswarm-share-20261207-113629.png",
+      "path": "originals/jiuwenswarm-share-20261207-113629.png",
+      "description": "Case 4 (duplicate guest ID): a single Leader preflight rejected guests.csv line 39 (G032 duplicates line 33); no member task, no data edits, no hand-written files; only preflight_rejected.json was written.",
+      "sha256": "79c1c8fba4bf27b212a75cd2354df9a353a9de0ec2e87d23553e3e2bb48bf7fc",
+      "bytes": 434963,
+      "dimensions": [
+        2250,
+        3552
+      ]
+    }
+  ]
+}

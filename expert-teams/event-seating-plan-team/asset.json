@@ -1,0 +1,14 @@
+{
+  "name": "event-seating-plan-team",
+  "version": "1.0.2",
+  "type": "agent-group",
+  "display_name": "宴席座位编排复核专家团",
+  "description": "按宾客名单、桌位和硬性规则编排婚宴、年会等宴席座位，或复核已有座位表，交付中文座位表、餐食统计、座位卡和核验报告。",
+  "publisher": "Nguyen Trung Dung",
+  "category": "productivity",
+  "tags": ["宴席座位", "婚宴排座", "活动筹备"],
+  "members": ["leader", "intake", "planner", "verifier"],
+  "candidate_id": null,
+  "task_id": "AH-20261207-event-seating-plan-team",
+  "asset_id": "repo:agent-group:event-seating-plan-team"
+}

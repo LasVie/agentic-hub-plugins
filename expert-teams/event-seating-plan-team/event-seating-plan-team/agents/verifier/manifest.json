@@ -1,0 +1,30 @@
+{
+  "package_type": "agent_template",
+  "name": "verifier",
+  "description": "从原始资料独立重查每条规则、每桌人数和餐食统计。",
+  "display_name": {
+    "zh": "独立复核员",
+    "en": "Independent Verifier"
+  },
+  "display_description": {
+    "zh": "独立重查座位安排。",
+    "en": "Independently recheck the seating result."
+  },
+  "persona": {
+    "dir": "persona"
+  },
+  "tools": [
+    {
+      "file": "tools/seating_tool.py",
+      "class": "SeatingVerify",
+      "display_name": {
+        "zh": "独立复核座位",
+        "en": "Independently Verify Seating"
+      },
+      "display_description": {
+        "zh": "独立重查规则与统计。",
+        "en": "Independently recheck rules and table counts."
+      }
+    }
+  ]
+}
