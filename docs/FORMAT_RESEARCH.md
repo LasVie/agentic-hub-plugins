@@ -1,5 +1,8 @@
 # Agentic Hub 包格式调研
 
+[2026-12-07 verification of published packages and current type-specific guides](research/published-package-contracts.md). The sections below preserve the earlier observations at their original revisions.
+
+
 核对日期：2026-10-22。调研只读取 ZIP 和官方文档/校验代码，没有运行样包或提交新资产，也没有把他人的样包作为团队成品收进本仓。
 
 ## 实际下载样包

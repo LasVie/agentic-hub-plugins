@@ -1,6 +1,6 @@
 # Agentic Hub 插件交付仓
 
-保存团队已开发、测试的 Skill / SwarmSkill / Plugin / Connector / Expert Team 源码与发布 ZIP。AI 维护者先阅读 [AGENTS.md](AGENTS.md)，再按资产类型读取对应指南；制作或提交时另读[公共打包规则](docs/PACKAGING.md)。
+保存团队已开发、测试的 Skill、SwarmSkill、智能体插件、系统插件、连接器、独立专家、专家团和 App 源码与发布 ZIP。AI 维护者先阅读 [AGENTS.md](AGENTS.md)，再按资产类型读取对应指南；制作或提交时另读[公共打包规则](docs/PACKAGING.md)。
 
 Shared Google Sheets tracker: [open and edit](https://docs.google.com/spreadsheets/d/12MqKOUOb49c9-i4KF_lii5A2TbmsoeJBF9kCwBIO4eM/edit?usp=sharing). Update the existing workbook in place using a configured connector or an available browser; link sharing does not configure connector/API authentication. See [tracker access instructions](AGENTS.md#shared-google-sheets-tracker-access).
 
@@ -8,7 +8,11 @@ Shared Google Sheets tracker: [open and edit](https://docs.google.com/spreadshee
 - [`plugins/<slug>/`](plugins/README.md)：Plugin 源码及专属格式、测试指南。
 - [`connectors/<slug>/`](connectors/README.md)：Connector（MCP / CLI / Skill-only）源码、集成及认证规范。
 - [`expert-teams/<slug>/`](expert-teams/README.md)：Expert Team 源码、成员组成、能力归属及协作测试规范；原 `teams/pc-build-team/` 已迁入，文件及已测试 ZIP 内容不变。
-- `releases/<type>/<slug>/<version>/`：当前打包器支持的 Skill / SwarmSkill / Plugin 标准 ZIP、SHA-256 和载荷清单。Connector / Expert Team 暂用各自 `release/<version>/` 保存交付包和校验记录，详见公共打包规则。
+- [独立专家](experts/README.md)使用 AgentTemplate，单独安装并启动。
+- [系统插件](system-plugins/README.md)通过宿主的事件、操作或界面扩展点生效。
+- [App](apps/README.md)使用 HTML 入口，由 WorkSwarm 应用市场启动和停止。
+
+- `releases/<type>/<slug>/<version>/`：当前打包器支持的 Skill / SwarmSkill / Plugin 标准 ZIP、SHA-256 和载荷清单。连接器、独立专家、专家团、系统插件和 App 使用各自 `release/<version>/` 保存交付包和校验记录，详见公共打包规则。
 - 原生安装／测试 ZIP 及其专用清单不再入仓；需要时从正式发布包的载荷在本地生成，放在已忽略的 `.research/` 或资产 `test-packages/` 中。源码、功能测试、测试素材、报告和截图证据继续保留。装机专家团 0.2.1 的既有正式交付包和原哈希保留。
 - `plugins/<slug>/tests/fixtures/`、`skills/<slug>/tests/fixtures/`：可编辑测试输入，位于运行载荷之外。
 - `docs/deliveries/<batch>/`：跨资产交付说明，链接到各资产目录；仓库根目录不放安装 ZIP 或插件测试素材。
@@ -27,7 +31,7 @@ python tools/asset_release.py pack skills/my-skill
 python tools/asset_release.py check-repo
 ```
 
-上面的本仓打包器命令目前只覆盖 Skill / SwarmSkill / Plugin，未覆盖 Connector / Expert Team；后两类须按各自指南执行官方 CLI 校验、目标 WorkSwarm 加载和实际功能测试，不能把当前 CI 通过当作新类型验收。`check` 只验证来源记录和本仓固定格式；每个真实插件还必须有自己的功能测试。MIT / Apache-2.0 的许可保留、署名、修改声明及授权不明时的处理，按 [AGENTS.md](AGENTS.md#licensing-and-distribution-requirements) 执行。第三方材料保留各自适用许可；本项目自身的统一许可证仍待总控决定，不能由 AI 默认选定。
+本仓打包器覆盖 Skill、SwarmSkill 和智能体插件。CI 对新增或修改的正式 ZIP 调用固定版本的官方 Hub 校验器，核对类型、名称、版本、ZIP 和载荷哈希；连接器还通过 WorkSwarm 清单加载检查。各类资产仍须按专属指南进行实际功能测试。第三方材料保留各自适用许可，本项目自身的统一许可证由总控决定。[公共打包规则](docs/PACKAGING.md) · [许可与分发要求](AGENTS.md#licensing-and-distribution-requirements)
 
 维护流程以 [AGENTS.md](AGENTS.md) 为准：
 
@@ -39,6 +43,8 @@ python tools/asset_release.py check-repo
 **取消与释放**：任何实际取消都删除 `Development Tasks` 对应整行，不保留 `Cancelled` 任务。取消原因是 WorkSwarm 适配或许可障碍时，候选改为 `Excluded / Unassigned`；没有账号、个人条件或以后再做时改为 `To Evaluate / Unassigned`。从候选的活跃任务链接中移除已取消 Task ID，将真实原因和旧 ID 保留在候选备注/历史汇报中；历史取消记录不继续占用插件。重新认领使用新 Task ID；同一候选的其他在研任务及已交付资产保留。
 
 **资产总账更新时点**：`Asset Ledger` 只收录官方 Agentic Hub 公开目录中实际存在的资产及版本。PR 合入、提交成功凭据、仅本人可见的详情页或 `Submitted - Pending Review` 截图都不能单独作为入账依据；核对真实 Hub ID、名称及公开版本后才新增或更新。误录的非目录资产从总账移除，保留开发任务、候选和 PR 证据。现有官方资产的未公开升级保留原公开版本。
+
+以下按常规交付验收。开发者明确指定其他验收方式时，在原任务及 PR 记录适用的版本、替代证据和实际结果。若对应版本已核实在官方市场公开上架，直接标为 `Completed / Accepted`，可在 Hub 截图栏填写官方版本链接、核实说明及日期。
 
 **验收与新名称**：Song Haoran 提供对应版本的有效 Hub 提交截图后，回填 PR 证据链接和 `Project Lead Acceptance = Accepted`，无需再要求同一次验收的口头确认；其余 GitHub 交付门槛通过后设 `Completed` / `Delivered`，`Completed Date` 使用实际验收/截图上传日期（Asia/Singapore）。补录使用原证据日期并记录本次同步时间。截图本身不代表官方目录已收录。`Development Tasks / Final Plugin Name` 记录实际中文展示名，有官方名称后与之核对，保留原名映射及稳定 ID。
 
