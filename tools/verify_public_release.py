@@ -2,6 +2,8 @@
 import argparse
 import io
 import json
+import time
+import urllib.error
 import urllib.request
 import zipfile
 from urllib.parse import quote, urlencode, urlsplit
@@ -20,7 +22,10 @@ def download(url, limit):
 
 
 def api(endpoint):
-    return json.loads(download(API + endpoint, 16 * 1024 * 1024))["data"]
+    # Both catalog images and artifact downloads use expiring signed URLs.
+    separator = "&" if "?" in endpoint else "?"
+    url = API + endpoint + separator + urlencode({"_ts": time.time_ns()})
+    return json.loads(download(url, 16 * 1024 * 1024))["data"]
 
 
 def current_listings(kind):
@@ -82,7 +87,13 @@ def main():
         kind = entry["type"]
         if kind not in listings:
             listings[kind] = current_listings(kind)
-        verify(slug, entry, listings[kind][entry["hub_asset_id"]])
+        try:
+            verify(slug, entry, listings[kind][entry["hub_asset_id"]])
+        except urllib.error.HTTPError as error:
+            if error.code != 403:
+                raise
+            listings[kind] = current_listings(kind)
+            verify(slug, entry, listings[kind][entry["hub_asset_id"]])
         print(f"Verified {slug} {entry['version']}", flush=True)
 
 
