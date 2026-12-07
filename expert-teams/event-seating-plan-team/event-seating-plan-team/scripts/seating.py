@@ -17,7 +17,7 @@ import sys
 from tempfile import TemporaryDirectory
 from uuid import uuid4
 
-VERSION = "1.0.0"
+VERSION = "1.0.1"
 REQUIRED_FILES = ("guests.csv", "tables.csv", "seating_rules.json")
 CHART_FILE = "seating_chart.csv"
 SCHEMAS = {
@@ -33,6 +33,7 @@ TABLE_KINDS = ("主桌", "普通")
 ID_PATTERN = re.compile(r"[A-Za-z0-9_-]{1,32}")
 LOCAL_DRIVE_TYPES = {2, 3, 5, 6}
 SEARCH_BUDGET = 20000
+PACKAGE_ROOT = Path(__file__).resolve().parents[1]
 PREFLIGHT_PROTOCOL = "event-seating-preflight-v1"
 DELIVERY_FILES = ("座位表.csv", "每桌餐食统计.csv", "座位卡清单.csv", "核验报告.md", "审计记录.json")
 
@@ -399,6 +400,7 @@ def compute_plan(intake: dict) -> dict:
         solvable = [u for u in units if not u["conflicts"]]
         solvable.sort(key=lambda u: (not u["head"], not u["accessible"], -u["size"], u["unit_id"]))
         order = search(solvable, tables, guests, apart) or greedy(solvable, tables, guests, apart)
+        order = rebalance(order, tables, guests, apart, intake["rules"]["max_empty_seats"])
         state = {t["table_id"]: [] for t in tables}
         for unit, table_id in order:
             if table_id:
@@ -489,6 +491,44 @@ def greedy(units, tables, guests, apart):
             state[table_id].extend(unit["members"])
         result.append((unit, table_id))
     return result
+
+
+def rebalance(order, tables, guests, apart, limit):
+    """把同桌单元从空位较少的桌移到空位超过上限的已用桌；每次移动都重新检查全部硬性规则。"""
+    by_id = {t["table_id"]: t for t in tables}
+    state = {t["table_id"]: [] for t in tables}
+    for unit, table_id in order:
+        if table_id:
+            state[table_id].extend(unit["members"])
+
+    def empty(table_id):
+        return int(by_id[table_id]["capacity"]) - len(state[table_id])
+
+    order = list(order)
+    for _ in range(len(order)):
+        move = None
+        for target in (t["table_id"] for t in tables if state[t["table_id"]] and empty(t["table_id"]) > limit):
+            options = []
+            for index, (unit, source) in enumerate(order):
+                if (not source or source == target or empty(source) + unit["size"] > limit
+                        or blockers(unit, by_id[target], state, apart)):
+                    continue
+                same_group = sum(1 for g in state[target] if guests[g]["group"] in unit["groups"])
+                left_behind = sum(1 for g in state[source]
+                                  if g not in unit["members"] and guests[g]["group"] in unit["groups"])
+                options.append((-same_group, left_behind, unit["size"], index))
+            if options:
+                move = (min(options)[-1], target)
+                break
+        if not move:
+            break
+        index, target = move
+        unit, source = order[index]
+        for member in unit["members"]:
+            state[source].remove(member)
+        state[target].extend(unit["members"])
+        order[index] = (unit, target)
+    return order
 
 
 def evaluate(intake: dict, assignments: list[dict]) -> list[dict]:
@@ -953,7 +993,14 @@ def preflight(input_dir: Path, output_dir: Path) -> dict:
             "size_bytes": len(payload), "sha256": sha256(payload).hexdigest()}
 
 
+def reserved_directory(path: Path) -> bool:
+    return (path == PACKAGE_ROOT or PACKAGE_ROOT in path.parents
+            or any(part.lower() == ".agent_teams" for part in path.parts))
+
+
 def run(stage: str, input_dir: Path, output_dir: Path) -> Path | dict:
+    if any(reserved_directory(path) for path in (input_dir, output_dir)):
+        raise SeatingError("reserved_directory", "请使用用户自己授权的资料目录；不能使用专家团安装目录（含自带示例）或 WorkSwarm 内部工作区")
     if stage == "preflight":
         return preflight(input_dir, output_dir)
     if output_dir.is_symlink() or not output_dir.is_dir():

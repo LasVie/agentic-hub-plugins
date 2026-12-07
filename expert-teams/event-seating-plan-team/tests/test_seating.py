@@ -83,6 +83,28 @@ class PlanModeTests(SeatingCase):
         self.assertEqual(sum(counts.values()), 40)
         self.assertLessEqual(max(counts[t] for t in ("T02", "T03", "T04", "T05")) - min(counts[t] for t in ("T02", "T03", "T04", "T05")), 2)
 
+    def test_no_used_table_exceeds_the_empty_seat_limit_when_balance_is_possible(self):
+        plan, _ = self.run_all()
+        limit = int(json.loads((self.source / "seating_rules.json").read_text(encoding="utf-8"))["max_empty_seats"])
+        seated = {}
+        for a in plan["assignments"]:
+            seated[a["table_id"]] = seated.get(a["table_id"], 0) + 1
+        capacity = {r["table_id"]: int(r["capacity"]) for r in csv.DictReader(
+            io.StringIO((self.source / "tables.csv").read_text(encoding="utf-8-sig")))}
+        self.assertTrue(all(capacity[t] - n <= limit for t, n in seated.items()), seated)
+        self.assertNotIn("超过设定上限", (self.output / "核验报告.md").read_text(encoding="utf-8"))
+
+    def test_bundled_examples_and_host_workspace_are_refused(self):
+        with self.assertRaises(SeatingError) as caught:
+            ENGINE["run"]("preflight", (PAYLOAD / "examples").resolve(), self.output.resolve())
+        self.assertEqual(caught.exception.code, "reserved_directory")
+        hosted = self.source.parent / ".agent_teams" / "work"
+        shutil.copytree(self.source, hosted)
+        with self.assertRaises(SeatingError) as caught:
+            ENGINE["run"]("preflight", hosted.resolve(), self.output.resolve())
+        self.assertEqual(caught.exception.code, "reserved_directory")
+        self.assertEqual(list(self.output.iterdir()), [])
+
     def test_deliverables_are_chinese_complete_and_hash_bound(self):
         self.run_all()
         names = sorted(p.name for p in self.output.iterdir())

@@ -119,6 +119,11 @@ class NativeToolAdapterTests(Workspace):
         self.assertEqual((receipt["file"], receipt["line"]), ("guests.csv", 3))
         self.assertEqual(list(self.output.iterdir()), [])
 
+    def test_member_cannot_switch_to_bundled_examples(self):
+        receipt = self.invoke("intake", "seating_intake", {"input_dir": str(PAYLOAD / "examples"), "output_dir": str(self.output)})
+        self.assertEqual((receipt["success"], receipt["code"]), (False, "reserved_directory"))
+        self.assertIn("自带示例", receipt["message"])
+
     def test_out_of_order_stage_fails(self):
         receipt = self.invoke("planner", "seating_plan")
         self.assertFalse(receipt["success"])

@@ -29,6 +29,16 @@ class PackageStructureTests(unittest.TestCase):
         manifest = json.loads((payload / "manifest.json").read_text(encoding="utf-8"))
         self.assertIn("简体中文", manifest["instruction"])
 
+    def test_tasks_carry_directories_and_members_never_improvise(self):
+        payload = ASSET / "event-seating-plan-team"
+        workflow = (payload / "agents/leader/AGENT.md").read_text(encoding="utf-8")
+        for line in ("输入目录：<input_dir>", "输出目录：<output_dir>", "预检回执：<absolute_path>", "不得静默结束"):
+            self.assertIn(line, workflow)
+        for role in ("intake", "planner", "verifier"):
+            persona = (payload / f"agents/{role}/persona/{role}.md").read_text(encoding="utf-8")
+            for rule in ("send_message", "team-leader", "不要向用户索要路径", "自带示例", "不要用终端"):
+                self.assertIn(rule, persona, role)
+
 
 if __name__ == "__main__":
     unittest.main()
