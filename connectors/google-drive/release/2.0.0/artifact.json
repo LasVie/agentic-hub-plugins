@@ -1,0 +1,28 @@
+{
+  "name": "google-drive",
+  "type": "agent-mcp",
+  "version": "2.0.0",
+  "display_name": "Google 云端硬盘连接器",
+  "zip": "google-drive-2.0.0.zip",
+  "sha256": "c7d95bfc8eb450d8bb3c562dbcfd3249d6f24316e77238e2a442ebc59bc7251f",
+  "payload_sha256": {
+    "README.md": "00332ca1aea0a1ed9103fa6222e95ee049599cc1fe5160588a86613ff747986e",
+    "drive.cjs": "300acefde82fe237a8e3b130f3f35fa3865e153c20cc540ae897c28412fa6a57",
+    "gws-runtime.cjs": "bd87910c10bcd9b4e05b90981f208dafdff8b3e7ff4cdacae71d00a11d62faba",
+    "icon.png": "39e2c15449e7fa75ebe3a29f3f99e2e9ee11b5ef36aebf4dda3d30e484635495",
+    "manifest.json": "9d2e712efd70abbc6f6fa79e5230423425b0454509532700c05bb7fa01f6543f",
+    "mcp.json": "9533ac3675850ffcb2d87305773ebbf95d947d8686899ca4abbc473ae902ee20",
+    "oauth-card.cjs": "e2752e7e27eaf1e60abb53b05a2a2eed70dc9b67b10c20f056852d3e4e3e283b",
+    "platform.cjs": "5c469b644ba39717d84ed5b548b10af0f114145f7c422bda5eefc596352aea41",
+    "server.cjs": "b1b40f0022a675efab391b8f1c3e345bb87ec8f534eb719673c8dd361218f847",
+    "setup.html": "110bddb9224dbdbfe0167240d11ebaee406d3dc212955b0384257034c5aa7d03",
+    "skills/google-drive-guide/SKILL.md": "c4058e283ad89f6efe6c2913d33876bdf12eebc3270bb3b79bdc18d089d4702e"
+  },
+  "origin": "public Agentic Hub archive reconciliation",
+  "hub_asset_id": "e6221f0e97e847e892a2a2ecc5da3119",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/e6221f0e97e847e892a2a2ecc5da3119?version=2.0.0",
+  "hub_publisher": "LasVie",
+  "hub_download_sha256": "505f7eacc448f806d4fdae5400cfbc46a8f04c62ca3e1168be6ed71e73728d12",
+  "verified_on": "2026-12-07",
+  "archive_source": "verified upload wrapper"
+}

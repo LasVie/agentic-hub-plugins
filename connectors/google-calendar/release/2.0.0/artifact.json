@@ -1,0 +1,28 @@
+{
+  "name": "google-calendar",
+  "type": "agent-mcp",
+  "version": "2.0.0",
+  "display_name": "Google 日历连接器",
+  "zip": "google-calendar-2.0.0.zip",
+  "sha256": "a197c72ee9cc8a520fb29435b65101c7fc92961b10c62a9a96cc1c14ba5f5eb3",
+  "payload_sha256": {
+    "README.md": "a9f91b3faa322fc7105d27a630f96582b13e51bf45ed11fa4da5fc37bccd9929",
+    "calendar.cjs": "9c1b60fb8ee0335f23e36a1ad75115241b77a9be402ed521ba65cc606c436603",
+    "gws-runtime.cjs": "c7ee288865ed33d66e0efc49e04e50e356a55962a89d4046e14555686406a1ed",
+    "icon.png": "4734a49a934c276bf15267c2520c29f6baa7ef370f9bc51ebef26e46c5eace8e",
+    "manifest.json": "db296e4ee09cde3a5108f5592b72913141efd206337d393c30a6b89bb0c20c61",
+    "mcp.json": "53bbec0e4c5106b95d3bb7bd57d78cd15722a1b825d3c26a6090e28825c1c159",
+    "oauth-card.cjs": "2fd61701b394abba985afe439bca8e79a8140e5c91fd264730427b0d6cb3e9a0",
+    "platform.cjs": "5c469b644ba39717d84ed5b548b10af0f114145f7c422bda5eefc596352aea41",
+    "server.cjs": "fe4019ae8f6bba9d957a2c2638f6d8798f234fcd03e47e4e34c7f689634a382e",
+    "setup.html": "04bd043e43f3c8852fa98b81c14cc7d4236ca422bb772605df99e86f6166a1a8",
+    "skills/google-calendar-guide/SKILL.md": "3d20511e8a595e529383ad717189c8a681c968cf1791d5b64cc49a82275af72b"
+  },
+  "origin": "public Agentic Hub archive reconciliation",
+  "hub_asset_id": "ebb31a58279e4d34917f7d40869f469e",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/ebb31a58279e4d34917f7d40869f469e?version=2.0.0",
+  "hub_publisher": "LasVie",
+  "hub_download_sha256": "f637b07409aee0d0611b96dcac43dffeed1119c2bc355fc2fb5eef7202ec2b16",
+  "verified_on": "2026-12-07",
+  "archive_source": "verified upload wrapper"
+}

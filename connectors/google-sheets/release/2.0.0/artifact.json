@@ -1,0 +1,28 @@
+{
+  "name": "google-sheets",
+  "type": "agent-mcp",
+  "version": "2.0.0",
+  "display_name": "Google 表格连接器",
+  "zip": "google-sheets-2.0.0.zip",
+  "sha256": "694bd857940cf114920a323c8452b4b4c83de09b48550049cbf79ca7db5f4a78",
+  "payload_sha256": {
+    "README.md": "30c96a1d03b67308d2c3c467934b11e10bebfb8a1c54396011f2d6da8f92bda9",
+    "gws-runtime.cjs": "4a20720206641eb07c26ab585f075f517db79983220d5272b060f8d86e6abbfc",
+    "icon.png": "96f05891effad5af06f8120012cc3b777aef7e2031bc364472c9b373c1e68725",
+    "manifest.json": "e75d4e1cf16bb79b013deecd96846499457ef774a8e03fc812be87b9403227bc",
+    "mcp.json": "433917da2407f4a95c2d50d36358a876046b2e1c51e0d459563b185aa259aedf",
+    "oauth-card.cjs": "a4e15beee3239b9de8719eedbd88921add4b1e635e59aaccc64d7f90cd093767",
+    "platform.cjs": "5c469b644ba39717d84ed5b548b10af0f114145f7c422bda5eefc596352aea41",
+    "server.cjs": "31b5b606f4a10c6f06f5c6bbc93ae5eb3ab86039728c56cfaf2e9fd73af1778d",
+    "setup.html": "5f1f4de78b5545d836a2cf145f41c8582c86f3e328724e0c86c8ae2bea041988",
+    "sheets.cjs": "588debe8949f9a269b7348c79f4ed597cb41d89e5a1cbb5b0283e5a88abdf636",
+    "skills/google-sheets-guide/SKILL.md": "d2352b3db03dda02fbc642636811bb47c02172ec80b8aff7c7d03d7d95c715ef"
+  },
+  "origin": "public Agentic Hub archive reconciliation",
+  "hub_asset_id": "22fc7109dc974a7889c57b13161dd4a0",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/22fc7109dc974a7889c57b13161dd4a0?version=2.0.0",
+  "hub_publisher": "LasVie",
+  "hub_download_sha256": "0d4a4b407dd2cc6950d591b1d1849de4408e0ddfd414716470e10e0984e7668a",
+  "verified_on": "2026-12-07",
+  "archive_source": "verified upload wrapper"
+}

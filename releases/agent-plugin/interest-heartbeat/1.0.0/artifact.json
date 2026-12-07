@@ -1,0 +1,28 @@
+{
+  "name": "interest-heartbeat",
+  "type": "agent-plugin",
+  "version": "1.0.0",
+  "display_name": "兴趣心跳主动分享",
+  "zip": "interest-heartbeat-1.0.0.zip",
+  "sha256": "cb8529fd1bcd167cb8ba94183e459703292042d472e2b844841cd03c96bbe1c5",
+  "payload_sha256": {
+    "README.md": "62a1875515e8bb373280323530b9b16cee403703669cb547313841f27b5c71eb",
+    "THIRD_PARTY_NOTICES.md": "aa162ca1dc444360e6a9f3e32341737ba430d9cac4a88a39d476fef3c6e81413",
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "licenses/dsh-heartbeat/LICENSE": "6d174799b6efe730b5ca9e02e4d9fc19463d91dcaa87c67aa6c9b8b9a043a7d4",
+    "manifest.json": "1496748cad17c216af82ef824b81eb7ebb1974a243a374f11a444b4d23653ab1",
+    "runtime/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "runtime/cli.py": "a0c1adbbd07967ec9aa3c8b74e46b0cdb6f3e301c97e7e093f32c5bc63c49600",
+    "runtime/engine.py": "834d5050d19f0c9d29293c938f103ddd7184d5eabee9f06d863cfdb3a46b7bc8",
+    "skills/interest-heartbeat/SKILL.md": "1af658d4e5f3f5253e739f658384399e15f438a1ab64a965a90e83244ddff85f",
+    "tools/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tools/plugin_tool.py": "e9508e2ba6eebe62209178435ad2fe58ec5d4bf4a18a67ffd850ad56235a9eaa"
+  },
+  "origin": "public Agentic Hub archive reconciliation",
+  "hub_asset_id": "e7dab01d207542ee90d25ceb0774865e",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/e7dab01d207542ee90d25ceb0774865e?version=1.0.0",
+  "hub_publisher": "LasVie",
+  "hub_download_sha256": "8d352d0cdf6e9765c6069d39774960d305797a6a3e478b5430e83507ff61d624",
+  "verified_on": "2026-12-07",
+  "archive_source": "wrapped official payload"
+}

@@ -17,6 +17,8 @@ def release_directory(path):
     parts = path.parts
     if len(parts) != 5 or not (path.suffix == ".zip" or path.name == "artifact.json"):
         return None
+    if parts[0] == "published" and parts[1] in KINDS.union(OWNERS.values()):
+        return path.parent
     if parts[0] == "releases" and parts[1] in KINDS:
         return path.parent
     if parts[0] in OWNERS and parts[2] == "release":
@@ -57,7 +59,7 @@ def check_directory(directory):
     data = path.read_bytes()
     require(recorded_hashes(record, path.name) == {sha(data)}, f"{path}: recorded ZIP SHA-256 mismatch")
     parts = directory.parts
-    kind, slug = (parts[1], parts[2]) if parts[0] == "releases" else (OWNERS[parts[0]], parts[1])
+    kind, slug = (parts[1], parts[2]) if parts[0] in ("releases", "published") else (OWNERS[parts[0]], parts[1])
     version = parts[3]
     metadata = extract_plugin_metadata(data)
     require((metadata["plugin_type"], metadata["name"], metadata["version"]) == (kind, slug, version),

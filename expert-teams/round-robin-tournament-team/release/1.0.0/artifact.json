@@ -1,0 +1,29 @@
+{
+  "name": "round-robin-tournament-team",
+  "type": "agent-group",
+  "version": "1.0.0",
+  "display_name": "循环赛赛程编排专家团",
+  "zip": "round-robin-tournament-team-1.0.0.zip",
+  "sha256": "cdb309b5578e3a07b16ea752245f4d3320c0716ca5b967e55cf3ef7de950c3f2",
+  "payload_sha256": {
+    "README.md": "43be792a129109d80a92f518f6aa983e9dbe99b6f1a8c9554217a2c0986bef92",
+    "agents/leader/AGENT.md": "986cb2aaa5baa7195dc9aeba9ea2acdfff958f2381d24e6bbc7824590b59faab",
+    "agents/leader/manifest.json": "0582350610a26f581ffdb04e60f26759036c231b262629c0ddf3d9052db1f8f4",
+    "agents/leader/persona/leader.md": "988a45c4999506f58172787fd94b269fdd4c55b20ba2bec5d3e05479cc90b422",
+    "agents/leader/tools/stage.py": "8427baa798704476988c9f2f1c412615272a897a7130c8ad4955ce6f767bbf03",
+    "agents/planner/manifest.json": "d17c82a8ba5996ae566078ab15a8495a55a623863aa5b5200bce77b6e104d4b4",
+    "agents/planner/persona/planner.md": "8e2820e7386e4771c4304ba9db9b7f4a262ce29534d8dd67265c204002a71aa2",
+    "agents/planner/tools/stage.py": "9de8f8fd4de279550508c7ef7e3d50299479c67bbcd1886caa2e276cf54fcc3e",
+    "agents/reviewer/manifest.json": "aef74fef6897d428a8de9315b9999ae5a7f309e7526aa2f2aaaa9d579234394d",
+    "agents/reviewer/persona/reviewer.md": "bf299dba17a75e19c6a5d55c315680fc5a849ecf7d78a758b36dd1802146d01c",
+    "agents/reviewer/tools/stage.py": "1126a6d5f4fc732a17295f81663ab47878336ddd3cd912a61ba034cc9865bced",
+    "manifest.json": "9922d4812b1ef2f6dbe8a595759edbb5bb486af0a717426a037d623e0b0e646f"
+  },
+  "origin": "public Agentic Hub archive reconciliation",
+  "hub_asset_id": "b17b66ed3e994d229af82819980d9f8f",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/b17b66ed3e994d229af82819980d9f8f?version=1.0.0",
+  "hub_publisher": "LasVie",
+  "hub_download_sha256": "b95b66a65250b93f72cb8d0a0c0d16b5e4e2b16875e85521a12de95f57bd5d99",
+  "verified_on": "2026-12-07",
+  "archive_source": "wrapped official payload"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "message-quota-audit",
+  "type": "agent-plugin",
+  "version": "1.0.0",
+  "display_name": "消息配额与用量审计",
+  "zip": "message-quota-audit-1.0.0.zip",
+  "sha256": "f63635c34c4c526afa59412da501201e0fafbbec4e74c7d9d0becf7c1c196b8e",
+  "payload_sha256": {
+    "README.md": "6542c8a44dc1c963feefa0f8af10fb310653f41f37cb55b32406afd36d252602",
+    "THIRD_PARTY_NOTICES.md": "936f25f5847dbd984a896862991e100a794fa28e73bc3617bfa627f8e82ce52f",
+    "licenses/whale-post-gate/LICENSE": "8d5ee4ed2408d928530d0515bfa8f8d1976f468f355a19aaa7f71921c4dce08d",
+    "licenses/whale-post-gate/UPSTREAM_HEADER.txt": "3cc8d7ad3d410938769f2837421e1b35865afba5ad181f340c1d8d2e72b6c986",
+    "manifest.json": "690768a29c5857e2a4af36f751a9e4d2624e8456f87db60a96887217035ef9d9",
+    "runtime/quota.py": "ad2b322ec4f7e482047a3b4aa8e80db6e7a2255ba7d4a5b735f8cd258a8bf845",
+    "scripts/quota_cli.py": "5d47d3bb1a4aab5657e964a17ac047ba59f4799c80dc0c902dc3c31cc2773534",
+    "skills/message-accounting/SKILL.md": "b2a9fc60410d905c8496f354e9803f00a3a75a5db806ce7bcd73d6a513449da0",
+    "tools/quota_tools.py": "cf27255226a9bd9709a51ce407e093cccbc7fcfd5b443744bb66087f4df9667e"
+  },
+  "origin": "public Agentic Hub archive reconciliation",
+  "hub_asset_id": "6ce1d87e9d544cc9be63b9266998bd15",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/6ce1d87e9d544cc9be63b9266998bd15?version=1.0.0",
+  "hub_publisher": "LasVie",
+  "hub_download_sha256": "65d14e56313085b6f5fe478686eed5fcf982c669a3ebedce92f5704d6860cb50",
+  "verified_on": "2026-12-07",
+  "archive_source": "wrapped official payload"
+}

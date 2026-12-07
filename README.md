@@ -1,5 +1,7 @@
 # Agentic Hub 插件交付仓
 
+[当前市场发布包目录](published/README.md)按资产列出已核实的官方版本、仓内 ZIP 和 Hub 下载哈希。
+
 保存团队已开发、测试的 Skill、SwarmSkill、智能体插件、系统插件、连接器、独立专家、专家团和 App 源码与发布 ZIP。AI 维护者先阅读 [AGENTS.md](AGENTS.md)，再按资产类型读取对应指南；制作或提交时另读[公共打包规则](docs/PACKAGING.md)。
 
 Shared Google Sheets tracker: [open and edit](https://docs.google.com/spreadsheets/d/12MqKOUOb49c9-i4KF_lii5A2TbmsoeJBF9kCwBIO4eM/edit?usp=sharing). Update the existing workbook in place using a configured connector or an available browser; link sharing does not configure connector/API authentication. See [tracker access instructions](AGENTS.md#shared-google-sheets-tracker-access).

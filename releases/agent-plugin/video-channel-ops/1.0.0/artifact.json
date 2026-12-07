@@ -1,0 +1,31 @@
+{
+  "name": "video-channel-ops",
+  "type": "agent-plugin",
+  "version": "1.0.0",
+  "display_name": "视频频道日更流水线",
+  "zip": "video-channel-ops-1.0.0.zip",
+  "sha256": "f7fc7c8bb29f6cd9a5548e85a2bae6dc1c8fd4c2b313d1ee22118dab3ede4b13",
+  "payload_sha256": {
+    "README.md": "dbe2009f3b28b02f8169f52a568749e25e6c54b6d3bd0baf69828b9a25c2cec1",
+    "THIRD_PARTY_NOTICES.md": "1325ded29caa77c884e54eb1a944520d4b2f84d5b974163413e31b1ae1fcd6b0",
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "licenses/ai-youtube-os/LICENSE": "4e41d928703565652945552ff18e00ae69118aa1908be9adde77241118ecef5e",
+    "manifest.json": "b7180e1912615f096d36ed664cfe7144dc0ba96cf3be5dd5accdac3d247fda76",
+    "runtime/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "runtime/engine.py": "2f6e1e6ba57e442f7209e5a74fe844bd7f110a4c2250311dc2404052500156bc",
+    "runtime/media.py": "f36bf785d94c963fad140828d1f91d726ce15f2963ac3dc9164adc0b6a23eb80",
+    "runtime/templates/OPERATIONS.md": "2061da8927672bead4516e2cac3f7a1352af5604c05f143ff12e49f2c54246f4",
+    "runtime/templates/channel.json": "57137b113c1cd571a299672c637028c1862e22c24170f01f1cbb802cf7e65503",
+    "runtime/templates/state.json": "a09b8c26006947723ea7bfc5b29ef2c192a598517fe4b197323736fec0365586",
+    "skills/video-channel-ops/SKILL.md": "786173ac393f2919527f5b5b835e3181d6fb18d5595300d0b0dbf0d80a73fe36",
+    "tools/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tools/plugin_tool.py": "2bf4197f72f238b742ca522aa283578d9709484fccb48db4c9b905b5e247ca8d"
+  },
+  "origin": "public Agentic Hub archive reconciliation",
+  "hub_asset_id": "eaeb244320fe45fd8b8cad14c568e738",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/eaeb244320fe45fd8b8cad14c568e738?version=1.0.0",
+  "hub_publisher": "LasVie",
+  "hub_download_sha256": "4416d7990cfd1f94c537b83f5df683a1b480c8e4b49f0d5cbceb66003f3911f4",
+  "verified_on": "2026-12-07",
+  "archive_source": "wrapped official payload"
+}

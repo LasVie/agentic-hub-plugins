@@ -1,0 +1,23 @@
+{
+  "name": "fathom",
+  "type": "agent-mcp",
+  "version": "2.0.0",
+  "display_name": "Fathom 会议连接器",
+  "zip": "fathom-2.0.0-agent-mcp.zip",
+  "sha256": "c30cc8d9afcf1e4cb56c6ee9347abb9e5ba518ffb6a7dd10c2f356b3c8f80027",
+  "payload_sha256": {
+    "README.md": "9a887e68f9af3a91936afed4a6977d089dd73fd104f37d85fd0700f542702728",
+    "icon.png": "c3bffb17741ebe8fda5819578d902c3c56aed55485ffd842683841255a9cd3cd",
+    "manifest.json": "eccc09e4c5964427e810c4d67f2bf55f04c7af9a9bc820738bbab8c0ea5c3ce6",
+    "mcp.json": "4843d7d70e6a7bdb28f2dd14870dc098b396802693160bdb20a51eb8e44208df",
+    "skills/fathom-guide/SKILL.md": "4ce6b998ac6dd1f527e036838b2de2590d1cab5a099ba059f47a577801bb1631",
+    "token-schema.json": "0b3a1d97988827623b6795e38de70282eb77a1d1f34399e5737c32ccbc10fec6"
+  },
+  "origin": "public Agentic Hub archive reconciliation",
+  "hub_asset_id": "2c7e9329f6a04a00bf8f5995c8241edb",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/2c7e9329f6a04a00bf8f5995c8241edb?version=2.0.0",
+  "hub_publisher": "LasVie",
+  "hub_download_sha256": "d0f48737edaa317df55cab8a13331e693a9a565baa2c4948a9a8e4dd122b0719",
+  "verified_on": "2026-12-07",
+  "archive_source": "verified upload wrapper"
+}

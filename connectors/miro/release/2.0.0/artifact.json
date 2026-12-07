@@ -1,0 +1,28 @@
+{
+  "name": "miro",
+  "type": "agent-mcp",
+  "version": "2.0.0",
+  "display_name": "Miro 白板连接器",
+  "zip": "miro-2.0.0-agent-mcp.zip",
+  "sha256": "309be0db1c7aabba18490833e7914ba9784d6e612e0f1ad52bff1085fde6854b",
+  "payload_sha256": {
+    "README.md": "8a0753e3d9dfbb13a58ba52bcb7c440c4978c3eab841dfa5bc647224221aaea7",
+    "THIRD_PARTY_NOTICES.md": "6c4273cd63dcd867e52862e4f9903735cfb505b0b9633af5363efa58ef65895e",
+    "cli.json": "331551691422822c3c8ef56e1f01e5a459db1fdbcb159d95445301ad1547a383",
+    "icon.png": "8d165ee50fdb031b656084b248333b56c82f292fc3ef7c63291218fdec2cdbdb",
+    "licenses/mcp-remote/LICENSE": "5514f48637fa1d8fed2256d12d322009a75962e6111370755fc5b20773db67ad",
+    "manifest.json": "9457aec4ba796b2c99009c6123e619550eab73a00cec0adf4150605125029974",
+    "skills/miro-guide/SKILL.md": "ab65b603ff8432876583faa2a3b38389f2ba32e71451a7717491bd16c22d3b60",
+    "skills/miro-guide/scripts/canvas-ops.cjs": "b41f825f8d24644213501b05268259783d33ad88c032acc8cfac1b30405fb4b8",
+    "skills/miro-guide/scripts/login-bridge.cjs": "84b372ecfb71ae285388499c6a094473fec8e901e6459a52dd695abf257b5453",
+    "skills/miro-guide/scripts/miro-cli.cjs": "538565354efe519a73fc34d726b1a6d5235efb0656bef9a91094e15487622e9b",
+    "skills/miro-guide/scripts/scope.cjs": "8a3a267fe1f4f30edae213d536f0650c5659a51495a5dc596024a3363c2726e1"
+  },
+  "origin": "public Agentic Hub archive reconciliation",
+  "hub_asset_id": "93f1db3dc9764257849c110ed8d58600",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/93f1db3dc9764257849c110ed8d58600?version=2.0.0",
+  "hub_publisher": "LasVie",
+  "hub_download_sha256": "af9dde75b071457cf9f40d7a9f173f9bd76fc0f1d6b5dcd2ba0c384fdfe9e939",
+  "verified_on": "2026-12-07",
+  "archive_source": "verified upload wrapper"
+}

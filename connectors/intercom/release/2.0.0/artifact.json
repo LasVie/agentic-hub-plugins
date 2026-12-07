@@ -1,0 +1,25 @@
+{
+  "name": "intercom",
+  "type": "agent-mcp",
+  "version": "2.0.0",
+  "display_name": "Intercom 客服连接器",
+  "zip": "intercom-2.0.0-agent-mcp.zip",
+  "sha256": "94aa53a14b97737eed29f4f4ffa7a9617e4a5f76d36ebcbafdf9d03a58853819",
+  "payload_sha256": {
+    "README.md": "7da795ecb89964ebbb7f951ae140fec38343d4c00f952992333261e6e5e72a87",
+    "cli.json": "4fd7c5cbfeaeacd9bd31a561041ea705ea442d60e3ca2cd80c846df70a7817d7",
+    "icon.png": "0454ee969c6f36185dbd4479fd2f7615c20d613b5aacc6bc92038247a3e08c7c",
+    "manifest.json": "d8786458adaa812c0ccdaa6b5af62400523ff7bf212601af89b8a6cf0be9919d",
+    "skills/intercom-guide/SKILL.md": "907f9a7fe23432211009dcc6213d9b7aaeed769f8b7e63f44ae752661bfbeafe",
+    "skills/intercom-guide/scripts/intercom-auth.cjs": "d556dd3d6e064ed1f125f0596f064d3401e8b41d2faaa6efec3a3827662ef82a",
+    "skills/intercom-guide/scripts/intercom-cli.cjs": "e4e268bd9a216f1dee6c60c617185ac92b3f28ed3b7e9932779ace1ec15c4c52",
+    "skills/intercom-guide/scripts/intercom-mcp.cjs": "4cf1ef68548726e85cee4af8930ad3fbf036c23531bc27c3222d31a0be7ba1f7"
+  },
+  "origin": "public Agentic Hub archive reconciliation",
+  "hub_asset_id": "a5253ccf22c44785b4837dd54db76e11",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/a5253ccf22c44785b4837dd54db76e11?version=2.0.0",
+  "hub_publisher": "LasVie",
+  "hub_download_sha256": "a73851332b2047717f97b6e4c5d8ee9bb921956157c40d2b44c1912bb931eb98",
+  "verified_on": "2026-12-07",
+  "archive_source": "verified upload wrapper"
+}

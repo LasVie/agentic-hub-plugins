@@ -1,0 +1,27 @@
+{
+  "name": "dropbox",
+  "type": "agent-mcp",
+  "version": "2.0.0",
+  "display_name": "Dropbox 文件连接器",
+  "zip": "dropbox-2.0.0-agent-mcp.zip",
+  "sha256": "f23ebf7b4cb8a8c4bc2a1817b97041d2ada02cc71277bde2d2342477fc62c936",
+  "payload_sha256": {
+    "README.md": "c0236de2b7d06e27ae1fbc7e09519a644ae6f287ddc5e30648be7f5320353b01",
+    "THIRD_PARTY_NOTICES.md": "d19f483bee26eb4e8a6c752ff64fd8ffc53e8ef03432df181f0e75803d616d08",
+    "cli.json": "84710c7c149f23e86c9fa65e2682a2b79664bfd1fd634084e4299eeb24ee9ac9",
+    "icon.png": "77dc1afb3d82c5fcbde086580a7648e216cda8760629dad3f8079e62f25f24c8",
+    "manifest.json": "d20290057c4c19e86e482d77cb2261a1a8f272221905b3ac99fa421faebd4073",
+    "skills/dropbox-guide/SKILL.md": "ed862a354969e4f9a95007113a18890d164c5fe1408c4d72cf9c55e6d82e6388",
+    "skills/dropbox-guide/scripts/common.cjs": "4994a456ac6cb69bc95e3d0abcccd057a4d8645fef135b80be1b79722b0cce0f",
+    "skills/dropbox-guide/scripts/dropbox-cli.cjs": "144a2eac360981384d293fccffd94bf88a710def32ac6ede60f5d9d30017de4c",
+    "skills/dropbox-guide/scripts/oauth-gate.cjs": "e446dad42c0cc1bde67a80388e6c2ac4ca47381ed945cf384eb0587e0d187443",
+    "skills/dropbox-guide/scripts/operations.cjs": "db0b021ea81f7aa2f8da8f5f189cfa306f2730bb67c6ae4ef78d1c6635e771ad"
+  },
+  "origin": "public Agentic Hub archive reconciliation",
+  "hub_asset_id": "c59528d0c60242c38b94cf01f237f4e7",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/c59528d0c60242c38b94cf01f237f4e7?version=2.0.0",
+  "hub_publisher": "LasVie",
+  "hub_download_sha256": "0318bb4ec75fa53fa17f07cc0ed0456353a807bced68fa94629b01806057df4b",
+  "verified_on": "2026-12-07",
+  "archive_source": "verified upload wrapper"
+}

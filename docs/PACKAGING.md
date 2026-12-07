@@ -22,6 +22,10 @@ Native installation/test ZIPs and their dedicated manifests were removed from th
 
 The already-approved `pc-build-team` 0.2.1 native ZIP and its existing `artifact.json` stay together under `expert-teams/pc-build-team/release/0.2.1/`. Its former `teams/` source path has moved; the tested bytes, hashes and historical PR evidence are unchanged. Do not rewrap or silently replace a confirmed historical ZIP to satisfy a new directory convention.
 
+## Recovering a published package
+
+Consult the [public package index](../published/README.md) for a repository asset’s public version. Verify the official ID, version and download SHA-256, then match the complete inner file map. Reuse a matching wrapped release or archive a missing version at its normal location. For a same-version handoff with different contents, preserve the original and put the verified public wrapper and its record in `published/<type>/<slug>/<version>/`. Point the index to one current package per official ID. Keep unrelated pending versions and their evidence intact.
+
 ## Native payload versus marketplace wrapper
 
 The sampled public Skill and agent-asset downloads have a native entry (`SKILL.md` or `manifest.json`) at the archive root. The four sampled public App downloads keep their upload wrapper, with `index.html` in the inner application directory. Extract it into a directory named `<slug>` before host loading, especially for Expert Teams whose loader checks the directory name. A marketplace ZIP adds an outer metadata layer:

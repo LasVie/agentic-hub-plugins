@@ -1,0 +1,27 @@
+{
+  "name": "confluence-cloud",
+  "type": "agent-mcp",
+  "version": "2.0.0",
+  "display_name": "Confluence 连接器",
+  "zip": "confluence-cloud-2.0.0.zip",
+  "sha256": "9d95b1bff98f85168505be913f500a79fe4b2683358b09793c8008f8047c0e80",
+  "payload_sha256": {
+    "README.md": "19af213b446be3716c913eee061887b340a20965636caada06a037d321716ce4",
+    "THIRD_PARTY_NOTICES.md": "5186eaddedc06f3409c936f95766509a395d7f55db4ca6938749a6eb6133ba31",
+    "cli.json": "a50e2109343e0ccb6fa7fe8a94adda9082bd7246365863235c1cdb8bc4ad2630",
+    "icon.png": "739da5cf8f9a986d3890577e600186ab617ba590d4993f2c02ede921c0e826cd",
+    "licenses/mcp-remote/LICENSE": "5514f48637fa1d8fed2256d12d322009a75962e6111370755fc5b20773db67ad",
+    "manifest.json": "1643ebe0fca0bb30555d4fafc838a371b7ec97ad799b9f50aa9dea6b8e4cf490",
+    "skills/confluence-cloud-guide/SKILL.md": "f1b074ea1414abca2d013ea7229a70a43f24fb5074d2ba6f1c68ded54b16cabd",
+    "skills/confluence-cloud-guide/scripts/confluence-cli.cjs": "1a199bccc6ddf6e6faa7e51652928ddcb6dc3affc0979fa0cd34a660a7cd36c9",
+    "skills/confluence-cloud-guide/scripts/login-bridge.cjs": "6951a15e5ac30dce57eac1d72d7a337a54b91d58be75d7b14de8d66731f988b0",
+    "skills/confluence-cloud-guide/scripts/scope.cjs": "2c512c60390719fe7058cbd4c66651df3fa3d5d3cb96b23b3812c80f617656a0"
+  },
+  "origin": "public Agentic Hub archive reconciliation",
+  "hub_asset_id": "75dfb2ec593c4acb943997feebf35f79",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/75dfb2ec593c4acb943997feebf35f79?version=2.0.0",
+  "hub_publisher": "LasVie",
+  "hub_download_sha256": "76fac68d2d8193df73282ed6f3aefef4b340cb33ffc61463f341b92cf71db272",
+  "verified_on": "2026-12-07",
+  "archive_source": "wrapped official payload"
+}

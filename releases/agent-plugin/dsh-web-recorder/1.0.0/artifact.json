@@ -1,0 +1,21 @@
+{
+  "name": "dsh-web-recorder",
+  "type": "agent-plugin",
+  "version": "1.0.0",
+  "display_name": "网页会话记录器",
+  "zip": "dsh-web-recorder-1.0.0.zip",
+  "sha256": "262f76427987ed1fd2cc8d4a4d9692df8b113081c28eee0dd7196738e9631171",
+  "payload_sha256": {
+    "README.md": "783af48849d1b96f6a16b560ccdcf145206be9cc71b3b11c0ea88a2b7ed3c72e",
+    "manifest.json": "55fc001b39243977a8bc3f9670b30a4aa3db3df808cbdce71b926dacb8909e04",
+    "skills/web-recorder/SKILL.md": "87bd049764511cf578ce3970c5307b7e271d719919dae109cd2c58288f4acb0d",
+    "tools/web_recorder.py": "abf194ceb54baf41598a4661e782626539c088d6aa3c5fc256a90f3e7620c67e"
+  },
+  "origin": "public Agentic Hub archive reconciliation",
+  "hub_asset_id": "c1e535c8391e4fe4ad13b077ddcead6a",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/c1e535c8391e4fe4ad13b077ddcead6a?version=1.0.0",
+  "hub_publisher": "LasVie",
+  "hub_download_sha256": "0839d2a97be9a536c04339586187071ab56dd76c5bce2cdd2aefd2580f3b79a2",
+  "verified_on": "2026-12-07",
+  "archive_source": "wrapped official payload"
+}
