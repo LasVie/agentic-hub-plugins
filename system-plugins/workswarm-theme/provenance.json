@@ -1,0 +1,12 @@
+{
+  "mode": "native",
+  "audit_file": "SOURCE_REVIEW.md",
+  "independent_spec": "docs/DESIGN.md",
+  "permission_status": "original",
+  "sources": [],
+  "reused_paths": [],
+  "publisher": "LasVie",
+  "reference_public_version": "2.2.8",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/0127865c4c154715926bd2cb699225da?version=2.2.8",
+  "hub_download_sha256": "fdab9ffe3115ff7a343e75d8d2aff0b2fb27972d3af01b89108dced25a3eb414"
+}

@@ -946,5 +946,11 @@
     "version": "1.0.0",
     "hub_asset_id": "e1e58d56e9c3473a93a696369ddd6d8c",
     "zip": "releases/agent-plugin/word-vault-local/1.0.0/word-vault-local-1.0.0.zip"
+  },
+  "workswarm-theme": {
+    "type": "system-plugin",
+    "version": "2.2.8",
+    "hub_asset_id": "0127865c4c154715926bd2cb699225da",
+    "zip": "system-plugins/workswarm-theme/release/2.2.8/workswarm-theme-2.2.8.zip"
   }
 }

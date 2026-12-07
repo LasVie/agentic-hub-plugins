@@ -189,3 +189,9 @@ Each verified asset has one current marketplace ZIP. Its inner files match the o
 | 视频改版字幕核验专家团 (`video-revision-caption-review-team`) | [1.0.0](https://agentichub.openjiuwen.com/assets/20637a6d743e46729ddc287a25c75edb?version=1.0.0) | [ZIP](../expert-teams/video-revision-caption-review-team/release/1.0.0/video-revision-caption-review-team-1.0.0-agent-group.zip) | `235a4773e5de38aca6e1781e3e0e8b87828d83413398f54527cb9af2ade35255` |
 | 库存盘点差异复核专家团 (`warehouse-stocktake-reconciliation-team`) | [1.0.0](https://agentichub.openjiuwen.com/assets/358d560188904cd38f2eb25d95bc5a34?version=1.0.0) | [ZIP](../expert-teams/warehouse-stocktake-reconciliation-team/release/1.0.0/warehouse-stocktake-reconciliation-team-1.0.0.zip) | `a65e7eaa6f17f03dfbc4e9583e54cd4dbfa52476467637601ad55bdd7027881d` |
 | 每周工时记录复核专家团 (`weekly-timesheet-review-team`) | [1.0.0](https://agentichub.openjiuwen.com/assets/641187ace0ae4e3488aa7cbfe2d1d075?version=1.0.0) | [ZIP](../expert-teams/weekly-timesheet-review-team/release/1.0.0/weekly-timesheet-review-team-1.0.0.zip) | `bd90fa591a8470e93d1df7aa2381ebe2816fe0f4a6551ab9e4f140956b01987f` |
+
+## System Plugin (1)
+
+| Asset | Public version | Repository ZIP | Official download SHA-256 |
+| --- | --- | --- | --- |
+| 主题壁纸 (`workswarm-theme`) | [2.2.8](https://agentichub.openjiuwen.com/assets/0127865c4c154715926bd2cb699225da?version=2.2.8) | [ZIP](../system-plugins/workswarm-theme/release/2.2.8/workswarm-theme-2.2.8.zip) | `fdab9ffe3115ff7a343e75d8d2aff0b2fb27972d3af01b89108dced25a3eb414` |
