@@ -1,11 +1,10 @@
 {
-  "schema_version": 1,
-  "asset_id": "repo:agent-plugin:offline-observing-planner",
-  "type": "agent-plugin",
   "name": "offline-observing-planner",
+  "type": "agent-plugin",
   "version": "1.0.0",
+  "display_name": "离线观星规划台",
   "zip": "offline-observing-planner-1.0.0.zip",
-  "sha256": "64903378e0b7906a0a9b178ff2046cf66d273c9f54a7e551497a48813a099ef9",
+  "sha256": "2b17fb6abea532a54b6fb155f74ecaed4bb0d198ae546c83cc30446ec677bdc0",
   "payload_sha256": {
     "README.md": "af485845e9a3275ce18867e136595b2cc53262e7eea8c8fde697cee9c76b4b6a",
     "THIRD_PARTY_NOTICES.md": "b2dfcea50d9e7719140c2a7d90b75bafe6fe71971ec85b6aeab3f0bd84052611",
@@ -21,7 +20,16 @@
     "skills/observing-planner/SKILL.md": "0264cd9741fac0482a6d629b9456672029cfe8519b931d1ebbe4ebbc19286a9a",
     "tools/observing_tools.py": "63acb2c43dde874d521a07958bfd07213aa457413f130f2c1cbd44c64ac1844e"
   },
-  "provenance_mode": "ported",
-  "source_review_sha256": "06acfe2e1e189264fbbadb83ca92cf149dce49807996f9f61096e83ba6f094a7",
-  "functional_test_report_sha256": "47d792538aa8e5b0aafaf45ca282859d8be62ec5ef82073dec46c9bd86b0b9f1"
+  "hub_asset_id": "72e994c91c124154acdd3c313fd08109",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/72e994c91c124154acdd3c313fd08109?version=1.0.0",
+  "hub_download_sha256": "be4f1238190bdf53e445b6e84c485e40a792d2a9ed17b1dfe63d97481cb7f3cd",
+  "hub_icon_sha256": "042b5f6c493f4072defa0a337018bc3e2200925c862b002520c0ca90ba75d654",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07",
+  "tested_source_handoff": {
+    "version": "1.0.0",
+    "sha256": "64903378e0b7906a0a9b178ff2046cf66d273c9f54a7e551497a48813a099ef9",
+    "source_review_sha256": "06acfe2e1e189264fbbadb83ca92cf149dce49807996f9f61096e83ba6f094a7",
+    "functional_test_report_sha256": "47d792538aa8e5b0aafaf45ca282859d8be62ec5ef82073dec46c9bd86b0b9f1"
+  }
 }

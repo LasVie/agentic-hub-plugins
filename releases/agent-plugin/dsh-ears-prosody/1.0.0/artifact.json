@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "display_name": "音频韵律分析",
   "zip": "dsh-ears-prosody-1.0.0.zip",
-  "sha256": "cf8926a7e608f3396c810175ca44b5b2be8b0bdaa32b78251910ac4a8cd2feff",
+  "sha256": "d9e972fd5cbbd3603676bd119f35d68374e6caeb6eea5fe9c7544fc45aaba8a0",
   "payload_sha256": {
     "README.md": "92bb9a8e9a7b931b118ce02a2ec32ea9b3b5e353b27dee49656f8cda9ed4902b",
     "THIRD_PARTY_NOTICES.md": "ea4bc9f284d7c2bc139de9dd1705b9b4ad598887a8fac91f1b1a0694e8275973",
@@ -16,11 +16,16 @@
     "skills/prosody-analysis/SKILL.md": "2e99ed52b7321848f990931e03bf6c46bc7f4723974c31811b772829faa5e6a7",
     "tools/prosody_tool.py": "9cce44a6eb0681bb3b6cd2b8225af354dc628954a6a751b01188a7570d39d6df"
   },
-  "origin": "public Agentic Hub archive reconciliation",
   "hub_asset_id": "cb2e271855d74515b9609d39e570be2c",
   "hub_url": "https://agentichub.openjiuwen.com/assets/cb2e271855d74515b9609d39e570be2c?version=1.0.0",
-  "hub_publisher": "LasVie",
   "hub_download_sha256": "9080db259c2ffb3679ad07bfc4a6d0e164bf194e9ccacbc0279cb51ac0116d4a",
+  "hub_icon_sha256": "3dcf214a1dd0db5a2aca130c44df9a8bccbd5750a4877f187b4718d602e143e5",
+  "hub_publisher": "LasVie",
   "verified_on": "2026-12-07",
-  "archive_source": "wrapped official payload"
+  "tested_source_handoff": {
+    "version": "1.0.1",
+    "sha256": "be6bddccd8fc5c42a5259d66cd9c2b8f474d0a174b0ac2a29c20ac97c6fcf9e8",
+    "source_review_sha256": "f0c9460d776cc35792d76805b0d616729ed1745bcb275be61c338daa24ad0abb",
+    "functional_test_report_sha256": "c2b3880be4bc9cb38188f4a73e8294d71a15c8887a626703b1ab95fb948a5b2a"
+  }
 }

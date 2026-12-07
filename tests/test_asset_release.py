@@ -29,6 +29,37 @@ class PackagingContractTests(unittest.TestCase):
         (asset / "TEST_REPORT.md").write_text("Synthetic contract test fixture. These checks do not assert any production plugin functionality.")
         return asset
 
+    def test_market_image_and_single_current_copy_are_verified(self):
+        slug, version, public_id = "example-skill", "1.0.0", "test-market-id"
+        relative = f"releases/skill/{slug}/{version}/{slug}-{version}.zip"
+        item = {"type": "skill", "version": version, "hub_asset_id": public_id, "zip": relative}
+        target = self.base / relative
+        release.pack(self.fixture(), target.parent)
+        icon = b"\x89PNG\r\n\x1a\nfixture"
+        with zipfile.ZipFile(target, "a") as archive:
+            archive.writestr(f"{slug}/icon.png", icon)
+        record = target.parent / "artifact.json"
+        data = release.read_json(record)
+        data.update(hub_asset_id=public_id, hub_url=f"https://agentichub.openjiuwen.com/assets/{public_id}?version={version}",
+                    hub_download_sha256="a" * 64, hub_icon_sha256=release.sha(icon), sha256=release.sha(target.read_bytes()))
+        record.write_text(json.dumps(data))
+        index = self.base / "published/catalog.json"
+        index.parent.mkdir()
+        index.write_text(json.dumps({slug: item}))
+        self.assertIn(slug, release.published_records(self.base))
+
+        discarded = target.parent.parent / "0.0.1/old.zip"
+        discarded.parent.mkdir()
+        discarded.touch()
+        with self.assertRaisesRegex(ValueError, "unregistered delivery"):
+            release.published_records(self.base)
+        discarded.unlink()
+        data = release.read_json(record)
+        data["hub_icon_sha256"] = "0" * 64
+        record.write_text(json.dumps(data))
+        with self.assertRaisesRegex(ValueError, "public icon mismatch"):
+            release.published_records(self.base)
+
     def test_skill_wrapper_has_skill_entry_and_reproducible_bytes(self):
         asset = self.fixture()
         p = release.pack(asset, self.base / "out")

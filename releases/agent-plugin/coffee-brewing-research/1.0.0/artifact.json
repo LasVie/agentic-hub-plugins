@@ -1,22 +1,30 @@
 {
-  "schema_version": 1,
-  "asset_id": "repo:agent-plugin:coffee-brewing-research",
-  "type": "agent-plugin",
   "name": "coffee-brewing-research",
+  "type": "agent-plugin",
   "version": "1.0.0",
+  "display_name": "咖啡选豆与冲煮",
   "zip": "coffee-brewing-research-1.0.0.zip",
-  "sha256": "974eacf436ce73b99571e03c30b41877b6a7318609bf73f5b84badfc8ecd31ea",
+  "sha256": "576f2575c114735933b94e82f53d1bb809451933cd8b2c5dffc698c40783cb2b",
   "payload_sha256": {
+    "README.md": "7ac1d3eb30b0605fa2e090d66390364f3128f1608afe8399851d944dc65868f1",
+    "THIRD_PARTY_NOTICES.md": "3389abe781e413722a0464e04b1768687647f2a5953cf9989875b72cb6c4e68a",
     "licenses/timberline-percolate/LICENSE": "23aa04bfd21c572e8aebb500ba5d841a5d0318419b8e05495e9474df1687a54b",
     "manifest.json": "f1c29ef496fb500641aee6ad3197d2199e4abeffd3d4b1746643c0c4706a6f21",
-    "README.md": "7ac1d3eb30b0605fa2e090d66390364f3128f1608afe8399851d944dc65868f1",
-    "skills/coffee-picks/references/api.md": "3ca13b891e074d49cedbeb225ce1950032fcbcfef6b81f53393b73d2f79a522e",
     "skills/coffee-picks/SKILL.md": "771bdf10810be454d492b0f2fa7d7e6ba50ba79a0b5868a114289a1ebc4a7e43",
-    "THIRD_PARTY_NOTICES.md": "3389abe781e413722a0464e04b1768687647f2a5953cf9989875b72cb6c4e68a",
+    "skills/coffee-picks/references/api.md": "3ca13b891e074d49cedbeb225ce1950032fcbcfef6b81f53393b73d2f79a522e",
     "tools/coffee_tools.py": "60ddb0cd573dfc5f5d64fd84aa4404a99ece178c32ceaaeee0c1c15c410fbfed",
     "tools/tool_catalog.json": "802534ed20e2bc218868babd269f8528d17eb84d02ca2d230b74759f74aa16e1"
   },
-  "provenance_mode": "ported",
-  "source_review_sha256": "2ab8ecfdc9c7fc5fa8397ebccc2b05fc7093e799040afe28734a66a214afab6c",
-  "functional_test_report_sha256": "541affbef4931e8604fe9c2bf842fde7d628ab7dc7b03d867468b7215a572d40"
+  "hub_asset_id": "dcf001862d9a4f51a4dc1dffdf4ab679",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/dcf001862d9a4f51a4dc1dffdf4ab679?version=1.0.0",
+  "hub_download_sha256": "f1ca20dbf412c6ab641910737ae61e5f7fc0903f7700b2e908cfd2fc1341de48",
+  "hub_icon_sha256": "a1f54bea46db6f7027fe200ba450248dc632790bb08ed8645ef094ca679edbd6",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07",
+  "tested_source_handoff": {
+    "version": "1.0.0",
+    "sha256": "974eacf436ce73b99571e03c30b41877b6a7318609bf73f5b84badfc8ecd31ea",
+    "source_review_sha256": "2ab8ecfdc9c7fc5fa8397ebccc2b05fc7093e799040afe28734a66a214afab6c",
+    "functional_test_report_sha256": "541affbef4931e8604fe9c2bf842fde7d628ab7dc7b03d867468b7215a572d40"
+  }
 }

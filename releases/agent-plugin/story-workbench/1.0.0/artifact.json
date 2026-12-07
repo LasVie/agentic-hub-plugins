@@ -1,11 +1,10 @@
 {
-  "schema_version": 1,
-  "asset_id": "repo:agent-plugin:story-workbench",
-  "type": "agent-plugin",
   "name": "story-workbench",
+  "type": "agent-plugin",
   "version": "1.0.0",
+  "display_name": "小说创作台",
   "zip": "story-workbench-1.0.0.zip",
-  "sha256": "6bcf455c2b2cfedc8a7a97cee4d8524bc51afea1755b1a9262544dd8f08c7efc",
+  "sha256": "a96df258dc37d00c80c34f45a628ca5f6ed9ca17d57ad47af38b33cb2485de69",
   "payload_sha256": {
     "README.md": "7fc48c6437716fc1ea236281a377e7917b4020ae46ec66ea667648fc4ec2cb25",
     "THIRD_PARTY_NOTICES.md": "36e089d891504c120541b6db6dbc74034629d84b902cf33c1a7e87f049f30254",
@@ -27,7 +26,16 @@
     "vendor/manuscript-markers.ts": "1df2d184b379c28ff212ce1a1000a649a9765423952b5b0426f6c68694c79090",
     "vendor/manuscript-selection.ts": "c058c8efc474091fec06d275858aa3a40e4106898c9c33f54ca6af410ae807b5"
   },
-  "provenance_mode": "ported",
-  "source_review_sha256": "a70719e12a21a5d1a26a2a9db363a57a7cc6fa9de7e4a294304c7e56d56e18b0",
-  "functional_test_report_sha256": "35151c43152854bab73eedc23fc94c6e94d35ca460d3a50a59976d5e5ae212a2"
+  "hub_asset_id": "959de29cc9f246318bd5f860ddf173ae",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/959de29cc9f246318bd5f860ddf173ae?version=1.0.0",
+  "hub_download_sha256": "ecc3cda8007491bd51dea61d3d8f17e92f9e9673f7524b94fd90e7d19a15aee2",
+  "hub_icon_sha256": "8b14245cd29183bc4f245ce852bca014e3733a5c0d900e48f158e4a858b3ea67",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07",
+  "tested_source_handoff": {
+    "version": "1.0.0",
+    "sha256": "6bcf455c2b2cfedc8a7a97cee4d8524bc51afea1755b1a9262544dd8f08c7efc",
+    "source_review_sha256": "a70719e12a21a5d1a26a2a9db363a57a7cc6fa9de7e4a294304c7e56d56e18b0",
+    "functional_test_report_sha256": "35151c43152854bab73eedc23fc94c6e94d35ca460d3a50a59976d5e5ae212a2"
+  }
 }

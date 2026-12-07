@@ -4,7 +4,7 @@
   "version": "2.0.0",
   "display_name": "Linear 连接器",
   "zip": "linear-2.0.0-agent-mcp.zip",
-  "sha256": "cc316441b77c2e0158d30de694db1f79892df725cacfbe23351911e92676ff57",
+  "sha256": "775d70289dccc13d99c5f44d34cbf2426f1d64122105f002ead6d4b4fb8779a3",
   "payload_sha256": {
     "README.md": "ca7b2107f36722cc43ed8814210677b84dded8eb865e2c70450a1045ff232e36",
     "THIRD_PARTY_NOTICES.md": "8c331bd7a88e1d0e109e7efc30e508a2649aa89711dea42962e2197d6e06f893",
@@ -16,11 +16,10 @@
     "skills/linear-guide/scripts/linear-cli.cjs": "e2e564e2687358f82880d04dc4424d3a39a303910acf1b9a975ded072b1a2451",
     "skills/linear-guide/scripts/scope.cjs": "fe62eec75e96f4923d3205f1e373e48974437e66816d17b04cc531054b35b377"
   },
-  "origin": "public Agentic Hub archive reconciliation",
   "hub_asset_id": "c4130e0911a64d30b4b25243379663a2",
   "hub_url": "https://agentichub.openjiuwen.com/assets/c4130e0911a64d30b4b25243379663a2?version=2.0.0",
-  "hub_publisher": "LasVie",
   "hub_download_sha256": "494082461ad7060f3eb10515801171115d8ded3045ad5a76ae6c332773271727",
-  "verified_on": "2026-12-07",
-  "archive_source": "verified upload wrapper"
+  "hub_icon_sha256": "1fb31df139bb786a3c5662bc53b3f82bd6804629fd7ea6002ec603bb6eafb113",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07"
 }

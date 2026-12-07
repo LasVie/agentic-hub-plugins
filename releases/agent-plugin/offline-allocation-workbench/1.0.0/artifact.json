@@ -1,11 +1,10 @@
 {
-  "schema_version": 1,
-  "asset_id": "repo:agent-plugin:offline-allocation-workbench",
-  "type": "agent-plugin",
   "name": "offline-allocation-workbench",
+  "type": "agent-plugin",
   "version": "1.0.0",
+  "display_name": "离线资源配置优化台",
   "zip": "offline-allocation-workbench-1.0.0.zip",
-  "sha256": "35eae9aa6c620da7b901ccb6c73dbcb477bce557ea83f84b8b1cda1930fcf089",
+  "sha256": "4a5dc92e669140d1170aa7c1afae8d195370b836df63e2c81b138f0f1b664371",
   "payload_sha256": {
     "README.md": "077323cb953411efdbb753e47337b27dd910df9cc73b6f83fc6f9743f9aecc3b",
     "THIRD_PARTY_NOTICES.md": "ea11bc998c58a33fbf74c3052d479530d408604f5cbc47af65ec9829373c9cde",
@@ -53,7 +52,16 @@
     "web/index.html": "3d99a53baa797ca57fe41e5857571160a5c7f6675fef6d9b49b4df75e2914ee8",
     "web/style.css": "b95300b26c684be3d7cb7ac6bc5502a674463c8fabadcf95291283910a5e61cf"
   },
-  "provenance_mode": "ported",
-  "source_review_sha256": "889683f11bd31ab6d264dee3c9959b833a35e8e0f6875cfba7b387a125808c09",
-  "functional_test_report_sha256": "6d6a7f735c0079dc27337c852a710de404bd179ddb59843a8fc60d40f751deb6"
+  "hub_asset_id": "6aab896060634dde819f1699001ac91c",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/6aab896060634dde819f1699001ac91c?version=1.0.0",
+  "hub_download_sha256": "3e29b244b6233cfb75f6add74750fa4c0de8ba10826853a5f2a78e13b959804c",
+  "hub_icon_sha256": "6806f036f605fb99f9015a390753d15233afaa6c88f4818f53848c86373edbe5",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07",
+  "tested_source_handoff": {
+    "version": "1.0.0",
+    "sha256": "35eae9aa6c620da7b901ccb6c73dbcb477bce557ea83f84b8b1cda1930fcf089",
+    "source_review_sha256": "889683f11bd31ab6d264dee3c9959b833a35e8e0f6875cfba7b387a125808c09",
+    "functional_test_report_sha256": "6d6a7f735c0079dc27337c852a710de404bd179ddb59843a8fc60d40f751deb6"
+  }
 }

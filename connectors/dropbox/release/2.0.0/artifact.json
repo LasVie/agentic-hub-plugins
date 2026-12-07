@@ -4,7 +4,7 @@
   "version": "2.0.0",
   "display_name": "Dropbox 文件连接器",
   "zip": "dropbox-2.0.0-agent-mcp.zip",
-  "sha256": "f23ebf7b4cb8a8c4bc2a1817b97041d2ada02cc71277bde2d2342477fc62c936",
+  "sha256": "3bc2ec69775a8d3bae78602f01d85da03b3b2dfee1a064e7fd8f04ddee423b44",
   "payload_sha256": {
     "README.md": "c0236de2b7d06e27ae1fbc7e09519a644ae6f287ddc5e30648be7f5320353b01",
     "THIRD_PARTY_NOTICES.md": "d19f483bee26eb4e8a6c752ff64fd8ffc53e8ef03432df181f0e75803d616d08",
@@ -17,11 +17,10 @@
     "skills/dropbox-guide/scripts/oauth-gate.cjs": "e446dad42c0cc1bde67a80388e6c2ac4ca47381ed945cf384eb0587e0d187443",
     "skills/dropbox-guide/scripts/operations.cjs": "db0b021ea81f7aa2f8da8f5f189cfa306f2730bb67c6ae4ef78d1c6635e771ad"
   },
-  "origin": "public Agentic Hub archive reconciliation",
   "hub_asset_id": "c59528d0c60242c38b94cf01f237f4e7",
   "hub_url": "https://agentichub.openjiuwen.com/assets/c59528d0c60242c38b94cf01f237f4e7?version=2.0.0",
-  "hub_publisher": "LasVie",
   "hub_download_sha256": "0318bb4ec75fa53fa17f07cc0ed0456353a807bced68fa94629b01806057df4b",
-  "verified_on": "2026-12-07",
-  "archive_source": "verified upload wrapper"
+  "hub_icon_sha256": "9ea3a71af92b23d5fa1f28ad4eb6ab5ab174f0b897e7eda2a0fc6b86ffd75b71",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07"
 }

@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "display_name": "网页圈选与批注",
   "zip": "annotate-1.0.0.zip",
-  "sha256": "ac38554af6684bcf8f45777c60d716f1b39ce497b4437eb4827487fc97ad60a7",
+  "sha256": "a101099584e61d5e616e751a1c1c4fc71fe75f5e054a1fa9d469f18025a49682",
   "payload_sha256": {
     "README.md": "5261be4ebb583ae20a256b4616c523f059de6ceab9dbf59e869cb42a0b2e6295",
     "THIRD_PARTY_NOTICES.md": "a78620b18d5cec26d8bdf3d08e3e538f5a25ef3476bf3d7cefbe6bc656ef256f",
@@ -20,11 +20,16 @@
     "scripts/setup.mjs": "0d91692ceb9d44c4c0f279ab8e31d673ec467500780a268bad8b2eda13862cbf",
     "skills/annotate-feedback/SKILL.md": "24768ae7e99bc6234ac77bd949ef6329cc6816ef6663cfc5bf39c546ced48bab"
   },
-  "origin": "public Agentic Hub archive reconciliation",
   "hub_asset_id": "70cbbc39a17a426696300ab165e1564c",
   "hub_url": "https://agentichub.openjiuwen.com/assets/70cbbc39a17a426696300ab165e1564c?version=1.0.0",
-  "hub_publisher": "LasVie",
   "hub_download_sha256": "439a6c7e695a8875fd3eeab85c1e2133d3145227fe861b9204320001107073c3",
+  "hub_icon_sha256": "cfc17dd68c6ae2fd902a5581f0e063fc9b52b26919c113fcc89c70fde953c71d",
+  "hub_publisher": "LasVie",
   "verified_on": "2026-12-07",
-  "archive_source": "wrapped official payload"
+  "tested_source_handoff": {
+    "version": "1.0.3",
+    "sha256": "68849b9d4ef7ab1886974c35de7450dd5870c44a7aa9c8719945051b7be7df9a",
+    "source_review_sha256": "0c2c9714d3c0d1e959ab8127edb91b55b06a0dc0b4df839e9b56cdde611cb665",
+    "functional_test_report_sha256": "0037abc9b3ffd338727028861e69875d3f32aac2d9b19ed7224177b59dbf7183"
+  }
 }

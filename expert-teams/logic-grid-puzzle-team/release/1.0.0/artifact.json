@@ -1,15 +1,12 @@
 {
-  "asset": "logic-grid-puzzle-team",
+  "name": "logic-grid-puzzle-team",
   "type": "agent-group",
   "version": "1.0.0",
-  "task_id": "AH-20261117-logic-grid-puzzle-team",
-  "tool": {
-    "name": "official agentichub",
-    "version": "0.0.1",
-    "commit": "c8ee4ef44be0453470114aa5a19f4e1017462907"
-  },
+  "display_name": "逻辑网格谜题编制与验解专家团",
+  "zip": "logic-grid-puzzle-team-1.0.0.zip",
+  "sha256": "521f8f67d60565ffabf8f7cb920b705b335fc60c5c0efa5124b15c40ae05082c",
   "payload_sha256": {
-    "README.md": "9f778d800ad4b7e568dcb13ffdf6081c772703f9b083363cb4f89923fd004bd7",
+    "README.md": "46ddd828dddcff3e113a32785d8e5587f8a8ed0ccc43ded3413807e789491834",
     "agents/author/manifest.json": "561b5692343e671cc306f34ea5a132fee5de1b1604c9d7abfed935be3df22d98",
     "agents/author/persona/role.md": "56544fcfc38e7a7cbc52e746d27369d6a41cd217bf34a76ccaa7db7caea2d8f9",
     "agents/author/skills/author-workflow/SKILL.md": "33c79dc7192da66331000987661b8ffc485334f524436cf7b94bc3a2caca2dfe",
@@ -26,26 +23,16 @@
     "agents/reviewer/persona/role.md": "466f7984c3c3669c3959d2116bf7ec5e5c1cb5da974a2c1b15b7444aeae21e2f",
     "agents/reviewer/skills/reviewer-workflow/SKILL.md": "9b44c031e6d32933141f51797b297d30400172d712cf8b7adb21550c8f8f60a3",
     "agents/reviewer/tools/review.py": "6872a9855cd1cee64afed79ab14fd00a5551d88d881df53436413c47a9a1d4af",
+    "avatars/group.png": "5e462e412c706fdd860dfb3a238f19982c750310f2a678a8a894b29fcd36cfd6",
     "examples/campus-model.json": "5b2fbce2183510b9fdb1be6139f4f08649d84d051870c51ddaed48f828154dd2",
     "examples/four-model.json": "a9d56adc824eea1a9a866be9c698b3e0403639c777da89b36dc7def638d69bb1",
-    "manifest.json": "21d877edbd8b54ad6cb4bfc1c42885151b8f6f9f68fa9dcb756d0a3addd32494",
+    "manifest.json": "0dc662d5486a5c102ffd71706da6b0fc99ad719f7e870389d2af4b86a96357a4",
     "skills/puzzle-collaboration/SKILL.md": "3737211d820f73fe0f986d3d4b5cceb662b123a6b39387510095e2b707f26b42"
   },
-  "artifacts": {
-    "native": {
-      "path": "test-packages/logic-grid-puzzle-team-1.0.0-native.zip",
-      "sha256": "e008b203078e53852de51675dc7fc9669b57663a64c33593f8231fc822cdd1a9",
-      "bytes": 57893
-    },
-    "wrapped": {
-      "path": "release/1.0.0/logic-grid-puzzle-team-1.0.0-agent-group.zip",
-      "sha256": "7d81dc589061607be905361e9c71e60058b6b40c0ce947622118ca498f99765e",
-      "bytes": 30517
-    }
-  },
-  "source_review_sha256": "94eef6ac8c7febc12af96e75f190116795125eb7f05c513d05a1b90d84b72bc7",
-  "test_report_sha256": "0ebbc82e052584a83bc9809f5482ef1ab12a304cb98e780943a63d34acb89774",
-  "payload_equality": true,
-  "user_test_confirmation_sha256": "b48447d26caa581fc64ea07dc8e7f4346f61c3df56d1497f50df8cc8434fe804",
-  "user_screenshot_index_sha256": "93a4f59c3ca9a3d7ec3f552f0d925f4ffcbe77eb756854126d04bfcc09e28b12"
+  "hub_asset_id": "ec1a859e952843deb12acf30accf2837",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/ec1a859e952843deb12acf30accf2837?version=1.0.0",
+  "hub_download_sha256": "f84be27a6f77ea901b8ab0634241874c70f837b736296e5b6bdb9827f3ad0347",
+  "hub_icon_sha256": "aa1f227864e1c61687b6cea23e69f76234a38abf6b679f6d9d76dbe7e88114f3",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07"
 }

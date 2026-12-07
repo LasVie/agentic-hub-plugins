@@ -4,7 +4,7 @@
   "version": "2.0.0",
   "display_name": "Asana 任务连接器",
   "zip": "asana-2.0.0-agent-mcp.zip",
-  "sha256": "a0ab03a5beae450d8a0880252d0a61118212d38e8b246e0011606cc12a0373b5",
+  "sha256": "ec2b53011dd6b248517fbd911d5f62d98d1509a1174ffc72aac8ad934544a613",
   "payload_sha256": {
     "README.md": "7b147df5da827a34da98deb9d3bb684fb8c3db1104514afe0ce6faa4c60f543a",
     "icon.png": "fa298e1cd2fdeb524bbedd5c6d32a9db29037f0f82122fd45d53c86f839ce9ce",
@@ -13,11 +13,10 @@
     "skills/asana-guide/SKILL.md": "61896f4e2aa117345f7869f54dae2118726aaf33705c579b29e72e707ecf96ad",
     "token-schema.json": "3f598158c98d8a79a8b052c0de59afe062cd3eb26aa4306a55de9ca3a3c38154"
   },
-  "origin": "public Agentic Hub archive reconciliation",
   "hub_asset_id": "a3f03dd58c804a228e9012305aca9dab",
   "hub_url": "https://agentichub.openjiuwen.com/assets/a3f03dd58c804a228e9012305aca9dab?version=2.0.0",
-  "hub_publisher": "LasVie",
   "hub_download_sha256": "17bfdecfde6309a227b7d3cca5a84f63aad21741e0208083f19fa021d4c7f5dd",
-  "verified_on": "2026-12-07",
-  "archive_source": "verified upload wrapper"
+  "hub_icon_sha256": "fa298e1cd2fdeb524bbedd5c6d32a9db29037f0f82122fd45d53c86f839ce9ce",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07"
 }

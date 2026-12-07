@@ -1,11 +1,10 @@
 {
-  "schema_version": 1,
-  "asset_id": "repo:agent-plugin:environment-inspector",
-  "type": "agent-plugin",
   "name": "environment-inspector",
+  "type": "agent-plugin",
   "version": "1.0.0",
+  "display_name": "本机环境探针",
   "zip": "environment-inspector-1.0.0.zip",
-  "sha256": "2202ce83a7fc1a13174b5b1d635f71e60864a816c1a36a62e939de058f440557",
+  "sha256": "5ab52ef39f719e0b455ba25d9ab42ba635ccb85737c91a5a9ef890e8001525d9",
   "payload_sha256": {
     "README.md": "7cb0436dfdc9d1bdf50210ae1447c5dff9705533a04510dad68b14dfb3fa4788",
     "THIRD_PARTY_NOTICES.md": "c56b3b194fa04b7492e84ccf68e328489e28e4a769d52e2f3e77c46c24bea8a1",
@@ -26,7 +25,16 @@
     "ui/style.css": "e46b66c607568cd3eabab0d906c2115cbf4e300023c693471c2e9f6d88e2e05d",
     "vendor/ports.mjs": "9ce2df7b73111cfe90b8f679d3c3c9b468b6b3fef74f15df5779a79151deb5f8"
   },
-  "provenance_mode": "ported",
-  "source_review_sha256": "c29368d3f6d286e7fe57980d2e840b34b14abd98386e30485462ac570f2c9448",
-  "functional_test_report_sha256": "5fb4b609e26fa973a9911f21a5a33b48394726dd07ca86a10f797bdd5c992789"
+  "hub_asset_id": "8336e61a333043ca8ac7b353bd070c8c",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/8336e61a333043ca8ac7b353bd070c8c?version=1.0.0",
+  "hub_download_sha256": "7cd2aa6567ad73d1e7956b4da47b3ccd8381097630ac7909c9aa457d209efc78",
+  "hub_icon_sha256": "a2b5ad6938f25d2be3c1cf1afb95259849be962a4b75de785d28c7237bd1a0c9",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07",
+  "tested_source_handoff": {
+    "version": "1.0.0",
+    "sha256": "2202ce83a7fc1a13174b5b1d635f71e60864a816c1a36a62e939de058f440557",
+    "source_review_sha256": "c29368d3f6d286e7fe57980d2e840b34b14abd98386e30485462ac570f2c9448",
+    "functional_test_report_sha256": "5fb4b609e26fa973a9911f21a5a33b48394726dd07ca86a10f797bdd5c992789"
+  }
 }

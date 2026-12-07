@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "display_name": "文件编码守护",
   "zip": "dsh-fs-encoding-1.0.0.zip",
-  "sha256": "40a4e113470cd50c6142f5f9595a6509aa2409b5561dfda55f2ba0afff925e53",
+  "sha256": "8982daa4ffeea0f83a373d5c823a76eb2502bc818323d17044cfef00540e7f20",
   "payload_sha256": {
     "README.md": "ad0da52ef4f38ab156e192ddc30374b5e0164b7e575f0ce2dfc664af70d25eb8",
     "THIRD_PARTY_NOTICES.md": "795e7f9c620372808670c2aaecdce8fdffa746d70540fec1c43ea203190b08ef",
@@ -13,11 +13,16 @@
     "skills/fs-encoding/SKILL.md": "9ec7d837f6f1a3456cc06bd56bac671db66718956777bbc23a0973c776e12e8c",
     "tools/fs_encoding.py": "5bec38556bf488dc76a1983904a90aa76389c914cb261c5d0680ae02616db81e"
   },
-  "origin": "public Agentic Hub archive reconciliation",
   "hub_asset_id": "efbc7ec9f1ca470fbb34a2e356bdfdfc",
   "hub_url": "https://agentichub.openjiuwen.com/assets/efbc7ec9f1ca470fbb34a2e356bdfdfc?version=1.0.0",
-  "hub_publisher": "LasVie",
   "hub_download_sha256": "2204f72a7e146ddec3877c5af09baf6b854f6feb3891bfe9d2877122800ab95e",
+  "hub_icon_sha256": "0474c9ab156ef67a99373bd14138d37abf8746be55917f9acc107cdca555d03c",
+  "hub_publisher": "LasVie",
   "verified_on": "2026-12-07",
-  "archive_source": "wrapped official payload"
+  "tested_source_handoff": {
+    "version": "1.0.4",
+    "sha256": "00288098f906e41eec6da26e17fb8ef48b940a0d6be9de94e0329be5c8cdbb03",
+    "source_review_sha256": "9d62a2b88a29e9e7e5cf5aa5fce2bde288ca6d2abd6306c50dc0135e60627aa7",
+    "functional_test_report_sha256": "7a1ca774c4c344fbc7ee31e6b8f52338bc614b43e8fe3a02e43ffd56a6e969eb"
+  }
 }

@@ -9,13 +9,13 @@ Shared Google Sheets tracker: [open and edit](https://docs.google.com/spreadshee
 - [`skills/<slug>/`](skills/README.md)：Skill / SwarmSkill 源码及专属格式、测试指南。
 - [`plugins/<slug>/`](plugins/README.md)：Plugin 源码及专属格式、测试指南。
 - [`connectors/<slug>/`](connectors/README.md)：Connector（MCP / CLI / Skill-only）源码、集成及认证规范。
-- [`expert-teams/<slug>/`](expert-teams/README.md)：Expert Team 源码、成员组成、能力归属及协作测试规范；原 `teams/pc-build-team/` 已迁入，文件及已测试 ZIP 内容不变。
+- [`expert-teams/<slug>/`](expert-teams/README.md)：Expert Team 源码、成员组成、能力归属及协作测试规范。
 - [独立专家](experts/README.md)使用 AgentTemplate，单独安装并启动。
 - [系统插件](system-plugins/README.md)通过宿主的事件、操作或界面扩展点生效。
 - [App](apps/README.md)使用 HTML 入口，由 WorkSwarm 应用市场启动和停止。
 
 - `releases/<type>/<slug>/<version>/`：当前打包器支持的 Skill / SwarmSkill / Plugin 标准 ZIP、SHA-256 和载荷清单。连接器、独立专家、专家团、系统插件和 App 使用各自 `release/<version>/` 保存交付包和校验记录，详见公共打包规则。
-- 原生安装／测试 ZIP 及其专用清单不再入仓；需要时从正式发布包的载荷在本地生成，放在已忽略的 `.research/` 或资产 `test-packages/` 中。源码、功能测试、测试素材、报告和截图证据继续保留。装机专家团 0.2.1 的既有正式交付包和原哈希保留。
+- 原生安装／测试 ZIP 及其专用清单不再入仓；需要时从正式发布包的载荷在本地生成，放在已忽略的 `.research/` 或资产 `test-packages/` 中。源码、功能测试、测试素材、报告和截图证据继续保留。已上架资产只保留当前市场版本的发布包，版本号、运行文件和市场 Logo 均按官方核实。曾测试的版本和截图仍可从原 PR 追溯。
 - `plugins/<slug>/tests/fixtures/`、`skills/<slug>/tests/fixtures/`：可编辑测试输入，位于运行载荷之外。
 - `docs/deliveries/<batch>/`：跨资产交付说明，链接到各资产目录；仓库根目录不放安装 ZIP 或插件测试素材。
 - `templates/`：开发脚手架，不能作为已有成品统计。

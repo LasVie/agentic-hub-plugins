@@ -1,11 +1,10 @@
 {
-  "schema_version": 1,
-  "asset_id": "repo:agent-plugin:offline-optics-lab",
-  "type": "agent-plugin",
   "name": "offline-optics-lab",
+  "type": "agent-plugin",
   "version": "1.0.0",
+  "display_name": "离线光学实验室",
   "zip": "offline-optics-lab-1.0.0.zip",
-  "sha256": "a45ab514eb845631a3cc6855532888368ab134b81af60fee4e66bdecc8fb1a6f",
+  "sha256": "90248e257b987a81863716df1c36b7585402cd0969f74309b8558edf3c5e095b",
   "payload_sha256": {
     "README.md": "fa4001b52b064c24d6a81102b42885d685feb423d1fb4aa9247a0b969bbc41d7",
     "THIRD_PARTY_NOTICES.md": "8f0290634fae14c1d96c729865840aea190bd5f0d9179900b0ddc0a507ab034c",
@@ -34,7 +33,16 @@
     "web/index.html": "8640bf072304b07d1e6862c7a3c097a6a5f4dbe91de946609f6f7bcb1c780b01",
     "web/style.css": "acdf6638bf45357b589175823de93ead7b2a12bea5d2b1d223b61b3ac4abe625"
   },
-  "provenance_mode": "ported",
-  "source_review_sha256": "90006e18bc922207c448821c85b1e7c6f365b0b875c772b5728031a58d712f9a",
-  "functional_test_report_sha256": "92fe52bf94975147c3215ae48d09c6d8cfa261c398488c64f2e79b234f560e21"
+  "hub_asset_id": "895843df213748e6b54b0706268c7a39",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/895843df213748e6b54b0706268c7a39?version=1.0.0",
+  "hub_download_sha256": "ab1515171a9a93ae4d73ca0f0eeed7f13480af7b07a323350492651c08b28bd6",
+  "hub_icon_sha256": "2f9d6d81564ee72fd671f15f8ccd3fdaa300437a8cf7e3c0c3c9ca694a2908fd",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07",
+  "tested_source_handoff": {
+    "version": "1.0.0",
+    "sha256": "a45ab514eb845631a3cc6855532888368ab134b81af60fee4e66bdecc8fb1a6f",
+    "source_review_sha256": "90006e18bc922207c448821c85b1e7c6f365b0b875c772b5728031a58d712f9a",
+    "functional_test_report_sha256": "92fe52bf94975147c3215ae48d09c6d8cfa261c398488c64f2e79b234f560e21"
+  }
 }

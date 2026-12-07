@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "display_name": "星际防线",
   "zip": "invaders-local-1.0.0.zip",
-  "sha256": "35cc6bc4a724f2b2294ea7a46a24411951ea15a2631a0fc0b5b31bb8e3b046bb",
+  "sha256": "e521ed7809ed1b6a34b1c70ba889b0704ca02c05189fbb49793e2da8e2252737",
   "payload_sha256": {
     "README.md": "fb04fc5c0f99b50b1b99ec5b832a3f60e33867c00adb957997d7114adb626cc9",
     "THIRD_PARTY_NOTICES.md": "f5f116f88d53c95a039b52cf62a0a8a967fe0e0eddc465578a6915c8fe1501d2",
@@ -22,11 +22,16 @@
     "tools/game_tool.py": "f131712eb935083d1b2786bd34f9f68089133128c959136cb4759cfd32c80379",
     "vendor/engine-source.ts": "f573048f62360e2cd40247c0d88d6dfdb947b9d09a933e3069dd33d9a88151fb"
   },
-  "origin": "public Agentic Hub archive reconciliation",
   "hub_asset_id": "b15e592afcc34c51b26e181b69475e8d",
   "hub_url": "https://agentichub.openjiuwen.com/assets/b15e592afcc34c51b26e181b69475e8d?version=1.0.0",
-  "hub_publisher": "LasVie",
   "hub_download_sha256": "f49c29429e178b1dee63e0493bacaa9e30df8fd0fd7e798db48b64c15d70abc5",
+  "hub_icon_sha256": "ba044b6137bc52aea3e3674544caaab369046234e9ae5579f5080f9314550c59",
+  "hub_publisher": "LasVie",
   "verified_on": "2026-12-07",
-  "archive_source": "wrapped official payload"
+  "tested_source_handoff": {
+    "version": "1.0.2",
+    "sha256": "70aebf34f8d40746a3a9977ad22b27be3665b5351bb2535b0852d3d748acfeef",
+    "source_review_sha256": "6167bf8d9213325ddf755c8032ae8cfb71fbf20d0bdf7257ca7d10b8b521f2e4",
+    "functional_test_report_sha256": "5ccbad5c8a421b16f51c66ec169ab8262113374d7d7ac12157a1a9dbb78650cf"
+  }
 }

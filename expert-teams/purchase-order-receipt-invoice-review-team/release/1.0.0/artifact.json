@@ -1,20 +1,12 @@
 {
   "name": "purchase-order-receipt-invoice-review-team",
-  "version": "1.0.0",
   "type": "agent-group",
-  "official_cli_version": "0.0.1",
-  "official_cli_ref": "c8ee4ef44be0453470114aa5a19f4e1017462907",
-  "archives": {
-    "wrapper": {
-      "path": "release/1.0.0/purchase-order-receipt-invoice-review-team-1.0.0-agent-group.zip",
-      "sha256": "414686b7b8c0bf7b7f4b2f7bc5bbe4ec591a2b10747556dea664c368c9642705"
-    },
-    "native": {
-      "path": "test-packages/purchase-order-receipt-invoice-review-team-1.0.0-native.zip",
-      "sha256": "0930f454709b850400da76d3d09b087a789a84f31f566f320779d5525b668bc3"
-    }
-  },
+  "version": "1.0.0",
+  "display_name": "采购三单核对专家团",
+  "zip": "purchase-order-receipt-invoice-review-team-1.0.0-agent-group.zip",
+  "sha256": "270b9345007b72dc177c3618253c783c7d431f4b5c0c206794243c17e2a8f645",
   "payload_sha256": {
+    "README.md": "365c9c0b6c481421ee8545ff76697d83cfc73fbb25c499cb63f6317d3213b268",
     "agents/intake/manifest.json": "7bd0ebddb5adfc1a325cf22bd92e5f487b2bdda4a27fc5929e42461675239769",
     "agents/intake/persona/intake.md": "fa9943633716e0d44e9acd97447ed4f857a3335935fbc32e12bf4398e3cf8803",
     "agents/intake/tools/three_way_tool.py": "1ade07b2103d6e4d344d401505848008e7165cfc9ed8afac1ea5b8effb488244",
@@ -33,11 +25,14 @@
     "examples/review_rules.json": "b368e517ed0f6aff84dd71390709b4ffd706691d764833c28abc41f2d9b013fc",
     "examples/supplier_invoices.csv": "dbb8a7ee26287ec17b3fe20a989d2a43088430c3638db45536933728d5fb3f0d",
     "manifest.json": "0ae5741f50819cf4640a735909737c3ec2194c6a130b8a32f2412d54e0301599",
-    "README.md": "365c9c0b6c481421ee8545ff76697d83cfc73fbb25c499cb63f6317d3213b268",
     "scripts/review.py": "d8d0c6495539e0b1d8bb4e64f21fd52f649127a8dda732ed740b37f5add0f64a",
     "scripts/review_tools.py": "da564d5cecc620102f178860cb72fbfc4892854d1fa24138052215ec95504bbe",
     "skills/three-way-evidence/SKILL.md": "5559492d63a96c8a3d721d866e82b49c3d99b7c52e41fcc7cbfc660ce5fda717"
   },
-  "source_review_sha256": "9b791c355d2a5f8e8b18a7f0cca1f200f66dbc514819e82544c9cad466a8f155",
-  "test_report_sha256": "bc500203dc5bca7fc790e034b50d4a8d1fb8c3b66bbddae042e2f40f118897ab"
+  "hub_asset_id": "74433b0a7a904ed59f5d58a262a3dcb9",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/74433b0a7a904ed59f5d58a262a3dcb9?version=1.0.0",
+  "hub_download_sha256": "cb609baf037ef523799724d3f4382560d2b145052f9889c313f7d9b32f854517",
+  "hub_icon_sha256": "32e76b03910efcf2ec3f992308585d992d2517ad2ef137669123fdb4ee25a69d",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07"
 }

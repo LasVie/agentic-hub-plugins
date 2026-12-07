@@ -1,12 +1,13 @@
 {
-  "schema_version": 1,
-  "asset_id": "repo:agent-plugin:anidoodle",
-  "type": "agent-plugin",
   "name": "anidoodle",
+  "type": "agent-plugin",
   "version": "1.0.0",
+  "display_name": "手绘交互工坊",
   "zip": "anidoodle-1.0.0.zip",
-  "sha256": "3c65b279a759f26bdd7266a03d0e32380d141475f2acb8192e1a704899e7a172",
+  "sha256": "639d6b716b16de1f5dae496437ec55851955136106d41669cbc966ce09c95760",
   "payload_sha256": {
+    "README.md": "d28e99883008fb8dcb4de1dbe0f44eb52dcc24a49135c73e0e0f0cee994d1eca",
+    "THIRD_PARTY_NOTICES.md": "a45434bf08b6ffbce69ff3ea2358e6a33668b526d8bfe857483289ee3040dba3",
     "engine/art.js": "95132256f4f64e6bd20000f9211cd197db9f1b56d4109e5e3ca097de29550130",
     "engine/build-inputs.json": "c23e7575fa01375e3b3045afd8b48b94b7151bc3d6d8dccbd88928d3ec5bdba2",
     "engine/build.mjs": "3927d01c24deeb68f4595771b47a2c6584d5f897114ab873702e18cf5628de33",
@@ -24,14 +25,21 @@
     "licenses/anidoodle/LICENSE": "52470b5f684dde202910fbeef20ae4f4da8534c679492c0e9903470c26802aa0",
     "licenses/anidoodle/NOTICE": "302e06ead6aed0bba06dc2c1fe9dc82f0be972b4241094e03bd8c4f06aa45700",
     "licenses/esbuild/LICENSE": "b40ec5baec7bb34fa5b1c09521fa3cd52d5fad7adafed74932a2010d3612a681",
-    "manifest.json": "934ed0f4b023857c9d8a86ff52bdc7645d9a05a4f961377e177fc6c98ed441c6",
-    "README.md": "d28e99883008fb8dcb4de1dbe0f44eb52dcc24a49135c73e0e0f0cee994d1eca",
+    "manifest.json": "aeec4b219082a63afa9268fd1b8038acd38cca8eda03070a8267855972cb2926",
     "runtime.py": "291b7377c82e73f3084977c69dd1469c9c34bd62ca508be092976b2a083e0da7",
     "skills/anidoodle/SKILL.md": "e827408bedd71349f892003e1f78c20db57dc9702048580f6dce0ef8d7b87b27",
-    "THIRD_PARTY_NOTICES.md": "a45434bf08b6ffbce69ff3ea2358e6a33668b526d8bfe857483289ee3040dba3",
     "tools/art_tool.py": "1eb24667451bd465fc6668d5b002ef90e4b705970e75164580c5567967e3b4b5"
   },
-  "provenance_mode": "ported",
-  "source_review_sha256": "093097b53837ba4ba1e537dbcbbfdef366d668ce82dce7b2d3d77add67daba48",
-  "functional_test_report_sha256": "131eecc24bbaba41229b3df7f5a41fb8676e4d0e521bd44fd5289e9b658b9c4d"
+  "hub_asset_id": "be266de04c18468ba938bf754179aad7",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/be266de04c18468ba938bf754179aad7?version=1.0.0",
+  "hub_download_sha256": "3cf50b67d1cdc20f0cad6b5652dbba0b36abab9e725edf6e8b044608f3e03bb4",
+  "hub_icon_sha256": "0c17cf63b782ab3579b22acca28b12bcc1db3c039b06c380977eafcc167f5373",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07",
+  "tested_source_handoff": {
+    "version": "1.0.0",
+    "sha256": "3c65b279a759f26bdd7266a03d0e32380d141475f2acb8192e1a704899e7a172",
+    "source_review_sha256": "093097b53837ba4ba1e537dbcbbfdef366d668ce82dce7b2d3d77add67daba48",
+    "functional_test_report_sha256": "131eecc24bbaba41229b3df7f5a41fb8676e4d0e521bd44fd5289e9b658b9c4d"
+  }
 }

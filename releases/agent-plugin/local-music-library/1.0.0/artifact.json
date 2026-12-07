@@ -1,11 +1,10 @@
 {
-  "schema_version": 1,
-  "asset_id": "repo:agent-plugin:local-music-library",
-  "type": "agent-plugin",
   "name": "local-music-library",
+  "type": "agent-plugin",
   "version": "1.0.0",
+  "display_name": "本地音乐库",
   "zip": "local-music-library-1.0.0.zip",
-  "sha256": "5c32cc0f4068d75272e00bff309b84a9b98c279d469d8c636d96960ca5e8408f",
+  "sha256": "654a81a1b6defad84641f3cc52c98234d5f681b3912c6e680d0c1a19c953c0e8",
   "payload_sha256": {
     "README.md": "a58ae55c7aac92655fdaf42c2817ae32c41d8148c91e73093481d4f2de02f7c3",
     "THIRD_PARTY_NOTICES.md": "eb636324142024e9f684051fdd2ab42a7bcedd3a8d2be1289a010a8ab03e6db5",
@@ -22,7 +21,16 @@
     "tools/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
     "tools/music_tool.py": "9977c2d0c3627a1deb05fa883bb6bfbdd1edfc3acc1fc3e6d10df4c638927f43"
   },
-  "provenance_mode": "ported",
-  "source_review_sha256": "7c9dc22f566a9969764261dd1b47e7dfcfc44d883290918d1a005449c49bb601",
-  "functional_test_report_sha256": "69d72b851c9b45667b292603fe32a333e621affecf27103ce249df37a500b46c"
+  "hub_asset_id": "7281e6d5062646b1ad564731fa6eeb0e",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/7281e6d5062646b1ad564731fa6eeb0e?version=1.0.0",
+  "hub_download_sha256": "5cf3fab7335436518784fe05a8b3b88863213983ca831fe32723904d65ac9cc3",
+  "hub_icon_sha256": "8d1c8513e3f66eef0649f968ce94f185f22dcdcb3d1dd1df7b65b42e7a748ce1",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07",
+  "tested_source_handoff": {
+    "version": "1.0.0",
+    "sha256": "5c32cc0f4068d75272e00bff309b84a9b98c279d469d8c636d96960ca5e8408f",
+    "source_review_sha256": "7c9dc22f566a9969764261dd1b47e7dfcfc44d883290918d1a005449c49bb601",
+    "functional_test_report_sha256": "69d72b851c9b45667b292603fe32a333e621affecf27103ce249df37a500b46c"
+  }
 }

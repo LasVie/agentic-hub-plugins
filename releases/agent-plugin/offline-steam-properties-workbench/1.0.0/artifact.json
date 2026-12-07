@@ -1,11 +1,10 @@
 {
-  "schema_version": 1,
-  "asset_id": "repo:agent-plugin:offline-steam-properties-workbench",
-  "type": "agent-plugin",
   "name": "offline-steam-properties-workbench",
+  "type": "agent-plugin",
   "version": "1.0.0",
+  "display_name": "离线水与蒸汽物性工作台",
   "zip": "offline-steam-properties-workbench-1.0.0.zip",
-  "sha256": "39e40862077801745b45da9140b203e4ec36671d43f646d11255ded05866b2e7",
+  "sha256": "df45f3c93beb59c705c7bfd1c1caeff611638c4a675fa726a9f395d32a226a38",
   "payload_sha256": {
     "README.md": "8e48e24679096a893486612ff561726987ce29ab3128d4e85bc3893547b27902",
     "THIRD_PARTY_NOTICES.md": "b6b3b920bac8520e1192c9ee633b1c66b98ea2c51862ca9b4d476484810d5a14",
@@ -61,7 +60,16 @@
     "web/style.css": "49e056f46905c08f728b51ad7a45742f73e754f2a849a7993f112834afee53bc",
     "web/ui_helpers.mjs": "b84ded87335522cfbb31fd876db4c90cb578e0be3ef622ac999bc879c786478b"
   },
-  "provenance_mode": "ported",
-  "source_review_sha256": "2cf0d64e7b77128b6d053048309ca1aea6292b76b6cf0d7aef173b4e4b34e3ed",
-  "functional_test_report_sha256": "0dbe3666056e066425d9aa0c38d5af0e4b338220689cd9cb003932dae72d02e9"
+  "hub_asset_id": "9f8780a649c541a69ec78cff5b7e9ccb",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/9f8780a649c541a69ec78cff5b7e9ccb?version=1.0.0",
+  "hub_download_sha256": "5ec0425537b447cc6c606b842aba02be3b705304048ccfd67f3543e59ab96505",
+  "hub_icon_sha256": "b398318ffe932f8e575fb2eae434ad170c614fb721867d6bbddbf438428e429a",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07",
+  "tested_source_handoff": {
+    "version": "1.0.0",
+    "sha256": "39e40862077801745b45da9140b203e4ec36671d43f646d11255ded05866b2e7",
+    "source_review_sha256": "2cf0d64e7b77128b6d053048309ca1aea6292b76b6cf0d7aef173b4e4b34e3ed",
+    "functional_test_report_sha256": "0dbe3666056e066425d9aa0c38d5af0e4b338220689cd9cb003932dae72d02e9"
+  }
 }

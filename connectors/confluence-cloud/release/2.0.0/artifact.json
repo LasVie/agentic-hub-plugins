@@ -4,7 +4,7 @@
   "version": "2.0.0",
   "display_name": "Confluence 连接器",
   "zip": "confluence-cloud-2.0.0.zip",
-  "sha256": "9d95b1bff98f85168505be913f500a79fe4b2683358b09793c8008f8047c0e80",
+  "sha256": "f07a382a036cfab4e937e38498e0804c57cd6c21963bb93ad6e0da76cdb6b973",
   "payload_sha256": {
     "README.md": "19af213b446be3716c913eee061887b340a20965636caada06a037d321716ce4",
     "THIRD_PARTY_NOTICES.md": "5186eaddedc06f3409c936f95766509a395d7f55db4ca6938749a6eb6133ba31",
@@ -17,11 +17,10 @@
     "skills/confluence-cloud-guide/scripts/login-bridge.cjs": "6951a15e5ac30dce57eac1d72d7a337a54b91d58be75d7b14de8d66731f988b0",
     "skills/confluence-cloud-guide/scripts/scope.cjs": "2c512c60390719fe7058cbd4c66651df3fa3d5d3cb96b23b3812c80f617656a0"
   },
-  "origin": "public Agentic Hub archive reconciliation",
   "hub_asset_id": "75dfb2ec593c4acb943997feebf35f79",
   "hub_url": "https://agentichub.openjiuwen.com/assets/75dfb2ec593c4acb943997feebf35f79?version=2.0.0",
-  "hub_publisher": "LasVie",
   "hub_download_sha256": "76fac68d2d8193df73282ed6f3aefef4b340cb33ffc61463f341b92cf71db272",
-  "verified_on": "2026-12-07",
-  "archive_source": "wrapped official payload"
+  "hub_icon_sha256": "beef99e63242a2aa2baa9d0bd03b7297bee73a40a94887a9f8d7c31604e53b9c",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07"
 }

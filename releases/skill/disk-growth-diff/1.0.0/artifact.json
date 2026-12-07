@@ -1,26 +1,24 @@
 {
   "name": "disk-growth-diff",
   "type": "skill",
-  "display_name": "磁盘空间增长对比",
   "version": "1.0.0",
+  "display_name": "磁盘空间增长对比",
   "zip": "disk-growth-diff-1.0.0.zip",
-  "sha256": "0a948bfd3dc2c2d44e934852ab675daa4346be7c994e7d382ab17019987e4bf3",
+  "sha256": "f5a0b6f69032f5b81b71624e252a0957a899e7c00f47ed49f622426fec2d02bd",
   "payload_sha256": {
-    "来源说明.md": "06d9cbc57da0075b3a4dc6bbea0e25fa61e9a2a2cd040459b9ef4bcb722c7739",
-    "skill_display.md": "37acd7a1e158da281f908fe80eff983f058c69be8db920ac2404e78963cf4845",
-    "examples/before.json": "7e76da2f27eb3d317add8b06e98477fc7490dee7993a2bdc2947606b6534d763",
-    "examples/after.json": "eedc4dee07237dd54325fb145cf7694693e5222fffdea8118eacd57eea64d708",
-    "scripts/run.py": "b82ac08dc9f1c75e4e846613d8e82e7261a765ce9f79cd6f2ab9346dfe3a54c0",
-    "scripts/common.py": "bec46408945f7483c735ccab63fca8ccd099c12645d14afd147c5bf0f090e5aa",
     "SKILL.md": "380501a5c1973d4a471d176930c85793b3d5b9ad18a78ea43e13d466a178b492",
-    "assets/icon.png": "c1a24300d337cdaa7c79e8d7ce485d7aa0dad85f6b91bf4adff8ed856aa6f550"
+    "assets/icon.png": "c1a24300d337cdaa7c79e8d7ce485d7aa0dad85f6b91bf4adff8ed856aa6f550",
+    "examples/after.json": "eedc4dee07237dd54325fb145cf7694693e5222fffdea8118eacd57eea64d708",
+    "examples/before.json": "7e76da2f27eb3d317add8b06e98477fc7490dee7993a2bdc2947606b6534d763",
+    "scripts/common.py": "bec46408945f7483c735ccab63fca8ccd099c12645d14afd147c5bf0f090e5aa",
+    "scripts/run.py": "b82ac08dc9f1c75e4e846613d8e82e7261a765ce9f79cd6f2ab9346dfe3a54c0",
+    "skill_display.md": "37acd7a1e158da281f908fe80eff983f058c69be8db920ac2404e78963cf4845",
+    "来源说明.md": "06d9cbc57da0075b3a4dc6bbea0e25fa61e9a2a2cd040459b9ef4bcb722c7739"
   },
-  "market_icon_sha256": "c1a24300d337cdaa7c79e8d7ce485d7aa0dad85f6b91bf4adff8ed856aa6f550",
-  "source_path": "skills/disk-growth-diff",
   "hub_asset_id": "48ba7a8afd5d4c04bd9b61742d2a4521",
-  "hub_url": "https://agentichub.openjiuwen.com/assets/48ba7a8afd5d4c04bd9b61742d2a4521",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/48ba7a8afd5d4c04bd9b61742d2a4521?version=1.0.0",
+  "hub_download_sha256": "f08a4907f0b5df4d7360a0444522e4af948079da7995f95cfed6a3f0503ad435",
+  "hub_icon_sha256": "f4368cab50c6f7e203e0f7871d9e70ba6e75a4a56e275032600e8b6b5665f048",
   "hub_publisher": "LasVie",
-  "origin": "Original complete archive fetched from Agentic Hub and verified against its official download SHA-256.",
-  "safari_form_checksum_sha256": "0a948bfd3dc2c2d44e934852ab675daa4346be7c994e7d382ab17019987e4bf3",
-  "safari_form_checksum_matches_hub": true
+  "verified_on": "2026-12-07"
 }

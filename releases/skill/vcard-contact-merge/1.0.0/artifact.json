@@ -1,26 +1,24 @@
 {
   "name": "vcard-contact-merge",
   "type": "skill",
-  "display_name": "离线通讯录合并去重",
   "version": "1.0.0",
+  "display_name": "离线通讯录合并去重",
   "zip": "vcard-contact-merge-1.0.0.zip",
-  "sha256": "cd16d4e1b0592d009f2f720f409e49c2f29e076bafba61fe87e43ab76b4a60bf",
+  "sha256": "b04fc210b1a857a62517b234fd7069fca5efc893970f0d45d194db2deb7e11e0",
   "payload_sha256": {
-    "来源说明.md": "bec96bfdcec0ca274c6f5ecf2f38e743a72f364ba928a7cef129edee9116d61b",
-    "skill_display.md": "845eca0fac9cdbb15166a840f46eed9c400788837412cba127071c58d3dc31f1",
+    "SKILL.md": "d1cfd2ef48ff85a6b2ab45de4d0ad0521e4f4c1c56f1ba93253e61635d51bd63",
+    "assets/icon.png": "ba342d7cd9dc60b23e7e584d7cc3a4ba16798c17abf59e59837a909a35b588bb",
     "examples/one.vcf": "80b5d797e903acef4802101564c8e1f73a5acdd2b64269052919a720f0faff67",
     "examples/two.vcf": "09b5035e1e4a840c31289dbcdedf46f9f64b620eb42e57593e60208ed90c6a17",
-    "scripts/run.py": "144f2c0b1191f15460f569d19f1d25c6d44facaa05ff2ae301d06cdf04cf6461",
     "scripts/common.py": "bec46408945f7483c735ccab63fca8ccd099c12645d14afd147c5bf0f090e5aa",
-    "SKILL.md": "d1cfd2ef48ff85a6b2ab45de4d0ad0521e4f4c1c56f1ba93253e61635d51bd63",
-    "assets/icon.png": "ba342d7cd9dc60b23e7e584d7cc3a4ba16798c17abf59e59837a909a35b588bb"
+    "scripts/run.py": "144f2c0b1191f15460f569d19f1d25c6d44facaa05ff2ae301d06cdf04cf6461",
+    "skill_display.md": "845eca0fac9cdbb15166a840f46eed9c400788837412cba127071c58d3dc31f1",
+    "来源说明.md": "bec96bfdcec0ca274c6f5ecf2f38e743a72f364ba928a7cef129edee9116d61b"
   },
-  "market_icon_sha256": "ba342d7cd9dc60b23e7e584d7cc3a4ba16798c17abf59e59837a909a35b588bb",
-  "source_path": "skills/vcard-contact-merge",
   "hub_asset_id": "e81d89d983ec47049e2aaa52f4119026",
-  "hub_url": "https://agentichub.openjiuwen.com/assets/e81d89d983ec47049e2aaa52f4119026",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/e81d89d983ec47049e2aaa52f4119026?version=1.0.0",
+  "hub_download_sha256": "0e09d83e792f62413b0060a4e5c8b2533ea9c1b59c8f58fee774a12aa82073b8",
+  "hub_icon_sha256": "38204474c1a53ae06ede31ab28c0d822bbdac568eec0fda8be7a99901d8840fa",
   "hub_publisher": "LasVie",
-  "origin": "Original complete archive fetched from Agentic Hub and verified against its official download SHA-256.",
-  "safari_form_checksum_sha256": "23c576159691ef1d6eee35e9af512c35a0352146f10ba74f1b4d1eeff2d8bdd9",
-  "safari_form_checksum_matches_hub": false
+  "verified_on": "2026-12-07"
 }

@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "display_name": "离线国际象棋分析工作台",
   "zip": "offline-chess-analysis-workbench-1.0.0.zip",
-  "sha256": "7a9fed7dc12f4417ed67d7250ec292d215f66c8d6f5f5136a1b82fdb21d3f41f",
+  "sha256": "222ff1852218b6648bb5ee55026cae983cefa9d5d3bd1602de94ebb5409d9931",
   "payload_sha256": {
     "README.md": "54417ebdbe68a65deb64c232dd688096a2f85bdec977abf00d14f59caaee75c9",
     "THIRD_PARTY_NOTICES.md": "d85e51c87af514fdbdbe744fc868f0334c0804bbaabf937cb2800cf854e758f7",
@@ -216,11 +216,16 @@
     "web/model.js": "9c98f1b314df03353d575c8071bc9fbc6c56f6ade0619cf9a91ab1736861e099",
     "web/style.css": "e607208e934d6d2c1efb787a275afa06ea8c87f05f9f9044b83dafff13c41db3"
   },
-  "origin": "public Agentic Hub archive reconciliation",
   "hub_asset_id": "ce4aae606a654a41b78be55a92a9dd57",
   "hub_url": "https://agentichub.openjiuwen.com/assets/ce4aae606a654a41b78be55a92a9dd57?version=1.0.0",
-  "hub_publisher": "LasVie",
   "hub_download_sha256": "0e3ef89ac02e32c579413412e231bb948d1e92dc4d635a2fe1f8326c25da288a",
+  "hub_icon_sha256": "61c71b4ad9ffd6bb5c0d17a1377ce3d77c424840eb91b4c09a07137aad3ff2ee",
+  "hub_publisher": "LasVie",
   "verified_on": "2026-12-07",
-  "archive_source": "wrapped official payload"
+  "tested_source_handoff": {
+    "version": "1.0.1",
+    "sha256": "581bf7dccb464218a48a6a5d3ebfcd7c3386ef3685aa7a03a65b8e580daea513",
+    "source_review_sha256": "17771e56c68d77feaf2eebf0326882eda68213cf326cb8bb264e2ffd5ddb1604",
+    "functional_test_report_sha256": "8138290f8e317e3bff862c52cdfe056ed6529b04566e9120f873dfef0a179430"
+  }
 }

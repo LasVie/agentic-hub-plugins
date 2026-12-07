@@ -4,7 +4,7 @@
   "version": "2.0.0",
   "display_name": "Google 幻灯片连接器",
   "zip": "google-slides-2.0.0.zip",
-  "sha256": "35a609f13525fac728dcb98703ca9ce424bbe34bad2fda5f35688dc9da56b1b4",
+  "sha256": "6a2c50b401e4f3a9c2f03d3610032b7a23972acaecbf1baa7b45ac99887624d9",
   "payload_sha256": {
     "README.md": "b498fd810385cd9909f28b412d949eb4b4948dccefc2e9ab4a39ae9c020425d0",
     "gws-runtime.cjs": "66591795f4a2b63524f37d011161ab474e958c1d8fdcdc9af03993b8e2dfc152",
@@ -18,11 +18,10 @@
     "skills/google-slides-guide/SKILL.md": "aaadce3f54b2cab2c2bab7390b4d0363e3e5a1724b064f4905015adb67b6ba7b",
     "slides.cjs": "893d2a54e2650bf934cf91226850349274fbb95f8ddb85d4d1920d6519b5b4bc"
   },
-  "origin": "public Agentic Hub archive reconciliation",
   "hub_asset_id": "8147fe3401c74d5c9214294df92aaea3",
   "hub_url": "https://agentichub.openjiuwen.com/assets/8147fe3401c74d5c9214294df92aaea3?version=2.0.0",
-  "hub_publisher": "LasVie",
   "hub_download_sha256": "79a59b93dcb19ba3f7a14a5379c5525217306e60c22907f4319ee72395c7753d",
-  "verified_on": "2026-12-07",
-  "archive_source": "verified upload wrapper"
+  "hub_icon_sha256": "3d432d239cbc95d93a1f69bf19a5afc74edddeef858a542d0425d86e96a3f8ac",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07"
 }

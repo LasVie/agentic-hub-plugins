@@ -4,7 +4,7 @@
   "version": "2.0.0",
   "display_name": "Jira Cloud 连接器",
   "zip": "jira-cloud-2.0.0-agent-mcp.zip",
-  "sha256": "7d93ccab6a8e8befee3da49e15e5382e2d6cc7346ea78dd336f7f8ba787a56a5",
+  "sha256": "e0c555ade0f393f44cc6c917bee53baa7e3176dfdfe6c390355e3839e7a9324a",
   "payload_sha256": {
     "README.md": "2e4f60d3e516cebff35b660e92260c9acf6f90248174a8b23a719e4992f493f7",
     "THIRD_PARTY_NOTICES.md": "0a00266ab3a780f7f27b3c25997561cdc397344e801189671ae97e2c82fe6769",
@@ -17,11 +17,10 @@
     "skills/jira-cloud-guide/scripts/login-bridge.cjs": "9b1a31dc71994703d4b6de6f84dcdb5a1f5286335f99cabbd6c37a8a0d541903",
     "skills/jira-cloud-guide/scripts/scope.cjs": "3e46ff2cc64d5c6d125a1476896426bec550ccf71c0761688806c137e06be5f0"
   },
-  "origin": "public Agentic Hub archive reconciliation",
   "hub_asset_id": "bbd78853ec0b4114856c4503da016592",
   "hub_url": "https://agentichub.openjiuwen.com/assets/bbd78853ec0b4114856c4503da016592?version=2.0.0",
-  "hub_publisher": "LasVie",
   "hub_download_sha256": "ce2455e85c1cfc2e4ef1ed16451062c76192ec23ff067d3636f56643b62825a6",
-  "verified_on": "2026-12-07",
-  "archive_source": "verified upload wrapper"
+  "hub_icon_sha256": "a1fcaee16fa7f962a4b81286bb8678fcc62232bde5c7c023305da9f215d4f11f",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07"
 }

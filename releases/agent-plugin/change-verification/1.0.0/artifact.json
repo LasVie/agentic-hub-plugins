@@ -1,16 +1,15 @@
 {
-  "schema_version": 1,
-  "asset_id": "repo:agent-plugin:change-verification",
-  "type": "agent-plugin",
   "name": "change-verification",
+  "type": "agent-plugin",
   "version": "1.0.0",
+  "display_name": "变更影响与回归检查台",
   "zip": "change-verification-1.0.0.zip",
-  "sha256": "e1ca8c8f2ef5e27f518f950fbf62b6da041bc32db118e3d9cde058d74a31faaa",
+  "sha256": "28eb19ffc0fb2b94cb25e8a923538ad5f737e3bdbbff67143d0a2651f68197dd",
   "payload_sha256": {
     "README.md": "005f29f2a2fd82a713b23288a22363c2ea4d4950828dbc8cc1417ec3b64a0d21",
     "THIRD_PARTY_NOTICES.md": "1f70da629753f01797d7d41736af47dd06c0af7fdbf7a4ecbf2f3dde8d0ff2ec",
     "licenses/dsh-tracescope/LICENSE": "da9c3ba5b56f1eddacc9eebe375b174b1cf03c0cd13ed303328e98954d480ea6",
-    "manifest.json": "7a965d00074b34ca7e14ddb0a807d3cbac6798e57cc9a42ea9156bda8d50eebc",
+    "manifest.json": "d3637db62c8823a6f6680e1b102094c9711aadd5a21ef2cfdc8d5acc973f77c9",
     "mcps/change-verification/mcp.json": "d4e70ac6339aa76c3e989cd784c73ee46d47beafa9069dc0b9cd1a90ce420992",
     "runtime/engine.mjs": "e19d20acec713433584529e7b0de113004f3e129a4ffd78d97d39a8fa0873705",
     "runtime/export.mjs": "2f1dbed81060f3a94e4322967e596fe990565552187a6d5f54c94eba47522228",
@@ -33,7 +32,16 @@
     "vendor/skip-paths.js": "36b7456d096e1a222df2780be98708ef17a280990fabd515ebdef81172ae80df",
     "vendor/skip-paths.ts": "19b605c6c3fb76e766eee8d55850309c8965e00f2fdddc183dd1cf51b51e008d"
   },
-  "provenance_mode": "ported",
-  "source_review_sha256": "f7a239522a2b4ca31d29ce301bd4dd63fa40b612810e8476cf9f8e443d20af1a",
-  "functional_test_report_sha256": "e3bb5a52ff0f54d46adf1e33a4f863f301f8d64e2b4d40c92fead5fae3de8107"
+  "hub_asset_id": "3a8b090df21849f8b566b7ba0da33879",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/3a8b090df21849f8b566b7ba0da33879?version=1.0.0",
+  "hub_download_sha256": "80c6ade2e77d49d4c4c9d1ed2f6606fb340d0ee58411f4f32f4288d23e3baf03",
+  "hub_icon_sha256": "0adfd1db1db54efee907482c7e53220ebfe14fe63c5139a6a0ab7dd519b4943d",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07",
+  "tested_source_handoff": {
+    "version": "1.0.0",
+    "sha256": "e1ca8c8f2ef5e27f518f950fbf62b6da041bc32db118e3d9cde058d74a31faaa",
+    "source_review_sha256": "f7a239522a2b4ca31d29ce301bd4dd63fa40b612810e8476cf9f8e443d20af1a",
+    "functional_test_report_sha256": "e3bb5a52ff0f54d46adf1e33a4f863f301f8d64e2b4d40c92fead5fae3de8107"
+  }
 }

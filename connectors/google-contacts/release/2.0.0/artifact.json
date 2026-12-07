@@ -4,7 +4,7 @@
   "version": "2.0.0",
   "display_name": "Google 联系人连接器",
   "zip": "google-contacts-2.0.0.zip",
-  "sha256": "8f3e6cbde3d1badb3b5b780fb2067a8ade6059b141d7b829320c6e17c406eda1",
+  "sha256": "8f67b2cebe076649fdfa3647887d248bfb8cb78af22086777f0d83d5784b8638",
   "payload_sha256": {
     "README.md": "3570a9cf9a4bbe3b77640006c1ed7abbd5c72342299255e1661d1b41a2be87f8",
     "contacts.cjs": "e1d5f5f3407b66648ca129de8736855e3ccd893eb4454497a8bbdf3b53fd58a0",
@@ -18,11 +18,10 @@
     "setup.html": "3f5f161867931be8bd87cbab7070b2d7586bd646ebf06e3f2de29d86de75e7cb",
     "skills/google-contacts-guide/SKILL.md": "12560c3b35ab8d33adb65394398169db13f1af683b813d5ecfc4725fd0026e70"
   },
-  "origin": "public Agentic Hub archive reconciliation",
   "hub_asset_id": "5ef9e46757884465b6fa34c3d8d5e3a5",
   "hub_url": "https://agentichub.openjiuwen.com/assets/5ef9e46757884465b6fa34c3d8d5e3a5?version=2.0.0",
-  "hub_publisher": "LasVie",
   "hub_download_sha256": "036fac7c2037bd203ad6bea5da9d0d26252f20b9c2647449bfe7fcb777028c50",
-  "verified_on": "2026-12-07",
-  "archive_source": "verified upload wrapper"
+  "hub_icon_sha256": "d41eb94c48b8eba9c8c49d66a582c779891f0ed3d8739f25f69af57a9bd0d0c4",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07"
 }

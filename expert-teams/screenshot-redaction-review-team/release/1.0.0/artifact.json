@@ -1,20 +1,10 @@
 {
-  "schema_version": 1,
-  "asset_id": "repo:agent-group:screenshot-redaction-review-team",
-  "task_id": "AH-20261126-screenshot-redaction-review-team",
-  "candidate_id": "Not Applicable",
-  "type": "agent-group",
   "name": "screenshot-redaction-review-team",
-  "display_name": "截图外发脱敏复核专家团",
+  "type": "agent-group",
   "version": "1.0.0",
+  "display_name": "截图外发脱敏复核专家团",
   "zip": "screenshot-redaction-review-team-1.0.0.zip",
-  "sha256": "929ab5af53203cc61f4e807becc1bcb85c49d1eb106ec5b253edf50b5a3fe3bd",
-  "zip_bytes": 20821,
-  "native_test_zip": "../../test-packages/screenshot-redaction-review-team-1.0.0-native.zip",
-  "native_test_zip_sha256": "378f693a26709fd353bdb4b49f37a204cff21f083a8e8c2f81abd9a1aacf3f2c",
-  "native_test_zip_bytes": 41168,
-  "plugin_yaml_sha256": "f96caa1b9c77c0543a21e16029e92c5371cd27ea13ac1027951d6b9e03213a6f",
-  "payload_file_count": 12,
+  "sha256": "56b42c25c00270f3baa05a2ac45812584d4928cd8af901bd813c20803ae8801c",
   "payload_sha256": {
     "README.md": "d6a40f9d8bfa10b2addced2ea3f901e20f6997b2996dcc4fe4dab4b40761979b",
     "agents/leader/AGENT.md": "b1596ffa6f55fde2c86a02cc3667fdc29d26584207c43c38e4b415d9a5695f75",
@@ -29,26 +19,10 @@
     "skills/screenshot-review/confirm.html": "14d30860046b55da90b283d522f3e13f9a12828afe5951421c5865365b6e4bfb",
     "skills/screenshot-review/scripts/review.swift": "d9fbcf1748a719b2ed5602213d1b5e8795059fe8a462f2bccfeb8c3275a563fa"
   },
-  "package_verification": {
-    "paths_types_sizes_ratios": "passed",
-    "native_wrapped_source_payload_equality": "passed",
-    "native_compression": "ZIP_STORED",
-    "canonical_compression": "official CLI ZIP_DEFLATED",
-    "reproducible_archive_timestamp": "2026-01-01T00:00:00"
-  },
-  "official_cli": {
-    "distribution": "openjiuwen-agentichub",
-    "version": "0.0.1",
-    "source_commit": "c8ee4ef44be0453470114aa5a19f4e1017462907",
-    "main_py_sha256": "f3a0e0bb46c67ad17689db44ab4d9ae5ddbf32391ed8e26a1671e770f0dfaaea",
-    "plugin_py_sha256": "7d100e423a033b42ae6f1c79b7063b01ebb55ef38beb63da6d85e027ca0f6568",
-    "commands": [
-      "python -B -m openjiuwen_agentichub.main validate CLEAN_STAGING",
-      "python -B -m openjiuwen_agentichub.main pack CLEAN_STAGING --output CLEAN_OUTPUT"
-    ]
-  },
-  "source_review_sha256": "01a55342278f1f1a2b8303dcc381883e02c0d39781a1c90ed15f01ef35414aa2",
-  "functional_test_report_sha256": "873dd537b9b083a58ecc70e60cec8720b848989b945f216ada26570392abbcdf",
-  "provenance_sha256": "bf37afb27766d11a090a42bfe0d60a1410cd06f5fe5a86b517590a77bf89c9b7",
-  "provenance_mode": "native"
+  "hub_asset_id": "bba6d6f505404d4ca02975824bc5d21c",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/bba6d6f505404d4ca02975824bc5d21c?version=1.0.0",
+  "hub_download_sha256": "431a508398b327123567f77d97b30f16ed61009f5208098f3150ca09eeb889ce",
+  "hub_icon_sha256": "1837264f2ffc5b68012dde25875ecbde7c45f2820acae905623153ce2def3d9e",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07"
 }

@@ -4,7 +4,7 @@
   "version": "2.0.0",
   "display_name": "Google 日历连接器",
   "zip": "google-calendar-2.0.0.zip",
-  "sha256": "a197c72ee9cc8a520fb29435b65101c7fc92961b10c62a9a96cc1c14ba5f5eb3",
+  "sha256": "ab1ce3fed4fc98f039076b5bf7dfefe9063a5c46ec90d3078259bb945e231224",
   "payload_sha256": {
     "README.md": "a9f91b3faa322fc7105d27a630f96582b13e51bf45ed11fa4da5fc37bccd9929",
     "calendar.cjs": "9c1b60fb8ee0335f23e36a1ad75115241b77a9be402ed521ba65cc606c436603",
@@ -18,11 +18,10 @@
     "setup.html": "04bd043e43f3c8852fa98b81c14cc7d4236ca422bb772605df99e86f6166a1a8",
     "skills/google-calendar-guide/SKILL.md": "3d20511e8a595e529383ad717189c8a681c968cf1791d5b64cc49a82275af72b"
   },
-  "origin": "public Agentic Hub archive reconciliation",
   "hub_asset_id": "ebb31a58279e4d34917f7d40869f469e",
   "hub_url": "https://agentichub.openjiuwen.com/assets/ebb31a58279e4d34917f7d40869f469e?version=2.0.0",
-  "hub_publisher": "LasVie",
   "hub_download_sha256": "f637b07409aee0d0611b96dcac43dffeed1119c2bc355fc2fb5eef7202ec2b16",
-  "verified_on": "2026-12-07",
-  "archive_source": "verified upload wrapper"
+  "hub_icon_sha256": "4734a49a934c276bf15267c2520c29f6baa7ef370f9bc51ebef26e46c5eace8e",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07"
 }

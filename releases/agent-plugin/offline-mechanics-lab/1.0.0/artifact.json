@@ -1,11 +1,10 @@
 {
-  "schema_version": 1,
-  "asset_id": "repo:agent-plugin:offline-mechanics-lab",
-  "type": "agent-plugin",
   "name": "offline-mechanics-lab",
+  "type": "agent-plugin",
   "version": "1.0.0",
+  "display_name": "离线力学实验室",
   "zip": "offline-mechanics-lab-1.0.0.zip",
-  "sha256": "b69f0177931df25d7103aede52ac8e2177cc5e8e5ff252d36ac48edd724f758b",
+  "sha256": "eb9071a2fb1827746ee652a65dc5a3c7f282774ccbcbe03b281af8c0c3531595",
   "payload_sha256": {
     "README.md": "fccc25b1ac13282bc5aa25b7e9a7a723a7fc5cdda3ba94ba12f1f588e997bd41",
     "THIRD_PARTY_NOTICES.md": "d0ec865edcfa6dce08d622a9d89b673a38f3ecfcb84bb803cebec6fcf51a76df",
@@ -21,7 +20,16 @@
     "skills/mechanics-lab/SKILL.md": "10a3952e31e856f7bcf843103c8c6c4d23727e7ce1f273a1fc54f6c28dd38b3d",
     "tools/mechanics_tools.py": "e5b4afb19d6ad1c87958a670b15a4bbe0630986565f3c7c00a5660bd66cd41dc"
   },
-  "provenance_mode": "ported",
-  "source_review_sha256": "892e68e76f7318eb8fb5d93b64480bfbcf47e621401603ac2889360064bfdec2",
-  "functional_test_report_sha256": "1a2608cbc1ef385a925e416565c70e93feaee551ff652b9f56863fec665fad83"
+  "hub_asset_id": "1af7f1ef134349fdbfb155bf7f0bb38e",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/1af7f1ef134349fdbfb155bf7f0bb38e?version=1.0.0",
+  "hub_download_sha256": "e300f4b6653639c36bc74daa1c83964fd6d35c93e5d707012904a6d6b7b9cde1",
+  "hub_icon_sha256": "8727b32a0072998bfe96d5cb94d383f03919ed6602f11a0340cfa666f47dbb83",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07",
+  "tested_source_handoff": {
+    "version": "1.0.0",
+    "sha256": "b69f0177931df25d7103aede52ac8e2177cc5e8e5ff252d36ac48edd724f758b",
+    "source_review_sha256": "892e68e76f7318eb8fb5d93b64480bfbcf47e621401603ac2889360064bfdec2",
+    "functional_test_report_sha256": "1a2608cbc1ef385a925e416565c70e93feaee551ff652b9f56863fec665fad83"
+  }
 }

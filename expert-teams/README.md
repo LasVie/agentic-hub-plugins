@@ -10,7 +10,7 @@ An Expert Team is a complete **AgentGroup** package: a Leader, complementary mem
 - Repository `asset.json.type` / Hub wrapper `runtime.type`: **`agent-group`**. Native root `package_type`: **`agent_group`**.
 - `manifest.name = asset.json.name = plugin.yaml.name = native directory name`. Group versions use `x.y.z` and match metadata/wrapper. Tracker Component Type stays **`Expert Team`** under the existing live options.
 - Keep optional development `src/`, `tests/` and `evidence/<version>/` outside the native payload. Commit wrapped delivery ZIPs and artifact records in `expert-teams/<slug>/release/<version>/`. Generate native installation/test ZIPs locally only when needed; do not commit them or their companion manifests.
-- The previously approved `teams/pc-build-team/` source has moved here without payload or ZIP changes. Its 0.2.1 native release remains at `expert-teams/pc-build-team/release/0.2.1/`, using its recorded hash and approval. Do not create a second asset/task or replace that package because of this move.
+- The PC Build Team retains its original task and approval evidence after the source move. Its current package is listed in the [public index](../published/README.md).
 
 ## Package composition
 
