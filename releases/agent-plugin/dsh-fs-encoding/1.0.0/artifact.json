@@ -1,0 +1,23 @@
+{
+  "name": "dsh-fs-encoding",
+  "type": "agent-plugin",
+  "version": "1.0.0",
+  "display_name": "文件编码守护",
+  "zip": "dsh-fs-encoding-1.0.0.zip",
+  "sha256": "40a4e113470cd50c6142f5f9595a6509aa2409b5561dfda55f2ba0afff925e53",
+  "payload_sha256": {
+    "README.md": "ad0da52ef4f38ab156e192ddc30374b5e0164b7e575f0ce2dfc664af70d25eb8",
+    "THIRD_PARTY_NOTICES.md": "795e7f9c620372808670c2aaecdce8fdffa746d70540fec1c43ea203190b08ef",
+    "licenses/dsh-fs-encoding/LICENSE": "8c51d3cf6410e7e7ebb17a5f831723380541b33393f20a8ce9c711f1998cce06",
+    "manifest.json": "679c8460682ef29ac40d056253147d4939126379d6e24ca203e66ef857914932",
+    "skills/fs-encoding/SKILL.md": "9ec7d837f6f1a3456cc06bd56bac671db66718956777bbc23a0973c776e12e8c",
+    "tools/fs_encoding.py": "5bec38556bf488dc76a1983904a90aa76389c914cb261c5d0680ae02616db81e"
+  },
+  "origin": "public Agentic Hub archive reconciliation",
+  "hub_asset_id": "efbc7ec9f1ca470fbb34a2e356bdfdfc",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/efbc7ec9f1ca470fbb34a2e356bdfdfc?version=1.0.0",
+  "hub_publisher": "LasVie",
+  "hub_download_sha256": "2204f72a7e146ddec3877c5af09baf6b854f6feb3891bfe9d2877122800ab95e",
+  "verified_on": "2026-12-07",
+  "archive_source": "wrapped official payload"
+}

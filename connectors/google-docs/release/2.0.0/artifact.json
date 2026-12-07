@@ -1,0 +1,28 @@
+{
+  "name": "google-docs",
+  "type": "agent-mcp",
+  "version": "2.0.0",
+  "display_name": "Google 文档连接器",
+  "zip": "google-docs-2.0.0.zip",
+  "sha256": "c917d59e2e9fa629b70c934d45a7e15bfe1f05a2dfd4a24d0f3a22955780fe14",
+  "payload_sha256": {
+    "README.md": "d79d810d378c45db43d5be226862b9c41d92717e9b316e791f7c7cb710f5a57c",
+    "docs.cjs": "293cf5a9a5281674408869213f0e82a3a6a1c7fa8bfc8d5eaf361cffbffc75ed",
+    "gws-runtime.cjs": "ee4a59584ee4ecf7dfa7d10baa89be90e3408ad58698fd8dc3a2b2bef1fbfaad",
+    "icon.png": "4e31fbb79725a4f88eecb919771ce33f7ac0389f5f84b59d82434061aeb8abfd",
+    "manifest.json": "3a1ba781ff107932c8af520fcf1b798cb310d0672f58eab4f3e4105dfe6ca605",
+    "mcp.json": "2d704dd9b7f417bbed133d76a25e423716990c27ab3b0b14f81277efc088c377",
+    "oauth-card.cjs": "e7f1168f325da413612db8c505f91376d7ab43d9d1ad09acd3a7c475bebf2e01",
+    "platform.cjs": "5c469b644ba39717d84ed5b548b10af0f114145f7c422bda5eefc596352aea41",
+    "server.cjs": "35fbf876fe43b2e8a4c3735cd27362df088acdad73f8f3eabda6d09fe60b9235",
+    "setup.html": "b5b151a1d452abbc134cb2aafaf6be46ce8cb5a59dfe9f46293fa9d8a503879e",
+    "skills/google-docs-guide/SKILL.md": "c41d8a1657e5b00b62af6e6109bc6ed253b652be3e4ef438e66236998ab2c72b"
+  },
+  "origin": "public Agentic Hub archive reconciliation",
+  "hub_asset_id": "d1920449c0f14b0689591bb63bcc309d",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/d1920449c0f14b0689591bb63bcc309d?version=2.0.0",
+  "hub_publisher": "LasVie",
+  "hub_download_sha256": "bac00dc6f8314fc55805120162f47e4ef40b58f9c6d8a5709bd4d7a4774b2ddf",
+  "verified_on": "2026-12-07",
+  "archive_source": "verified upload wrapper"
+}

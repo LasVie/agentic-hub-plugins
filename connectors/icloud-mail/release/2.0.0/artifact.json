@@ -1,0 +1,23 @@
+{
+  "name": "icloud-mail",
+  "type": "agent-mcp",
+  "version": "2.0.0",
+  "display_name": "iCloud 邮件连接器",
+  "zip": "icloud-mail-2.0.0-agent-mcp.zip",
+  "sha256": "8f2a7716b1fc23f9a75048d1f9fd50a8fa04d8204b4bc7f2d82c654f4570dd7a",
+  "payload_sha256": {
+    "README.md": "547ac385f48d9c6c38d5ae31e06346aade7017337217d4a86b524d89531a554d",
+    "icon.png": "e0b9dd80c813b1aac2246e47634e20cf6b3513d4fdde621ffa85026e887be9d2",
+    "manifest.json": "b0454931f20eafd60592ffb20b08703c5c9e16b2d6c1d2f04858e8b23d145f8c",
+    "mcp.json": "0239b21f04d6ceb24c2df850a5621179fb58064fc073ae06abcdc046c410d8ea",
+    "skills/icloud-mail-guide/SKILL.md": "0e8e2ab3587451188a3011c818629a09dc6649559c37668bde51e3a908ae4e8b",
+    "token-schema.json": "7e53a524e33c3da0877c84d3c7ae3c461cde502d4b00f0ba23f67aeefc4c31d6"
+  },
+  "origin": "public Agentic Hub archive reconciliation",
+  "hub_asset_id": "3241e6ae6904404780b39ff7a75d15b7",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/3241e6ae6904404780b39ff7a75d15b7?version=2.0.0",
+  "hub_publisher": "LasVie",
+  "hub_download_sha256": "78d405a22472b1cf31267d6dade337d52134e42caab9a6ec548a8fffc93a8c49",
+  "verified_on": "2026-12-07",
+  "archive_source": "verified upload wrapper"
+}

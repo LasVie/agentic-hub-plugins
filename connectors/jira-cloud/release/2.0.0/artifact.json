@@ -1,0 +1,27 @@
+{
+  "name": "jira-cloud",
+  "type": "agent-mcp",
+  "version": "2.0.0",
+  "display_name": "Jira Cloud 连接器",
+  "zip": "jira-cloud-2.0.0-agent-mcp.zip",
+  "sha256": "7d93ccab6a8e8befee3da49e15e5382e2d6cc7346ea78dd336f7f8ba787a56a5",
+  "payload_sha256": {
+    "README.md": "2e4f60d3e516cebff35b660e92260c9acf6f90248174a8b23a719e4992f493f7",
+    "THIRD_PARTY_NOTICES.md": "0a00266ab3a780f7f27b3c25997561cdc397344e801189671ae97e2c82fe6769",
+    "cli.json": "6c8f1c59c450fb0162d915be24520d65505aec1b290653154fe401ffe2dec7b8",
+    "icon.png": "1db5048d57adcd0bfd50c6dd2a7f62e51e9689630c2dfb5f5af438c79c97df73",
+    "licenses/mcp-remote/LICENSE": "5514f48637fa1d8fed2256d12d322009a75962e6111370755fc5b20773db67ad",
+    "manifest.json": "f1bbc69fe39a92276aab99563ee603ae19c5d7cd155feaabdf9aef3c17d17c76",
+    "skills/jira-cloud-guide/SKILL.md": "eab5a974947700bab061b97b6047c3223155a74501fea0154cf928635ec110c1",
+    "skills/jira-cloud-guide/scripts/jira-cli.cjs": "40454d1e68d9f21570a475d78676d9b67936957a1286f963355d85511e734a14",
+    "skills/jira-cloud-guide/scripts/login-bridge.cjs": "9b1a31dc71994703d4b6de6f84dcdb5a1f5286335f99cabbd6c37a8a0d541903",
+    "skills/jira-cloud-guide/scripts/scope.cjs": "3e46ff2cc64d5c6d125a1476896426bec550ccf71c0761688806c137e06be5f0"
+  },
+  "origin": "public Agentic Hub archive reconciliation",
+  "hub_asset_id": "bbd78853ec0b4114856c4503da016592",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/bbd78853ec0b4114856c4503da016592?version=2.0.0",
+  "hub_publisher": "LasVie",
+  "hub_download_sha256": "ce2455e85c1cfc2e4ef1ed16451062c76192ec23ff067d3636f56643b62825a6",
+  "verified_on": "2026-12-07",
+  "archive_source": "verified upload wrapper"
+}

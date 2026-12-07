@@ -1,0 +1,27 @@
+{
+  "name": "gmail-readonly",
+  "type": "agent-mcp",
+  "version": "2.0.0",
+  "display_name": "Gmail 邮件连接器",
+  "zip": "gmail-readonly-2.0.0.zip",
+  "sha256": "9c1c4250434353097c0e84e0096b456be384d56879f0ebdda2f35451bdf09269",
+  "payload_sha256": {
+    "README.md": "53b32dc4e89632f4a944adf6ce278dc7f7b8f63a4f015be8550670688c810da7",
+    "gmail.cjs": "20013e1d300c15dec0fa2aab98311c5f7d2d998072458cf6490d4310533c58d7",
+    "icon.png": "325b67ce980a12e9020bd09714eb53b9f77a3128ef36a870ecc791b92b067e97",
+    "manifest.json": "c1a7453536fc28f6320657970905978dee60e956608512bdce3eb393db9667ab",
+    "mcp.json": "9aeb9fa7af9ca634dcbfbbafacee60820447bf2c320cf96646a339b3b16f841b",
+    "oauth-card.cjs": "0eee229c1e978a13375a8a12e0c4341ec837e1dd9ddc61e29dd8fac8eb05ef85",
+    "platform.cjs": "5c469b644ba39717d84ed5b548b10af0f114145f7c422bda5eefc596352aea41",
+    "server.cjs": "08a36fdc79cb32caf819507735c4f1e47fdc55f8750f8d206d61e35ab088a23e",
+    "setup.html": "5bdf5be60190ad2f0b15eee4449704bd6f5609f277a091ae3b87de64973abd3d",
+    "skills/gmail-gwscli-guide/SKILL.md": "e1328f2adf8db1ed072b66090d138d234d04c6a0112e3ae1bf6781ef4be33ae9"
+  },
+  "origin": "public Agentic Hub archive reconciliation",
+  "hub_asset_id": "6e0fe5ed0f704938bb9068004ef8df24",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/6e0fe5ed0f704938bb9068004ef8df24?version=2.0.0",
+  "hub_publisher": "LasVie",
+  "hub_download_sha256": "71320d3d47613f39f624733e8b9e2f16d6ecd214103e5c29412da824799345e7",
+  "verified_on": "2026-12-07",
+  "archive_source": "verified upload wrapper"
+}

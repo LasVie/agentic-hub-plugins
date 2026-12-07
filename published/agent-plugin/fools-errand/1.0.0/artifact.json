@@ -1,0 +1,22 @@
+{
+  "name": "fools-errand",
+  "type": "agent-plugin",
+  "version": "1.0.0",
+  "display_name": "糊涂勇者历险记",
+  "zip": "fools-errand-1.0.0.zip",
+  "sha256": "bd7989547697ed528076826b2d056c049d27962e5fca2a1175429707f6937c2b",
+  "payload_sha256": {
+    "README.md": "e876e34397c1fc0f932c8b92cfa2b2463a99acddaf298cad22523ab4ca01befe",
+    "THIRD_PARTY_NOTICES.md": "39a8588792489e42f70cf9abfd79c91a1308d75a1aece5bd497b24e083903389",
+    "licenses/fools-errand/LICENSE": "d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744",
+    "manifest.json": "418da2345d0c5edd037edccc1a6c4cc16ed552a731bc11b90341bf370ea6a7a9",
+    "skills/fools-errand/SKILL.md": "b3fa1acf2d51874386163bdf7b5f1c00c3eb65c500efcb2f8d9de01f61fd6df8"
+  },
+  "origin": "public Agentic Hub archive reconciliation",
+  "hub_asset_id": "973221f503f7491c9cc868fe1afb9994",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/973221f503f7491c9cc868fe1afb9994?version=1.0.0",
+  "hub_publisher": "LasVie",
+  "hub_download_sha256": "e2166c2f66c5c9ea2c515b2f443f445e9a5b536febf546da29f672eadad82976",
+  "verified_on": "2026-12-07",
+  "archive_source": "wrapped official payload"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "learning-output-style",
+  "type": "agent-plugin",
+  "version": "1.0.0",
+  "display_name": "边做边学编程助手",
+  "zip": "learning-output-style-1.0.0.zip",
+  "sha256": "15b33bc81dc9c7505a598b634124364544b63b7cc85ebc64cd84cc80fda8c25a",
+  "payload_sha256": {
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "NOTICE": "cf82fa9a2f824f8968bb667308044dd57c9c32f1bec5bd25a411533e35f78d78",
+    "README.md": "fe326f757902b129ee470c7d6384d1052bcf8e592d5f35bdb787b9a6d346d7ce",
+    "SOURCE.json": "49b8d00508440b43c84feec9d09f7105f30365d36d2ce400995d9e1c0a5ea1a7",
+    "THIRD_PARTY_NOTICES.md": "469183ef57d84da058eeb68d75f8a8d03e64c70842c9f69f4a9c1c0863e5419e",
+    "licenses/claude-plugins-official/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "manifest.json": "4df527742df65c50aa5ccdd294821b098bb13f8c3aef49adcfb3c7659e8f9c86",
+    "prompt_sections/learning-output-style.md": "ddbebf9191f07a4d79b51ec1cffa2bcc362dbe1b8e2bc31238df0fa184544177",
+    "skills/learning-contribution/SKILL.md": "da71da77a695e9add2f244688d8d64384b05e8d33b8e1d4454cd17349e5f5098"
+  },
+  "origin": "public Agentic Hub archive reconciliation",
+  "hub_asset_id": "a7485b0806d047798fe73a8d021f527d",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/a7485b0806d047798fe73a8d021f527d?version=1.0.0",
+  "hub_publisher": "LasVie",
+  "hub_download_sha256": "9136f400941231402fb931278255d417f0e456a6a335689b9421b03f0b9be0e5",
+  "verified_on": "2026-12-07",
+  "archive_source": "wrapped official payload"
+}

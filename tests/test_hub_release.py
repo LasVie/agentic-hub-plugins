@@ -16,7 +16,7 @@ import check_hub_release as release
 class ReleaseSelectionTests(unittest.TestCase):
     def test_repository_delivery_paths(self):
         for path in ("releases/skill/demo/1.0.0/demo.zip", "connectors/demo/release/1.0.0/artifact.json",
-                     "apps/demo/release/1.0.0/demo.zip"):
+                     "apps/demo/release/1.0.0/demo.zip", "published/agent-group/demo/1.0.0/demo.zip"):
             with self.subTest(path=path):
                 self.assertEqual(release.release_directory(Path(path)), Path(path).parent)
         self.assertIsNone(release.release_directory(Path("connectors/demo/test-packages/1.0.0/demo.zip")))
