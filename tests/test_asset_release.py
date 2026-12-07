@@ -129,6 +129,17 @@ class PackagingContractTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "copied implementation"):
             release.check_asset(asset)
 
+    def test_team_skill_market_alias(self):
+        asset = self.fixture()
+        metadata = release.read_json(asset / "asset.json")
+        metadata["type"] = "swarmskill"
+        (asset / "asset.json").write_text(json.dumps(metadata))
+        (asset / "example-skill/SKILL.md").write_text(
+            "---\nname: example-skill\ndescription: synthetic\nkind: team-skill\n"
+            "roles:\n  - id: author\n  - id: reviewer\n---\n")
+        path = release.pack(asset, self.base / "out")
+        self.assertEqual(release.inspect_zip(path.read_bytes())[0]["runtime"]["type"], "skill")
+
     def test_swarm_duplicate_role_ids_rejected(self):
         asset = self.fixture()
         c = release.read_json(asset / "asset.json")

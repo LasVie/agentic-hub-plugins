@@ -31,4 +31,6 @@ Structural validation is insufficient even when Hub accepts missing capability f
 
 The common user-confirmation, current-package screenshot, PR and acceptance rules remain in AGENTS.md. Do not create or advance an Asset Ledger entry from a GitHub merge.
 
+For a package activated by WorkSwarm system events or UI extension points, use the [System Plugin guide](../system-plugins/README.md). The public Process Workbench 1.0.0 native payload matches the archived Agent Plugin wrapper file for file. [Package audit](../docs/research/published-package-contracts.md)
+
 References: [original downloaded Skill/Plugin samples](../docs/FORMAT_RESEARCH.md), [Hub Plugin validator](https://github.com/openJiuwen-ai/skillhub/blob/c8ee4ef44be0453470114aa5a19f4e1017462907/marketplace/plugins_market/validation/types/agent_asset.py).

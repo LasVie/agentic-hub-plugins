@@ -22,6 +22,8 @@ This template applies to plugin development or changes. For pure repository main
 
 AI self-tests, CI, downloading a package, starting tests, or a screenshot alone do not establish user test completion. Keep package development local until user test completion and all required materials, including original test screenshots, are collected. Pure repository maintenance is exempt; do not invent user testing or confirmation records.
 
+If the developer explicitly specified another acceptance method, identify its scope, version, instruction and actual evidence here. Apply the normal checklist to every other requirement.
+
 ## Validation and distribution
 
 - Source review and pinned upstream version:

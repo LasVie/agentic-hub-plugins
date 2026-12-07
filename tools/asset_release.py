@@ -19,6 +19,7 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 SLUG = re.compile(r"[a-z][a-z0-9]*(?:-[a-z0-9]+)*\Z")
 VERSION = re.compile(r"\d+\.\d+\.\d+\Z")
+SWARM_KINDS = ("team-skill", "swarm-skill")
 KINDS = {"skill", "swarmskill", "agent-plugin"}
 CATEGORIES = {"软件开发", "办公与生产力", "内容创作", "多模态与媒体", "数据与科学研究", "合规与法律", "生活与健康", "金融与财富管理"}
 MAX_BYTES = 95 * 1024 * 1024
@@ -75,7 +76,7 @@ def skill_frontmatter(path: Path) -> dict:
     require(name == path.parent.name, f"{path}: name must match directory")
     require(isinstance(desc, str) and 0 < len(desc.strip()) <= 4096, f"{path}: invalid description")
     if fm.get("kind"):
-        require(fm["kind"] == "swarm-skill", "repository supports kind: swarm-skill only")
+        require(fm["kind"] in SWARM_KINDS, "unknown cooperative Skill kind")
         roles = fm.get("roles")
         require(isinstance(roles, list) and len(roles) >= 2, "swarm-skill needs at least 2 roles")
         ids = [r.get("id") if isinstance(r, dict) else None for r in roles]
@@ -136,7 +137,7 @@ def check_asset(asset: Path) -> tuple[dict, Path, dict]:
     if c["type"] in {"skill", "swarmskill"}:
         fm = skill_frontmatter(payload / "SKILL.md")
         require(fm.get("version", c["version"]) == c["version"], "skill and release versions differ")
-        require((fm.get("kind") == "swarm-skill") == (c["type"] == "swarmskill"), "skill type/kind mismatch")
+        require((fm.get("kind") in SWARM_KINDS) == (c["type"] == "swarmskill"), "skill type/kind mismatch")
     else:
         m = read_json(payload / "manifest.json")
         require(m.get("package_type") == "plugin", "manifest.package_type must be plugin")

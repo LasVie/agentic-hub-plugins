@@ -87,7 +87,7 @@ Root `manifest.json`:
 
 ## Validation: platform, loader, behavior
 
-Follow Shared Packaging's separate Connector / Expert Team procedure. The current repository `asset_release.py` and CI do **not** validate `agent-group`. The official Hub validator checks root type/identity/version and deliberately permits some incomplete groups; its `init --type agent-group` scaffold lists members but does not generate their packages. CLI `validate` / `pack` success alone is not runnable-team evidence.
+Follow [Shared Packaging](../docs/PACKAGING.md). The repository packer does not build `agent-group`. CI validates the changed wrapped ZIP using Hub’s upload validator and checks the recorded hashes. The official Hub validator checks root type/identity/version and deliberately permits some incomplete groups; its `init --type agent-group` scaffold lists members but does not generate their packages. CLI `validate` / `pack` success alone is not runnable-team evidence.
 
 Before user testing:
 
