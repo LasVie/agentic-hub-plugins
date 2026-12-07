@@ -1,13 +1,10 @@
 {
-  "asset": "business-interruption-rehearsal-team",
+  "name": "business-interruption-rehearsal-team",
   "type": "agent-group",
   "version": "1.0.0",
-  "task_id": "AH-20261120-business-interruption-rehearsal-team",
-  "tool": {
-    "name": "official agentichub CLI",
-    "version": "0.0.1",
-    "commit": "c8ee4ef44be0453470114aa5a19f4e1017462907"
-  },
+  "display_name": "业务中断演练与复工核验专家团",
+  "zip": "business-interruption-rehearsal-team-1.0.0-agent-group.zip",
+  "sha256": "1d88c369030dff3fce082ed2bd972c0055fcbb84f21257d1887611a1e7c67a68",
   "payload_sha256": {
     "README.md": "19f27d9d6acecbe1d19b12ec3497e4af8b364bb0858ce28c4106a21e954fd497",
     "agents/analyst/manifest.json": "60aedb9335efba0e06c9605cc3227e1abc0a565add2890d5630afa77efe9899a",
@@ -38,36 +35,10 @@
     "skills/rehearsal-evidence/scripts/simulate.py": "382154dbf2e9ab9e278e83b68b95bd3b2081d94a9b7d9a1624c30d6785c92f7c",
     "skills/rehearsal-evidence/scripts/verify.py": "b6cd9a1eea9c9a1016b0a2858097f76f11fabb5e177ac87e988647ce0e2a7e24"
   },
-  "payload_equality": true,
-  "artifacts": {
-    "native": {
-      "path": "test-packages/business-interruption-rehearsal-team-1.0.0-native.zip",
-      "sha256": "62d93cb9658846ccc90363cf8a5bc8a0783328b1fad8679bbaa7ffe7ab3fe56e",
-      "bytes": 51218
-    },
-    "wrapped": {
-      "path": "release/1.0.0/business-interruption-rehearsal-team-1.0.0-agent-group.zip",
-      "sha256": "edaeadf4a6ca35b21b9bea9a39685e09581758fb1208a3a73796d848e8b6b1b6",
-      "bytes": 31478
-    }
-  },
-  "source_review_sha256": "198521809f3e71950fc612631fcc3918574b2947459ca2d0083ed107dee4ea31",
-  "test_report_sha256": "a2c7c5754d9e1bc4ca676493805b1e8c2b854778b3aaa53461906bc8a2ac2c4f",
-  "manual_testing_sha256": "ade6281e271951f9dbb4ba84880e775f149d86de918b9b6c8f3adc09d442938c",
-  "verification_records": {
-    "tests/records/extracted-tests.txt": "18937c54343bfabe629a4b672ed58e46705ddd5860448a79aa98fed292e55208",
-    "tests/records/host-execution.json": "e0c2415b7eb14c0e01240396e9b2d7355c89473e00b410cc14594ce236fede91",
-    "tests/records/host-import.json": "344c633bdf9976679c15571d4ed6120fd85b60e9c27c78055e8e10acc6e565f9",
-    "tests/records/host-loader.json": "984bc432dc9b6c02d39822758b92344c4ed37e21745f72e0e97c4c00ba0efa35",
-    "tests/records/manual-host-import.json": "344c633bdf9976679c15571d4ed6120fd85b60e9c27c78055e8e10acc6e565f9",
-    "tests/records/official-cli-sources.json": "65174f2af1049b00ca7c44f709f0351460a98daae5c1def37272fc687fc09bc5",
-    "tests/records/source-tests.txt": "0444689c7ce9ab6b8f8b94279a478f2246cc2d2e82747e08174c15704af585cf",
-    "tests/records/verification.json": "2ffb95f17ad96ce264b7059c0c5f04115b4ef3a6f672106a49c03bcf49f7b67b",
-    "tests/records/phase3-verification.json": "ab855b598c60d6ebadf6d74bb0379065bab2a504607eee0c00b703d8c5e0251a"
-  },
-  "manual_evidence": {
-    "index": "evidence/1.0.0/index.json",
-    "sha256": "04ed7a396a02fd41d97b6c81fdac70fae93d86b24944620ec35b46f0c43edd68",
-    "confirmation_report_id": "RPT-20261120-business-interruption-rehearsal-team-confirmed"
-  }
+  "hub_asset_id": "5d39a5eb072c4f0788d4db7c81b80bc3",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/5d39a5eb072c4f0788d4db7c81b80bc3?version=1.0.0",
+  "hub_download_sha256": "cd293b9f71d3f82f764f5989a699b30419f989817128654a6cc6a62fbc9ec9ed",
+  "hub_icon_sha256": "f03de49ac4884142945e7cfa314b66c8960d0ad896ea0669a65e73e397712fdb",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07"
 }

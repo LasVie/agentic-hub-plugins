@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "display_name": "塔罗牌查询与抽牌",
   "zip": "deckaura-tarot-1.0.0.zip",
-  "sha256": "a9342db9e3174a7f85a13a7de2b2a5a7bfe28a5629219c70bcb3ffb7c8bb1c15",
+  "sha256": "3c10353c90a9dfb0d5170ef549ff3e57c6868686ccec43a490f5fd311290d75a",
   "payload_sha256": {
     "README.md": "0ca5145c66b180dcca8a67125aba3731e311d9fa346f9ab5d91a33c78f763d90",
     "THIRD_PARTY_NOTICES.md": "c614f862394c4d775c1836388050ef8fb5b5a4cdef86bed35e4c8c5b2b041b62",
@@ -20,11 +20,16 @@
     "skills/tarot-reading/scripts/tarot.mjs": "9feb2daa59bed95c822a2aaed380bca10575c1706879cbd1053174631a875570",
     "tools/tarot_tool.py": "d8e39b3a93d3da4f925d1975108b1d7db350e1942e93ca9cd8e48fc0002fe007"
   },
-  "origin": "public Agentic Hub archive reconciliation",
   "hub_asset_id": "05dd49819545462cb5df7c2f8f73b610",
   "hub_url": "https://agentichub.openjiuwen.com/assets/05dd49819545462cb5df7c2f8f73b610?version=1.0.0",
-  "hub_publisher": "LasVie",
   "hub_download_sha256": "b79d872307a6ae130a10707d730b33a49548ca1ac02a0bfb21a49996e6486850",
+  "hub_icon_sha256": "85f2366e316dd1813e2b43452a1fb6c5675da8aa2e348ec9121ea5c75c313b40",
+  "hub_publisher": "LasVie",
   "verified_on": "2026-12-07",
-  "archive_source": "wrapped official payload"
+  "tested_source_handoff": {
+    "version": "1.0.4",
+    "sha256": "957ddb5266249ea7eb308f2e98975dc54281717db1883991d48c1306f3ddace3",
+    "source_review_sha256": "0ed8f6b05db2cb84ce6b9fc84c721d28648d046e30cb68971b0a707c842792f4",
+    "functional_test_report_sha256": "ba2988f1ec5ddabac8f079b6df0bb4b0f074e9a120be25e552dfc1bd510a9b80"
+  }
 }

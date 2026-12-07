@@ -1,11 +1,10 @@
 {
-  "schema_version": 1,
-  "asset_id": "repo:agent-plugin:offline-ebook-reader",
-  "type": "agent-plugin",
   "name": "offline-ebook-reader",
+  "type": "agent-plugin",
   "version": "1.0.0",
+  "display_name": "离线书架阅读器",
   "zip": "offline-ebook-reader-1.0.0.zip",
-  "sha256": "f6b38c5e1f05055c041971609a6669f5aefcb45d37563722d55e7e12c55b6cf4",
+  "sha256": "3c805af07811d61f87ae4b83cc0a12718667774938645192ceef90b4f830025c",
   "payload_sha256": {
     "README.md": "cd4688f139a7ad230ce4375fa8b35e4d8c06f297a3ee1e12dc4eacdf12c0d35a",
     "THIRD_PARTY_NOTICES.md": "2f546644d3f0cf6a2675c598b7207c51b2662eb5fec621f6db6f670033bd0ffc",
@@ -18,7 +17,16 @@
     "skills/offline-reading/SKILL.md": "a09ee0db52462ea926e3fa61aec454c4397fa8825782b25ed3abfaf7e1d0c8d1",
     "tools/ebook_tools.py": "fb20ad6cc45ad1f1ea96abc24d4dd0872d1e06fa880d593d63248bb0029409bf"
   },
-  "provenance_mode": "ported",
-  "source_review_sha256": "8188317ac2596a4c56f61c5c25efb85fb735e2db91d9fd1675d41eb7af41c3e5",
-  "functional_test_report_sha256": "09ee3fe69daa73812c846c3acd20e6344b02bb3170bf492be04b7185dbad2671"
+  "hub_asset_id": "b3c08115b3d647a2b6d9e446cb0ba74b",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/b3c08115b3d647a2b6d9e446cb0ba74b?version=1.0.0",
+  "hub_download_sha256": "3d86a53e81cc08718652c8b648510aa1893025081905839d7c33946801186fad",
+  "hub_icon_sha256": "7a89c328ad87ebb73c2b77a526434790d6964d74732d8604179d86f6094b7f96",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07",
+  "tested_source_handoff": {
+    "version": "1.0.0",
+    "sha256": "f6b38c5e1f05055c041971609a6669f5aefcb45d37563722d55e7e12c55b6cf4",
+    "source_review_sha256": "8188317ac2596a4c56f61c5c25efb85fb735e2db91d9fd1675d41eb7af41c3e5",
+    "functional_test_report_sha256": "09ee3fe69daa73812c846c3acd20e6344b02bb3170bf492be04b7185dbad2671"
+  }
 }

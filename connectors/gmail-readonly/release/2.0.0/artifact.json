@@ -4,7 +4,7 @@
   "version": "2.0.0",
   "display_name": "Gmail 邮件连接器",
   "zip": "gmail-readonly-2.0.0.zip",
-  "sha256": "9c1c4250434353097c0e84e0096b456be384d56879f0ebdda2f35451bdf09269",
+  "sha256": "cd8c65396c7405541b8141f388f2b8b7918bba4392701a6dae70e7a4147b2464",
   "payload_sha256": {
     "README.md": "53b32dc4e89632f4a944adf6ce278dc7f7b8f63a4f015be8550670688c810da7",
     "gmail.cjs": "20013e1d300c15dec0fa2aab98311c5f7d2d998072458cf6490d4310533c58d7",
@@ -17,11 +17,10 @@
     "setup.html": "5bdf5be60190ad2f0b15eee4449704bd6f5609f277a091ae3b87de64973abd3d",
     "skills/gmail-gwscli-guide/SKILL.md": "e1328f2adf8db1ed072b66090d138d234d04c6a0112e3ae1bf6781ef4be33ae9"
   },
-  "origin": "public Agentic Hub archive reconciliation",
   "hub_asset_id": "6e0fe5ed0f704938bb9068004ef8df24",
   "hub_url": "https://agentichub.openjiuwen.com/assets/6e0fe5ed0f704938bb9068004ef8df24?version=2.0.0",
-  "hub_publisher": "LasVie",
   "hub_download_sha256": "71320d3d47613f39f624733e8b9e2f16d6ecd214103e5c29412da824799345e7",
-  "verified_on": "2026-12-07",
-  "archive_source": "verified upload wrapper"
+  "hub_icon_sha256": "db829a071f10696c410125078ccf1db03e9c47a4da15c2beb272bd4cac948516",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07"
 }

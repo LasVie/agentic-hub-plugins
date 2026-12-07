@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "display_name": "基金申请书专家团",
   "zip": "grant-proposal-team-1.0.0.zip",
-  "sha256": "8980abbd60d8e9b82c4e06ee5001dea9887ffa815165bf118d1d19d8dbc02366",
+  "sha256": "6b91f2f4fd449bcdee6cb35304e49f8fa3ddad7b22895b93cb526bd5bc7c7344",
   "payload_sha256": {
     "README.md": "34dee346e0078c040c1aa9ec223d444d88e39596e984294439e00bcbf60c663c",
     "agents/call_analyst/manifest.json": "ccdd94c54f7b6f3ad1cef3b5b2e461021f13282288f0165d0bf4c3913d08685a",
@@ -30,11 +30,10 @@
     "manifest.json": "b12760dc3da7a47572b55c1229053c02a923428330530f6f4a2066d492189ab8",
     "skills/grant-proposal/SKILL.md": "cca8f137d2975c68d4da5ed4b972ded374620ce945756e8da39c3ed69cfedc53"
   },
-  "origin": "public Agentic Hub archive reconciliation",
   "hub_asset_id": "a61d20fbee154a58ad83c5abab71040c",
   "hub_url": "https://agentichub.openjiuwen.com/assets/a61d20fbee154a58ad83c5abab71040c?version=1.0.0",
-  "hub_publisher": "LasVie",
   "hub_download_sha256": "e59642b7e9326fb4c60f72ec30aae984e3ac97aed65b6836108012f70c94feb0",
-  "verified_on": "2026-12-07",
-  "archive_source": "wrapped official payload"
+  "hub_icon_sha256": "1fce18757db01dacfe5fda619d8b1bc12a5d3d2787a4ece7d4c6dd6857fe7a2b",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07"
 }

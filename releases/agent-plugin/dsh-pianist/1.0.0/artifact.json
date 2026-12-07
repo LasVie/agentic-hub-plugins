@@ -1,11 +1,10 @@
 {
-  "schema_version": 1,
-  "asset_id": "repo:agent-plugin:dsh-pianist",
-  "type": "agent-plugin",
   "name": "dsh-pianist",
+  "type": "agent-plugin",
   "version": "1.0.0",
+  "display_name": "离线钢琴演奏",
   "zip": "dsh-pianist-1.0.0.zip",
-  "sha256": "e2bdb718c99a170d64594b6e3c19c75c3c6ffbbe64e1d2c930d8f82930f50e7f",
+  "sha256": "6d39351841ec259d73eef5c3444fda0f06db6a97e2a783cfed3afe52f2d093be",
   "payload_sha256": {
     "README.md": "f248efdb08347f94c886cbc2674c3dfddfbf5cfbae8d2740066e0de11d8a84c4",
     "THIRD_PARTY_NOTICES.md": "309e3fba00fac865a433037f412f6ad25e17293aee296116d7a323fea89b22f3",
@@ -33,7 +32,16 @@
     "vendor/core/types.ts": "e2fbbe5bb864b33232f707fdc130d4aec0c76b5c18d44972f93cf0a87080683c",
     "vendor/core/validator.ts": "50d9b0794a359348742c9f195baed0ebd1bb17848c068de32e85ab17a647d27e"
   },
-  "provenance_mode": "ported",
-  "source_review_sha256": "9ff5ed5ae39dda6271ca4b628a5f62e4f2eb5eb0312fab3aef04b0bdd772a64b",
-  "functional_test_report_sha256": "dcaaa97c951b87a662ede9078551ee89980f5a807f91bb22d954e383da12efe0"
+  "hub_asset_id": "84d95cd0469b4abda04a35c44603908a",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/84d95cd0469b4abda04a35c44603908a?version=1.0.0",
+  "hub_download_sha256": "02f07c3c7b710a9c071cab68bfca806196325555d6d654e3782822b9f1f593e2",
+  "hub_icon_sha256": "a277670d3da0de2d48b2abb9f5ad96fcf57120b1e7f1704befc49de2a0ac25a4",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07",
+  "tested_source_handoff": {
+    "version": "1.0.0",
+    "sha256": "e2bdb718c99a170d64594b6e3c19c75c3c6ffbbe64e1d2c930d8f82930f50e7f",
+    "source_review_sha256": "9ff5ed5ae39dda6271ca4b628a5f62e4f2eb5eb0312fab3aef04b0bdd772a64b",
+    "functional_test_report_sha256": "dcaaa97c951b87a662ede9078551ee89980f5a807f91bb22d954e383da12efe0"
+  }
 }

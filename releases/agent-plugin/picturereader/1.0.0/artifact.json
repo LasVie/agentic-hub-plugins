@@ -1,18 +1,26 @@
 {
-  "schema_version": 1,
-  "asset_id": "repo:agent-plugin:picturereader",
-  "type": "agent-plugin",
   "name": "picturereader",
+  "type": "agent-plugin",
   "version": "1.0.0",
+  "display_name": "像素证据读图器",
   "zip": "picturereader-1.0.0.zip",
-  "sha256": "38f9be3b3787640541a1d07e08214d3469230c3623b75834ebf1dc4bc0f7400a",
+  "sha256": "cf2664d546949743990865a26b692cc96967cda484d4ccd2269140c28f4914d6",
   "payload_sha256": {
-    "README.md": "a7e011a9f6794c35f15db51ce5cad15e26fdec3d0f075cb35918c1ec9ef5168b",
-    "manifest.json": "913bb8effe382b56c83aa02a9b0abc8e44b46be9a75838ade20878f351bfd96b",
-    "skills/pixel-evidence-reading/SKILL.md": "6f55493ee5f8db0ea52d5f17259d627a40a0a09df4a2ca7bcdcdf7ef3406eb31",
-    "tools/picture_reader.py": "701a82556134f9be71c39948a8ead2e3df046647ad411f45f118f5dd214f7acf"
+    "README.md": "6fe63da925e52901cea0d0b3029f4a47487000f6227f5669a4c3449568fbe629",
+    "manifest.json": "18b3c72f7d16557f92355d8a25b6c60e03f57c47c0989ebae0a6efc33e1efa07",
+    "skills/pixel-evidence-reading/SKILL.md": "bda88b712b0f490e8d9ea05f894b0a853731b62e0b4f65e788c9788f562875c6",
+    "tools/picture_reader.py": "8396b8973fa9f77f1b022f3fd44c5355fc42ec65b7f7af43796de3f5a639b6c4"
   },
-  "provenance_mode": "native",
-  "source_review_sha256": "014695fac52daaee9ddc38bd30a68bef939802387b21d5e50e738505142869ac",
-  "functional_test_report_sha256": "f640a5a87d5c94e256b33f530cde5b7831971b11d5e64473b23e7808a3dbb20f"
+  "hub_asset_id": "b144ce63757e4a599c4e24773183117a",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/b144ce63757e4a599c4e24773183117a?version=1.0.0",
+  "hub_download_sha256": "77fc7f56404173417ee0abcd50cc9d639b807a1d15653c72dc08d0666b2e5bb0",
+  "hub_icon_sha256": "fb0d7318706c8a15504b318455e6391334c55970344af9fbb1533705cfa0bad2",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07",
+  "tested_source_handoff": {
+    "version": "1.0.1",
+    "sha256": "94e4e4f161a2792097f6c2592990a47709e664ae4c765298d7fdcd534071a386",
+    "source_review_sha256": "a64412920215c78c01d2d64e28256bba7c570e6a48a6e127cf1e5c1104eaf8cc",
+    "functional_test_report_sha256": "a8ad9c63db389f22e0ee37fec7f0e9fb4f84f5df32c7239ef242cf1ad7d5f31a"
+  }
 }

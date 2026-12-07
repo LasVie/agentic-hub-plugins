@@ -1,11 +1,10 @@
 {
-  "schema_version": 1,
-  "asset_id": "repo:agent-plugin:qt-dev-review",
-  "type": "agent-plugin",
   "name": "qt-dev-review",
+  "type": "agent-plugin",
   "version": "1.0.0",
+  "display_name": "Qt 开发审校",
   "zip": "qt-dev-review-1.0.0.zip",
-  "sha256": "17c1b3d154ab42cf6f083274bba9eca0872d352f2025e2bc136d2b65455ca237",
+  "sha256": "f83e448b31a80f7808b78df20c7707c32ac9945d1a540de5f4ce7a3d2fcdc048",
   "payload_sha256": {
     "README.md": "e9a1750d5b6288de877e4fba8c4f7b0ba14fa4d7cc873c35507dee8801e83435",
     "THIRD_PARTY_NOTICES.md": "3817379d3669a89f83c450c46018de6ed6b33a6d9a0100b90420e8e69cc05a95",
@@ -21,7 +20,16 @@
     "vendor/qt_qml_lint.py": "beaac8c7047211963d59b8121d5144708bee9cf7e6f5c53b111a38d99ac5e336",
     "vendor/qt_review_lint.py": "b776510c73df9045671d3fa767db2121ba2086631c17b50dbf7427d82776c3cc"
   },
-  "provenance_mode": "ported",
-  "source_review_sha256": "0aafbb5510ce2395d9ac2efa7552925c33fe285aee4dc156622f9dde8e9320f7",
-  "functional_test_report_sha256": "6befd4a6bcf5b49b507ef51858a591be7f0609d7a44160e1f514f8cbbe7a9959"
+  "hub_asset_id": "dbc7955d12574e26b6f37fc4b20d66f5",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/dbc7955d12574e26b6f37fc4b20d66f5?version=1.0.0",
+  "hub_download_sha256": "4fe341fc331571784ca9acd8b9409b16fd6365c5f7168383279327aa3bf770c9",
+  "hub_icon_sha256": "67cebfe9f8d05342fc5fadb286c690661f48b54c660becd68d9e8744ff1f8611",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07",
+  "tested_source_handoff": {
+    "version": "1.0.0",
+    "sha256": "17c1b3d154ab42cf6f083274bba9eca0872d352f2025e2bc136d2b65455ca237",
+    "source_review_sha256": "0aafbb5510ce2395d9ac2efa7552925c33fe285aee4dc156622f9dde8e9320f7",
+    "functional_test_report_sha256": "6befd4a6bcf5b49b507ef51858a591be7f0609d7a44160e1f514f8cbbe7a9959"
+  }
 }

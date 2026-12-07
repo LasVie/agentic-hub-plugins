@@ -1,11 +1,10 @@
 {
-  "schema_version": 1,
-  "asset_id": "repo:agent-plugin:word-citation-notes",
-  "type": "agent-plugin",
   "name": "word-citation-notes",
+  "type": "agent-plugin",
   "version": "1.0.0",
+  "display_name": "Word 引用脚注转换",
   "zip": "word-citation-notes-1.0.0.zip",
-  "sha256": "03da5e1d00c4873ebaff0e4547470f37ce5c86ba63d9d4f7173a1f73dd63a658",
+  "sha256": "31cab9f19517c28ad8f9446f797ed3c1350c26073692f2993b20a223e704b24d",
   "payload_sha256": {
     "README.md": "953816b2769975977b740b211f8efdf378ecc712aa373c11c2973f0fadc58fdc",
     "THIRD_PARTY_NOTICES.md": "7467247c935d4de1e0f4d37b01efb8fbd3c9d0eda489f8ebe6fe6922ca704361",
@@ -16,7 +15,16 @@
     "skills/word-citation-notes/SKILL.md": "fb4e651f238e704ff2902b9ed68e31112e251d1a255d3d64b1eb837e93b4508b",
     "tools/notes_tools.py": "a29d1ab9435044575c28089064ec46db4d84e70da8c428c8ad3bed77ddd0192c"
   },
-  "provenance_mode": "ported",
-  "source_review_sha256": "251446224d1af8d8dbec7ec1932dde13ccb61bf606d593ec84cbee5d38eb4da4",
-  "functional_test_report_sha256": "f26378145752a7f89a3cf193d2e9546435e3441a0642b2840391892dbe1950eb"
+  "hub_asset_id": "8317ec38aa6440aa872522d5c9d82be6",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/8317ec38aa6440aa872522d5c9d82be6?version=1.0.0",
+  "hub_download_sha256": "d55c9457e8f62acbbe08e29a9e689bcaf01c921131580351b07eb2165ced0c66",
+  "hub_icon_sha256": "08781f199c6a8b1511779cc2f3e215a4e9f9ede9c0a57ce86ddf85b8d0cfcef7",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07",
+  "tested_source_handoff": {
+    "version": "1.0.0",
+    "sha256": "03da5e1d00c4873ebaff0e4547470f37ce5c86ba63d9d4f7173a1f73dd63a658",
+    "source_review_sha256": "251446224d1af8d8dbec7ec1932dde13ccb61bf606d593ec84cbee5d38eb4da4",
+    "functional_test_report_sha256": "f26378145752a7f89a3cf193d2e9546435e3441a0642b2840391892dbe1950eb"
+  }
 }

@@ -1,20 +1,28 @@
 {
-  "schema_version": 1,
-  "asset_id": "repo:agent-plugin:dsh-latex-guard",
-  "type": "agent-plugin",
   "name": "dsh-latex-guard",
+  "type": "agent-plugin",
   "version": "1.0.0",
+  "display_name": "LaTeX 引用守卫",
   "zip": "dsh-latex-guard-1.0.0.zip",
-  "sha256": "8816e3c333a9f29d4f93a0d79617145519c20258720112fe28310e435ab008e8",
+  "sha256": "18e05d79a4152007e4f422997f2295c599d6a2d8cb8706620bb15f5f6c4456d7",
   "payload_sha256": {
-    "README.md": "af9a85434608cb3f38ea706a7f0ab39144ad0e7b9ba985f9b8b59d1a129da7d2",
-    "THIRD_PARTY_NOTICES.md": "1f68ad054930d98643bb3583f3476e78f012b6d0c35a73df10acdd9c9e505ac9",
+    "README.md": "172295d10c9e67d929e22978063a8d5158155e174053d4bbe2e9acf83e87ee4f",
+    "THIRD_PARTY_NOTICES.md": "08faa131b9c55d5adfdf2c5ffe01ad8c3591408c50b2fa3de31a52a0d6cbcac5",
     "licenses/dsh-latex-guard/LICENSE": "888e8a08c51eceb91629d68d3158c5323e77edf3a1fb468b48c0f984a41a7e37",
-    "manifest.json": "0e08143d4b4241d21ab3792b5da22a90d3923a6317528e49e970f30648d3cdf5",
-    "skills/latex-guard/SKILL.md": "ed330e9b4cc86f6eb1ce209287386f4301a42af410b4f89fa25e1d6de23bdf11",
-    "tools/latex_guard.py": "74f0071ff278738ac44c131fb2363c950a505a7ea3164f5f80a842f2972521b1"
+    "manifest.json": "7f337594ce80d30da65df2bfb15de059e28384283ebc8b1ba2806129feee6fba",
+    "skills/latex-guard/SKILL.md": "df4b41d9f902ec43c6c5f892534b65d385574fad089bb409a823ce8b98ccb542",
+    "tools/latex_guard.py": "6c247c80530583c36ba7b5d44c3d1f3cdf5b52a52734475b3c50bb768e15d18c"
   },
-  "provenance_mode": "ported",
-  "source_review_sha256": "86c340183a962c7438b46a6b48388f6e358f9357bb4440947c8a439ebb2f39a7",
-  "functional_test_report_sha256": "eb6d73578ff7401ae434e2954441d98296a3cc1c9f3d6ec18e2defe8ad955cbb"
+  "hub_asset_id": "8637ae7e3b484358a7b1bc4bf35ffa5a",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/8637ae7e3b484358a7b1bc4bf35ffa5a?version=1.0.0",
+  "hub_download_sha256": "49e5370edea292c557f0b3b50d496d9fd3b8f871cfd3b16c0d43d95e86705607",
+  "hub_icon_sha256": "d59cde352584f3c1cab2f33df2ec95098cfe93251553525488d63cf8431f4bb1",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07",
+  "tested_source_handoff": {
+    "version": "1.0.3",
+    "sha256": "24aef9b9c0ff2986b31f4f8af58687515171a655da7c54add4158b047f512f4c",
+    "source_review_sha256": "f8e59e89c57c78bdbcb70da6c79b1d419072c7b6d4947210c683f5a255e01751",
+    "functional_test_report_sha256": "61776e7e5766cd72d8c9d566263c4248ef608f612e37ad9afb269f496a8691a5"
+  }
 }

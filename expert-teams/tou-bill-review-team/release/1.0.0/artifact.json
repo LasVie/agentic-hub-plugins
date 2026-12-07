@@ -1,20 +1,10 @@
 {
-  "schema_version": 1,
-  "asset_id": "repo:agent-group:tou-bill-review-team",
-  "task_id": "AH-20261120-tou-bill-review-team",
-  "candidate_id": "Not Applicable",
-  "type": "agent-group",
   "name": "tou-bill-review-team",
-  "display_name": "分时用电账单复核专家团",
+  "type": "agent-group",
   "version": "1.0.0",
+  "display_name": "分时用电账单复核专家团",
   "zip": "tou-bill-review-team-1.0.0.zip",
-  "sha256": "f184969266e41f8f1110ab64f057c3c90c608a19d90102d6ce4e7a55ac87efc6",
-  "zip_bytes": 19118,
-  "native_test_zip": "../../test-packages/tou-bill-review-team-1.0.0-native.zip",
-  "native_test_zip_sha256": "8281f525470dfa86164f444cead9f7320fdd5c779283f64b5791c0f3d142ec9e",
-  "native_test_zip_bytes": 32757,
-  "plugin_yaml_sha256": "6f08f97c9f070fd2b73a681d1939f29d7ced11e50e0b91a007f459d356cdf3cf",
-  "payload_file_count": 16,
+  "sha256": "01bf938fc3c8819d977d5d859cbe1c9b2ea460673bc7ac23a2f15883db3bef51",
   "payload_sha256": {
     "README.md": "b4beb1b2fd85e1a6fd64171cf06eed8681d62c7719c15253f83ac890da899982",
     "agents/leader/AGENT.md": "4c4177dbb034074295bdc08a1ec69047581acd5ce54fb80d447571ae1e7ae2e2",
@@ -33,26 +23,10 @@
     "skills/bill-review/scripts/inputs.py": "2d0226771d0f1885445593bc117f92074f80ebc221507ecdcaddae58e4224722",
     "来源与边界.md": "662caff5231f49bc995b2a1b165bc8bf4f5e2488bcf3b41029744c7690519332"
   },
-  "package_verification": {
-    "paths_types_sizes_ratios": "passed",
-    "native_wrapped_source_payload_equality": "passed",
-    "native_compression": "ZIP_STORED",
-    "canonical_compression": "official CLI ZIP_DEFLATED",
-    "reproducible_archive_timestamp": "2026-01-01T00:00:00"
-  },
-  "official_cli": {
-    "distribution": "openjiuwen-agentichub",
-    "version": "0.0.1",
-    "source_commit": "c8ee4ef44be0453470114aa5a19f4e1017462907",
-    "main_py_sha256": "f3a0e0bb46c67ad17689db44ab4d9ae5ddbf32391ed8e26a1671e770f0dfaaea",
-    "plugin_py_sha256": "7d100e423a033b42ae6f1c79b7063b01ebb55ef38beb63da6d85e027ca0f6568",
-    "commands": [
-      "python -B -m openjiuwen_agentichub.main validate CLEAN_STAGING",
-      "python -B -m openjiuwen_agentichub.main pack CLEAN_STAGING --output CLEAN_OUTPUT"
-    ]
-  },
-  "source_review_sha256": "d05955bf429a57d6541017ceb14631518568e2d42f263cd1080bb4d0c1745a4f",
-  "functional_test_report_sha256": "794d709034356187be254d8247f76f28538997563ea733402fd327cd7293bb3c",
-  "provenance_sha256": "c42f22ae561476c71f62dc62b92107c6d94472e7677baac00a8f02c675bea104",
-  "provenance_mode": "native"
+  "hub_asset_id": "a4238811d16d4a5db65e34fbeae6d1e1",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/a4238811d16d4a5db65e34fbeae6d1e1?version=1.0.0",
+  "hub_download_sha256": "e5afc72ebb001b94804902adbd503705a7a809fe5d570040dea216a693c1ebcf",
+  "hub_icon_sha256": "0f64a96f36e98e6cf58ee81bdaa396d9131f474ddf194e1f9043d94c5150ac21",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07"
 }

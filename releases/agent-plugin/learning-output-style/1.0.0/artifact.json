@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "display_name": "边做边学编程助手",
   "zip": "learning-output-style-1.0.0.zip",
-  "sha256": "15b33bc81dc9c7505a598b634124364544b63b7cc85ebc64cd84cc80fda8c25a",
+  "sha256": "ebf412e63b36126ecb8213cd68474bb472a4144401c4168b9fe907f0025e77a9",
   "payload_sha256": {
     "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
     "NOTICE": "cf82fa9a2f824f8968bb667308044dd57c9c32f1bec5bd25a411533e35f78d78",
@@ -16,11 +16,16 @@
     "prompt_sections/learning-output-style.md": "ddbebf9191f07a4d79b51ec1cffa2bcc362dbe1b8e2bc31238df0fa184544177",
     "skills/learning-contribution/SKILL.md": "da71da77a695e9add2f244688d8d64384b05e8d33b8e1d4454cd17349e5f5098"
   },
-  "origin": "public Agentic Hub archive reconciliation",
   "hub_asset_id": "a7485b0806d047798fe73a8d021f527d",
   "hub_url": "https://agentichub.openjiuwen.com/assets/a7485b0806d047798fe73a8d021f527d?version=1.0.0",
-  "hub_publisher": "LasVie",
   "hub_download_sha256": "9136f400941231402fb931278255d417f0e456a6a335689b9421b03f0b9be0e5",
+  "hub_icon_sha256": "b13a3187647f5277d3fe1955fae9e43f7797983324016b93c414956644e151c5",
+  "hub_publisher": "LasVie",
   "verified_on": "2026-12-07",
-  "archive_source": "wrapped official payload"
+  "tested_source_handoff": {
+    "version": "1.0.4",
+    "sha256": "f5889ff19eea2e0284f26cab693e40d632cee95cf861c649cbc2be60bbc622b0",
+    "source_review_sha256": "4e5dca7c1947f37c5c240e918df94f54e37d0ea891102da5298f4453d24fc233",
+    "functional_test_report_sha256": "c638e0c06ddc2f58608e76b5ee2995e1b883dc22e76a67e066c4c0171253455e"
+  }
 }

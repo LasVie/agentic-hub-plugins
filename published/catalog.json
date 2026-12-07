@@ -1,0 +1,950 @@
+{
+  "a11y-enforcer": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "89640e3ecebd48f0b90c8114ca193194",
+    "zip": "releases/agent-plugin/a11y-enforcer/1.0.0/a11y-enforcer-1.0.0.zip"
+  },
+  "action-first-mode": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "83e4e182e1c1481f9360984fd6691a3f",
+    "zip": "releases/agent-plugin/action-first-mode/1.0.0/action-first-mode-1.0.0.zip"
+  },
+  "adds-up": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "d97b6321c6ae4d02af50718bef2d3581",
+    "zip": "releases/agent-plugin/adds-up/1.0.0/adds-up-1.0.0.zip"
+  },
+  "adhd-study-coach": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "f61a00a0bb584e2db1be134411f1af7f",
+    "zip": "releases/agent-plugin/adhd-study-coach/1.0.0/adhd-study-coach-1.0.0.zip"
+  },
+  "agent-letter-verify": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "514b086c8636452d9fba0ea6b7c961ab",
+    "zip": "releases/agent-plugin/agent-letter-verify/1.0.0/agent-letter-verify-1.0.0.zip"
+  },
+  "anidoodle": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "be266de04c18468ba938bf754179aad7",
+    "zip": "releases/agent-plugin/anidoodle/1.0.0/anidoodle-1.0.0.zip"
+  },
+  "annotate": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "70cbbc39a17a426696300ab165e1564c",
+    "zip": "releases/agent-plugin/annotate/1.0.0/annotate-1.0.0.zip"
+  },
+  "archify-graph-tools": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "21cbd7759f7440e1a5c043161368be30",
+    "zip": "releases/agent-plugin/archify-graph-tools/1.0.0/archify-graph-tools-1.0.0.zip"
+  },
+  "asana": {
+    "type": "agent-mcp",
+    "version": "2.0.0",
+    "hub_asset_id": "a3f03dd58c804a228e9012305aca9dab",
+    "zip": "connectors/asana/release/2.0.0/asana-2.0.0-agent-mcp.zip"
+  },
+  "bim-change-impact": {
+    "type": "swarmskill",
+    "version": "1.0.0",
+    "hub_asset_id": "919ce4e8e5324db0b366b40d9cf410ed",
+    "zip": "releases/swarmskill/bim-change-impact/1.0.0/bim-change-impact-1.0.0.zip"
+  },
+  "biorxiv-catalog": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "2a42e12b625949f1a8ab5b89129c8a24",
+    "zip": "releases/agent-plugin/biorxiv-catalog/1.0.0/biorxiv-catalog-1.0.0.zip"
+  },
+  "building-solar-peak": {
+    "type": "swarmskill",
+    "version": "1.0.0",
+    "hub_asset_id": "2a357a011261479e9e378a8a20a7ca03",
+    "zip": "releases/swarmskill/building-solar-peak/1.0.0/building-solar-peak-1.0.0.zip"
+  },
+  "bundle-insight": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "1d086c414ce94208a2613fa73e7093db",
+    "zip": "releases/agent-plugin/bundle-insight/1.0.0/bundle-insight-1.0.0.zip"
+  },
+  "business-interruption-rehearsal-team": {
+    "type": "agent-group",
+    "version": "1.0.0",
+    "hub_asset_id": "5d39a5eb072c4f0788d4db7c81b80bc3",
+    "zip": "expert-teams/business-interruption-rehearsal-team/release/1.0.0/business-interruption-rehearsal-team-1.0.0-agent-group.zip"
+  },
+  "carton-fit-review": {
+    "type": "swarmskill",
+    "version": "1.0.0",
+    "hub_asset_id": "91e2df10acf44942a7f8fc6ff3b22480",
+    "zip": "releases/swarmskill/carton-fit-review/1.0.0/carton-fit-review-1.0.0.zip"
+  },
+  "change-verification": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "3a8b090df21849f8b566b7ba0da33879",
+    "zip": "releases/agent-plugin/change-verification/1.0.0/change-verification-1.0.0.zip"
+  },
+  "cloud-cost-allocation": {
+    "type": "swarmskill",
+    "version": "1.0.0",
+    "hub_asset_id": "d439e31c211145239c370e565a9b4665",
+    "zip": "releases/swarmskill/cloud-cost-allocation/1.0.0/cloud-cost-allocation-1.0.0.zip"
+  },
+  "cobol-migration-parity": {
+    "type": "swarmskill",
+    "version": "1.0.0",
+    "hub_asset_id": "8f6fd13ecc40481dbd02e49ba9a47378",
+    "zip": "releases/swarmskill/cobol-migration-parity/1.0.0/cobol-migration-parity-1.0.0.zip"
+  },
+  "coffee-brewing-research": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "dcf001862d9a4f51a4dc1dffdf4ab679",
+    "zip": "releases/agent-plugin/coffee-brewing-research/1.0.0/coffee-brewing-research-1.0.0.zip"
+  },
+  "confluence-cloud": {
+    "type": "agent-mcp",
+    "version": "2.0.0",
+    "hub_asset_id": "75dfb2ec593c4acb943997feebf35f79",
+    "zip": "connectors/confluence-cloud/release/2.0.0/confluence-cloud-2.0.0.zip"
+  },
+  "dataset-release-privacy": {
+    "type": "swarmskill",
+    "version": "1.0.0",
+    "hub_asset_id": "cabed80d10c04c6b8f31b741a702d9cc",
+    "zip": "releases/swarmskill/dataset-release-privacy/1.0.0/dataset-release-privacy-1.0.0.zip"
+  },
+  "deckaura-tarot": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "05dd49819545462cb5df7c2f8f73b610",
+    "zip": "releases/agent-plugin/deckaura-tarot/1.0.0/deckaura-tarot-1.0.0.zip"
+  },
+  "delivery-window-routing": {
+    "type": "swarmskill",
+    "version": "1.0.0",
+    "hub_asset_id": "bb8baf90341f4ce99b5291308c92db56",
+    "zip": "releases/swarmskill/delivery-window-routing/1.0.0/delivery-window-routing-1.0.0.zip"
+  },
+  "disk-growth-diff": {
+    "type": "skill",
+    "version": "1.0.0",
+    "hub_asset_id": "48ba7a8afd5d4c04bd9b61742d2a4521",
+    "zip": "releases/skill/disk-growth-diff/1.0.0/disk-growth-diff-1.0.0.zip"
+  },
+  "document-accessibility-delivery": {
+    "type": "swarmskill",
+    "version": "1.0.0",
+    "hub_asset_id": "6e8a3e7a3df94c3e896b328dc541c650",
+    "zip": "releases/swarmskill/document-accessibility-delivery/1.0.0/document-accessibility-delivery-1.0.0.zip"
+  },
+  "domain-renewal-research": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "4dadae09014b4163a6d3ad855837bcf8",
+    "zip": "releases/agent-plugin/domain-renewal-research/1.0.0/domain-renewal-research-1.0.0.zip"
+  },
+  "dropbox": {
+    "type": "agent-mcp",
+    "version": "2.0.0",
+    "hub_asset_id": "c59528d0c60242c38b94cf01f237f4e7",
+    "zip": "connectors/dropbox/release/2.0.0/dropbox-2.0.0-agent-mcp.zip"
+  },
+  "dsh-ears-prosody": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "cb2e271855d74515b9609d39e570be2c",
+    "zip": "releases/agent-plugin/dsh-ears-prosody/1.0.0/dsh-ears-prosody-1.0.0.zip"
+  },
+  "dsh-fs-encoding": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "efbc7ec9f1ca470fbb34a2e356bdfdfc",
+    "zip": "releases/agent-plugin/dsh-fs-encoding/1.0.0/dsh-fs-encoding-1.0.0.zip"
+  },
+  "dsh-latex-guard": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "8637ae7e3b484358a7b1bc4bf35ffa5a",
+    "zip": "releases/agent-plugin/dsh-latex-guard/1.0.0/dsh-latex-guard-1.0.0.zip"
+  },
+  "dsh-pianist": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "84d95cd0469b4abda04a35c44603908a",
+    "zip": "releases/agent-plugin/dsh-pianist/1.0.0/dsh-pianist-1.0.0.zip"
+  },
+  "dsh-simulated-life": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "f0911ebc45294177bc8bbf958dd759ed",
+    "zip": "releases/agent-plugin/dsh-simulated-life/1.0.0/dsh-simulated-life-1.0.0.zip"
+  },
+  "dsh-smart-download": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "f557d643da4d4d21b7d7b55510e0d341",
+    "zip": "releases/agent-plugin/dsh-smart-download/1.0.0/dsh-smart-download-1.0.0.zip"
+  },
+  "dsh-vault": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "2c760446a88c433aaff1bf94f046701a",
+    "zip": "releases/agent-plugin/dsh-vault/1.0.0/dsh-vault-1.0.0.zip"
+  },
+  "dsh-web-recorder": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "c1e535c8391e4fe4ad13b077ddcead6a",
+    "zip": "releases/agent-plugin/dsh-web-recorder/1.0.0/dsh-web-recorder-1.0.0.zip"
+  },
+  "editable-conference-poster": {
+    "type": "swarmskill",
+    "version": "1.0.0",
+    "hub_asset_id": "6c7efff3bb4f4b27b6570d63abbae8e1",
+    "zip": "releases/swarmskill/editable-conference-poster/1.0.0/editable-conference-poster-1.0.0.zip"
+  },
+  "ensemble-score-review": {
+    "type": "swarmskill",
+    "version": "1.0.0",
+    "hub_asset_id": "48eef0580e934c5db2bfc76e34959a3d",
+    "zip": "releases/swarmskill/ensemble-score-review/1.0.0/ensemble-score-review-1.0.0.zip"
+  },
+  "environment-inspector": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "8336e61a333043ca8ac7b353bd070c8c",
+    "zip": "releases/agent-plugin/environment-inspector/1.0.0/environment-inspector-1.0.0.zip"
+  },
+  "event-schema-evolution": {
+    "type": "swarmskill",
+    "version": "1.0.0",
+    "hub_asset_id": "fbdd91b21b2f4d6190ce9924a2735273",
+    "zip": "releases/swarmskill/event-schema-evolution/1.0.0/event-schema-evolution-1.0.0.zip"
+  },
+  "event-seating-plan-team": {
+    "type": "agent-group",
+    "version": "1.0.0",
+    "hub_asset_id": "f67e7678aec040a69d0a299e583841d5",
+    "zip": "expert-teams/event-seating-plan-team/release/1.0.0/event-seating-plan-team-1.0.0.zip"
+  },
+  "exa-deep-research": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "95f2d2d135264a468d07a57bb6dba7e4",
+    "zip": "releases/agent-plugin/exa-deep-research/1.0.0/exa-deep-research-1.0.0.zip"
+  },
+  "family-document-registry": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "b572ad04d6c5478a8fa07c916af46b7d",
+    "zip": "releases/agent-plugin/family-document-registry/1.0.0/family-document-registry-1.0.0.zip"
+  },
+  "fathom": {
+    "type": "agent-mcp",
+    "version": "2.0.0",
+    "hub_asset_id": "2c7e9329f6a04a00bf8f5995c8241edb",
+    "zip": "connectors/fathom/release/2.0.0/fathom-2.0.0-agent-mcp.zip"
+  },
+  "fdm-dimension-calibration": {
+    "type": "agent-template",
+    "version": "1.0.0",
+    "hub_asset_id": "cca99f5668b243f781feb59c57a9cb84",
+    "zip": "experts/fdm-dimension-calibration/release/1.0.0/fdm-dimension-calibration-1.0.0.zip"
+  },
+  "fet-timetable-audit": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "45e9aed9a31a46e1a9d6c2eb92c039ef",
+    "zip": "releases/agent-plugin/fet-timetable-audit/1.0.0/fet-timetable-audit-1.0.0.zip"
+  },
+  "flood-exposure-evidence": {
+    "type": "swarmskill",
+    "version": "1.0.0",
+    "hub_asset_id": "3f50e836ee9142da80c9da51192f75a5",
+    "zip": "releases/swarmskill/flood-exposure-evidence/1.0.0/flood-exposure-evidence-1.0.0.zip"
+  },
+  "flow-cost-calculator": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "3023459826564993a5884f30aa26e3b4",
+    "zip": "releases/agent-plugin/flow-cost-calculator/1.0.0/flow-cost-calculator-1.0.0.zip"
+  },
+  "font-glyph-coverage": {
+    "type": "skill",
+    "version": "1.0.0",
+    "hub_asset_id": "6444a5529e48479aa571f2aeb9f9277f",
+    "zip": "releases/skill/font-glyph-coverage/1.0.0/font-glyph-coverage-1.0.0.zip"
+  },
+  "fools-errand": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "973221f503f7491c9cc868fe1afb9994",
+    "zip": "releases/agent-plugin/fools-errand/1.0.0/fools-errand-1.0.0.zip"
+  },
+  "furniture-delivery-fit-advisor": {
+    "type": "agent-template",
+    "version": "1.0.0",
+    "hub_asset_id": "bf2bd4255bc84151812d44cb97232ded",
+    "zip": "experts/furniture-delivery-fit-advisor/release/1.0.0/furniture-delivery-fit-advisor-1.0.0.zip"
+  },
+  "git-branch-atlas": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "62e0712de2884cdb86abd80145b429d8",
+    "zip": "releases/agent-plugin/git-branch-atlas/1.0.0/git-branch-atlas-1.0.0.zip"
+  },
+  "gmail-readonly": {
+    "type": "agent-mcp",
+    "version": "2.0.0",
+    "hub_asset_id": "6e0fe5ed0f704938bb9068004ef8df24",
+    "zip": "connectors/gmail-readonly/release/2.0.0/gmail-readonly-2.0.0.zip"
+  },
+  "gomoku-local": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "a15b2c6d256b4a74b0b826e6bb8a00d7",
+    "zip": "releases/agent-plugin/gomoku-local/1.0.0/gomoku-local-1.0.0.zip"
+  },
+  "google-calendar": {
+    "type": "agent-mcp",
+    "version": "2.0.0",
+    "hub_asset_id": "ebb31a58279e4d34917f7d40869f469e",
+    "zip": "connectors/google-calendar/release/2.0.0/google-calendar-2.0.0.zip"
+  },
+  "google-contacts": {
+    "type": "agent-mcp",
+    "version": "2.0.0",
+    "hub_asset_id": "5ef9e46757884465b6fa34c3d8d5e3a5",
+    "zip": "connectors/google-contacts/release/2.0.0/google-contacts-2.0.0.zip"
+  },
+  "google-docs": {
+    "type": "agent-mcp",
+    "version": "2.0.0",
+    "hub_asset_id": "d1920449c0f14b0689591bb63bcc309d",
+    "zip": "connectors/google-docs/release/2.0.0/google-docs-2.0.0.zip"
+  },
+  "google-drive": {
+    "type": "agent-mcp",
+    "version": "2.0.0",
+    "hub_asset_id": "e6221f0e97e847e892a2a2ecc5da3119",
+    "zip": "connectors/google-drive/release/2.0.0/google-drive-2.0.0.zip"
+  },
+  "google-sheets": {
+    "type": "agent-mcp",
+    "version": "2.0.0",
+    "hub_asset_id": "22fc7109dc974a7889c57b13161dd4a0",
+    "zip": "connectors/google-sheets/release/2.0.0/google-sheets-2.0.0.zip"
+  },
+  "google-slides": {
+    "type": "agent-mcp",
+    "version": "2.0.0",
+    "hub_asset_id": "8147fe3401c74d5c9214294df92aaea3",
+    "zip": "connectors/google-slides/release/2.0.0/google-slides-2.0.0.zip"
+  },
+  "grant-proposal-team": {
+    "type": "agent-group",
+    "version": "1.0.0",
+    "hub_asset_id": "a61d20fbee154a58ad83c5abab71040c",
+    "zip": "expert-teams/grant-proposal-team/release/1.0.0/grant-proposal-team-1.0.0.zip"
+  },
+  "har-waterfall-review": {
+    "type": "skill",
+    "version": "1.0.0",
+    "hub_asset_id": "0122e955e35940bb892deccd451fdae9",
+    "zip": "releases/skill/har-waterfall-review/1.0.0/har-waterfall-review-1.0.0.zip"
+  },
+  "household-chore-rota-team": {
+    "type": "agent-group",
+    "version": "1.0.0",
+    "hub_asset_id": "fce4136061e340d78e801ff136ff716e",
+    "zip": "expert-teams/household-chore-rota-team/release/1.0.0/household-chore-rota-team-1.0.0.zip"
+  },
+  "household-essentials-restock-review-team": {
+    "type": "agent-group",
+    "version": "1.0.0",
+    "hub_asset_id": "c5215fbb73824f1a8552b9e382d00079",
+    "zip": "expert-teams/household-essentials-restock-review-team/release/1.0.0/household-essentials-restock-review-team-1.0.0-agent-group.zip"
+  },
+  "icloud-mail": {
+    "type": "agent-mcp",
+    "version": "2.0.0",
+    "hub_asset_id": "3241e6ae6904404780b39ff7a75d15b7",
+    "zip": "connectors/icloud-mail/release/2.0.0/icloud-mail-2.0.0-agent-mcp.zip"
+  },
+  "idea-difference-evidence": {
+    "type": "swarmskill",
+    "version": "1.0.0",
+    "hub_asset_id": "cd3b4d6a82a345838ab12b0a49c19bd1",
+    "zip": "releases/swarmskill/idea-difference-evidence/1.0.0/idea-difference-evidence-1.0.0.zip"
+  },
+  "intercom": {
+    "type": "agent-mcp",
+    "version": "2.0.0",
+    "hub_asset_id": "a5253ccf22c44785b4837dd54db76e11",
+    "zip": "connectors/intercom/release/2.0.0/intercom-2.0.0-agent-mcp.zip"
+  },
+  "interest-heartbeat": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "e7dab01d207542ee90d25ceb0774865e",
+    "zip": "releases/agent-plugin/interest-heartbeat/1.0.0/interest-heartbeat-1.0.0.zip"
+  },
+  "invaders-local": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "b15e592afcc34c51b26e181b69475e8d",
+    "zip": "releases/agent-plugin/invaders-local/1.0.0/invaders-local-1.0.0.zip"
+  },
+  "inventory-echelon-plan": {
+    "type": "swarmskill",
+    "version": "1.0.0",
+    "hub_asset_id": "8dac13032b7b46e9abea89d69b8aaf4b",
+    "zip": "releases/swarmskill/inventory-echelon-plan/1.0.0/inventory-echelon-plan-1.0.0.zip"
+  },
+  "jira-cloud": {
+    "type": "agent-mcp",
+    "version": "2.0.0",
+    "hub_asset_id": "bbd78853ec0b4114856c4503da016592",
+    "zip": "connectors/jira-cloud/release/2.0.0/jira-cloud-2.0.0-agent-mcp.zip"
+  },
+  "learning-output-style": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "a7485b0806d047798fe73a8d021f527d",
+    "zip": "releases/agent-plugin/learning-output-style/1.0.0/learning-output-style-1.0.0.zip"
+  },
+  "linear": {
+    "type": "agent-mcp",
+    "version": "2.0.0",
+    "hub_asset_id": "c4130e0911a64d30b4b25243379663a2",
+    "zip": "connectors/linear/release/2.0.0/linear-2.0.0-agent-mcp.zip"
+  },
+  "lms-courseware-acceptance": {
+    "type": "swarmskill",
+    "version": "1.0.0",
+    "hub_asset_id": "1f3da6898cdb4853a649ed7303d22005",
+    "zip": "releases/swarmskill/lms-courseware-acceptance/1.0.0/lms-courseware-acceptance-1.0.0.zip"
+  },
+  "local-music-library": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "7281e6d5062646b1ad564731fa6eeb0e",
+    "zip": "releases/agent-plugin/local-music-library/1.0.0/local-music-library-1.0.0.zip"
+  },
+  "logic-grid-puzzle-team": {
+    "type": "agent-group",
+    "version": "1.0.0",
+    "hub_asset_id": "ec1a859e952843deb12acf30accf2837",
+    "zip": "expert-teams/logic-grid-puzzle-team/release/1.0.0/logic-grid-puzzle-team-1.0.0.zip"
+  },
+  "lot-recall-trace": {
+    "type": "swarmskill",
+    "version": "1.0.0",
+    "hub_asset_id": "02c1cc82e022476484a10635ccaf3919",
+    "zip": "releases/swarmskill/lot-recall-trace/1.0.0/lot-recall-trace-1.0.0.zip"
+  },
+  "mail-delivery-diagnosis": {
+    "type": "swarmskill",
+    "version": "1.0.0",
+    "hub_asset_id": "87e9c26ac5374aca869c895ff3ac68f0",
+    "zip": "releases/swarmskill/mail-delivery-diagnosis/1.0.0/mail-delivery-diagnosis-1.0.0.zip"
+  },
+  "math-animation-storyboard": {
+    "type": "swarmskill",
+    "version": "1.0.0",
+    "hub_asset_id": "c774bf4be60b4762a0f7d14b5d4e73a9",
+    "zip": "releases/swarmskill/math-animation-storyboard/1.0.0/math-animation-storyboard-1.0.0.zip"
+  },
+  "math-olympiad": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "45aa43f7140d42e49645c8119e2322be",
+    "zip": "releases/agent-plugin/math-olympiad/1.0.0/math-olympiad-1.0.0.zip"
+  },
+  "mcp-server-dev": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "5a6a0ada106540b59a55aa8e57b824a7",
+    "zip": "releases/agent-plugin/mcp-server-dev/1.0.0/mcp-server-dev-1.0.0.zip"
+  },
+  "measurement-uncertainty-review": {
+    "type": "swarmskill",
+    "version": "1.0.0",
+    "hub_asset_id": "6a7e70a8b4454731802a0bb36ee5bc75",
+    "zip": "releases/swarmskill/measurement-uncertainty-review/1.0.0/measurement-uncertainty-review-1.0.0.zip"
+  },
+  "merchant-feed-triage": {
+    "type": "swarmskill",
+    "version": "1.0.0",
+    "hub_asset_id": "e34672fe52a44a249f9c7d2c2bf0fc5f",
+    "zip": "releases/swarmskill/merchant-feed-triage/1.0.0/merchant-feed-triage-1.0.0.zip"
+  },
+  "message-quota-audit": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "6ce1d87e9d544cc9be63b9266998bd15",
+    "zip": "releases/agent-plugin/message-quota-audit/1.0.0/message-quota-audit-1.0.0.zip"
+  },
+  "metric-definition-signoff": {
+    "type": "swarmskill",
+    "version": "1.0.0",
+    "hub_asset_id": "6a55f3fd759945f5a14d25c5f2f515ca",
+    "zip": "releases/swarmskill/metric-definition-signoff/1.0.0/metric-definition-signoff-1.0.0.zip"
+  },
+  "miro": {
+    "type": "agent-mcp",
+    "version": "2.0.0",
+    "hub_asset_id": "93f1db3dc9764257849c110ed8d58600",
+    "zip": "connectors/miro/release/2.0.0/miro-2.0.0-agent-mcp.zip"
+  },
+  "model-promotion-review": {
+    "type": "swarmskill",
+    "version": "1.0.0",
+    "hub_asset_id": "ae94b3922281454e8f08d39d95b15dc5",
+    "zip": "releases/swarmskill/model-promotion-review/1.0.0/model-promotion-review-1.0.0.zip"
+  },
+  "modern-web-guidance": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "d2f96c0cd3634d5b99eac02a1ada42fb",
+    "zip": "releases/agent-plugin/modern-web-guidance/1.0.0/modern-web-guidance-1.0.0.zip"
+  },
+  "motor-l0-screening": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "29178601e70a4c31a09abb9b44388cb4",
+    "zip": "releases/agent-plugin/motor-l0-screening/1.0.0/motor-l0-screening-1.0.0.zip"
+  },
+  "offline-allocation-workbench": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "6aab896060634dde819f1699001ac91c",
+    "zip": "releases/agent-plugin/offline-allocation-workbench/1.0.0/offline-allocation-workbench-1.0.0.zip"
+  },
+  "offline-backup-recovery": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "ec5e1e5da11f4b9ea322d9c00610b0d5",
+    "zip": "releases/agent-plugin/offline-backup-recovery/1.0.0/offline-backup-recovery-1.0.0.zip"
+  },
+  "offline-chess-analysis-workbench": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "ce4aae606a654a41b78be55a92a9dd57",
+    "zip": "releases/agent-plugin/offline-chess-analysis-workbench/1.0.0/offline-chess-analysis-workbench-1.0.0.zip"
+  },
+  "offline-circuit-lab": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "bd2a8c9e99ac4665bcc7a58c19fd0f35",
+    "zip": "releases/agent-plugin/offline-circuit-lab/1.0.0/offline-circuit-lab-1.0.0.zip"
+  },
+  "offline-ebook-reader": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "b3c08115b3d647a2b6d9e446cb0ba74b",
+    "zip": "releases/agent-plugin/offline-ebook-reader/1.0.0/offline-ebook-reader-1.0.0.zip"
+  },
+  "offline-mechanics-lab": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "1af7f1ef134349fdbfb155bf7f0bb38e",
+    "zip": "releases/agent-plugin/offline-mechanics-lab/1.0.0/offline-mechanics-lab-1.0.0.zip"
+  },
+  "offline-observing-planner": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "72e994c91c124154acdd3c313fd08109",
+    "zip": "releases/agent-plugin/offline-observing-planner/1.0.0/offline-observing-planner-1.0.0.zip"
+  },
+  "offline-optics-lab": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "895843df213748e6b54b0706268c7a39",
+    "zip": "releases/agent-plugin/offline-optics-lab/1.0.0/offline-optics-lab-1.0.0.zip"
+  },
+  "offline-pipe-network-workbench": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "718d194bc78d41d9874504268c6e9798",
+    "zip": "releases/agent-plugin/offline-pipe-network-workbench/1.0.0/offline-pipe-network-workbench-1.0.0.zip"
+  },
+  "offline-satellite-orbit-workbench": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "5d8e939bfa8f4934b0bab483b39d1cd7",
+    "zip": "releases/agent-plugin/offline-satellite-orbit-workbench/1.0.0/offline-satellite-orbit-workbench-1.0.0.zip"
+  },
+  "offline-score-workbench": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "0415dc28ac0a48a090d84c878eacfd8a",
+    "zip": "releases/agent-plugin/offline-score-workbench/1.0.0/offline-score-workbench-1.0.0.zip"
+  },
+  "offline-steam-properties-workbench": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "9f8780a649c541a69ec78cff5b7e9ccb",
+    "zip": "releases/agent-plugin/offline-steam-properties-workbench/1.0.0/offline-steam-properties-workbench-1.0.0.zip"
+  },
+  "online-order-payment-review-team": {
+    "type": "agent-group",
+    "version": "1.0.0",
+    "hub_asset_id": "d18c4539ecca4807ae65fb776c36d0cf",
+    "zip": "expert-teams/online-order-payment-review-team/release/1.0.0/online-order-payment-review-team-1.0.0-agent-group.zip"
+  },
+  "onsite-search-relevance": {
+    "type": "swarmskill",
+    "version": "1.0.0",
+    "hub_asset_id": "d17ad26679854d149181e078b6d59e54",
+    "zip": "releases/swarmskill/onsite-search-relevance/1.0.0/onsite-search-relevance-1.0.0.zip"
+  },
+  "parallel-exam-assembly": {
+    "type": "swarmskill",
+    "version": "1.0.0",
+    "hub_asset_id": "6b481ce627af4a51a4c8955c5e3da01c",
+    "zip": "releases/swarmskill/parallel-exam-assembly/1.0.0/parallel-exam-assembly-1.0.0.zip"
+  },
+  "pc-build-team": {
+    "type": "agent-group",
+    "version": "1.0.0",
+    "hub_asset_id": "aab0370f58a94b3e8e26ceaaa5cd4f7d",
+    "zip": "expert-teams/pc-build-team/release/1.0.0/pc-build-team-1.0.0.zip"
+  },
+  "pcb-fab-handoff": {
+    "type": "swarmskill",
+    "version": "1.0.0",
+    "hub_asset_id": "937d194560804757b6b5a97ef78d269d",
+    "zip": "releases/swarmskill/pcb-fab-handoff/1.0.0/pcb-fab-handoff-1.0.0.zip"
+  },
+  "pdf-signature-verification": {
+    "type": "swarmskill",
+    "version": "1.0.0",
+    "hub_asset_id": "26ea300559d0445d9d6973d239398d9a",
+    "zip": "releases/swarmskill/pdf-signature-verification/1.0.0/pdf-signature-verification-1.0.0.zip"
+  },
+  "pdf-viewer": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "9ea084284a7d465692076d51e5158f42",
+    "zip": "releases/agent-plugin/pdf-viewer/1.0.0/pdf-viewer-1.0.0.zip"
+  },
+  "persona-switcher": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "f3ff851bbb1a47149e786cd717775214",
+    "zip": "releases/agent-plugin/persona-switcher/1.0.0/persona-switcher-1.0.0.zip"
+  },
+  "photo-retention-review": {
+    "type": "swarmskill",
+    "version": "1.0.0",
+    "hub_asset_id": "0a36bab86b41459c8e6e019bb657299a",
+    "zip": "releases/swarmskill/photo-retention-review/1.0.0/photo-retention-review-1.0.0.zip"
+  },
+  "physics-assumption-check": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "e3d119abf7b242aa9b65c63faeb62c01",
+    "zip": "releases/agent-plugin/physics-assumption-check/1.0.0/physics-assumption-check-1.0.0.zip"
+  },
+  "picturereader": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "b144ce63757e4a599c4e24773183117a",
+    "zip": "releases/agent-plugin/picturereader/1.0.0/picturereader-1.0.0.zip"
+  },
+  "pitwall-f1": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "5f075e96075d4c07ab6c686bbbac2253",
+    "zip": "releases/agent-plugin/pitwall-f1/1.0.0/pitwall-f1-1.0.0.zip"
+  },
+  "podcast-feed-preflight": {
+    "type": "swarmskill",
+    "version": "1.0.0",
+    "hub_asset_id": "8c02a0d3621d44fbb2f76aff41624fce",
+    "zip": "releases/swarmskill/podcast-feed-preflight/1.0.0/podcast-feed-preflight-1.0.0.zip"
+  },
+  "print-pdf-preflight": {
+    "type": "swarmskill",
+    "version": "1.0.0",
+    "hub_asset_id": "c7b8aac94d6f4f9895bf1b6e2f4849e0",
+    "zip": "releases/swarmskill/print-pdf-preflight/1.0.0/print-pdf-preflight-1.0.0.zip"
+  },
+  "private-gpx-share": {
+    "type": "skill",
+    "version": "1.0.0",
+    "hub_asset_id": "d9d267ca42044f31a1f2bad5b8596fc9",
+    "zip": "releases/skill/private-gpx-share/1.0.0/private-gpx-share-1.0.0.zip"
+  },
+  "process-workbench": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "1750742f01fc44c18e1e90ae27de2673",
+    "zip": "releases/agent-plugin/process-workbench/1.0.0/process-workbench-1.0.0.zip"
+  },
+  "procurement-quote-review-team": {
+    "type": "agent-group",
+    "version": "1.0.0",
+    "hub_asset_id": "db12e07d26894c639d46495016da35ab",
+    "zip": "expert-teams/procurement-quote-review-team/release/1.0.0/procurement-quote-review-team-1.0.0.zip"
+  },
+  "project-context": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "9adb8c0fa967482482610b5fb328179f",
+    "zip": "releases/agent-plugin/project-context/1.0.0/project-context-1.0.0.zip"
+  },
+  "property-handover-evidence": {
+    "type": "swarmskill",
+    "version": "1.0.0",
+    "hub_asset_id": "cd950c6ee0ee4dde834acf85068ecd5e",
+    "zip": "releases/swarmskill/property-handover-evidence/1.0.0/property-handover-evidence-1.0.0.zip"
+  },
+  "purchase-order-receipt-invoice-review-team": {
+    "type": "agent-group",
+    "version": "1.0.0",
+    "hub_asset_id": "74433b0a7a904ed59f5d58a262a3dcb9",
+    "zip": "expert-teams/purchase-order-receipt-invoice-review-team/release/1.0.0/purchase-order-receipt-invoice-review-team-1.0.0-agent-group.zip"
+  },
+  "qr-label-sheets": {
+    "type": "skill",
+    "version": "1.0.0",
+    "hub_asset_id": "cc79ff3bcbbf40d4b0a36fc0a5ee970e",
+    "zip": "releases/skill/qr-label-sheets/1.0.0/qr-label-sheets-1.0.0.zip"
+  },
+  "qt-dev-review": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "dbc7955d12574e26b6f37fc4b20d66f5",
+    "zip": "releases/agent-plugin/qt-dev-review/1.0.0/qt-dev-review-1.0.0.zip"
+  },
+  "queue-capacity-workbench": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "0c724ffc0ad9404cb7d9c453edf744d9",
+    "zip": "releases/agent-plugin/queue-capacity-workbench/1.0.0/queue-capacity-workbench-1.0.0.zip"
+  },
+  "recurring-meeting-timezone-review-team": {
+    "type": "agent-group",
+    "version": "1.0.0",
+    "hub_asset_id": "9b149a1df0c643aea2e82bb684875277",
+    "zip": "expert-teams/recurring-meeting-timezone-review-team/release/1.0.0/recurring-meeting-timezone-review-team-1.0.0.zip"
+  },
+  "resale-listing-photo-review-team": {
+    "type": "agent-group",
+    "version": "1.0.0",
+    "hub_asset_id": "60c93c81dcc14dc4afd17f72066245af",
+    "zip": "expert-teams/resale-listing-photo-review-team/release/1.0.0/resale-listing-photo-review-team-1.0.0.zip"
+  },
+  "research-dataset-recompute": {
+    "type": "swarmskill",
+    "version": "1.0.0",
+    "hub_asset_id": "27f4106466ea4cf8b1697073b2530e7c",
+    "zip": "releases/swarmskill/research-dataset-recompute/1.0.0/research-dataset-recompute-1.0.0.zip"
+  },
+  "robot-route-review-team": {
+    "type": "agent-group",
+    "version": "1.0.0",
+    "hub_asset_id": "3d344559fe424b95ac5c7ec404d1240d",
+    "zip": "expert-teams/robot-route-review-team/release/1.0.0/robot-route-review-team-1.0.0.zip"
+  },
+  "round-robin-tournament-team": {
+    "type": "agent-group",
+    "version": "1.0.0",
+    "hub_asset_id": "b17b66ed3e994d229af82819980d9f8f",
+    "zip": "expert-teams/round-robin-tournament-team/release/1.0.0/round-robin-tournament-team-1.0.0.zip"
+  },
+  "rss-daily": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "262d417e096343b9b060abc4bf2a5374",
+    "zip": "releases/agent-plugin/rss-daily/1.0.0/rss-daily-1.0.0.zip"
+  },
+  "school-notice-action-review-team": {
+    "type": "agent-group",
+    "version": "1.0.0",
+    "hub_asset_id": "34c4346c5b214e40b51e47ea5b910e21",
+    "zip": "expert-teams/school-notice-action-review-team/release/1.0.0/school-notice-action-review-team-1.0.0-agent-group.zip"
+  },
+  "screenshot-redaction-review-team": {
+    "type": "agent-group",
+    "version": "1.0.0",
+    "hub_asset_id": "bba6d6f505404d4ca02975824bc5d21c",
+    "zip": "expert-teams/screenshot-redaction-review-team/release/1.0.0/screenshot-redaction-review-team-1.0.0.zip"
+  },
+  "service-agent-outcome-review": {
+    "type": "swarmskill",
+    "version": "1.0.0",
+    "hub_asset_id": "d47cc8b2b66a4044b0e693b1b798c3bb",
+    "zip": "releases/swarmskill/service-agent-outcome-review/1.0.0/service-agent-outcome-review-1.0.0.zip"
+  },
+  "solid-mesh-workbench": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "0f3918fc33d040f4b4dfcc12fdbe1a5e",
+    "zip": "releases/agent-plugin/solid-mesh-workbench/1.0.0/solid-mesh-workbench-1.0.0.zip"
+  },
+  "source-preview-recovery": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "c5590645f32b43aca302fc4a75254dc4",
+    "zip": "releases/agent-plugin/source-preview-recovery/1.0.0/source-preview-recovery-1.0.0.zip"
+  },
+  "staff-roster-gap": {
+    "type": "swarmskill",
+    "version": "1.0.0",
+    "hub_asset_id": "e7fb7c6d136346d08861ef495381adbd",
+    "zip": "releases/swarmskill/staff-roster-gap/1.0.0/staff-roster-gap-1.0.0.zip"
+  },
+  "state-machine-audit": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "375824af2f734790b818f3dc358bc31a",
+    "zip": "releases/agent-plugin/state-machine-audit/1.0.0/state-machine-audit-1.0.0.zip"
+  },
+  "store-coverage-review": {
+    "type": "swarmskill",
+    "version": "1.0.0",
+    "hub_asset_id": "c3ff76b94e054363a607723a8559c5a0",
+    "zip": "releases/swarmskill/store-coverage-review/1.0.0/store-coverage-review-1.0.0.zip"
+  },
+  "story-workbench": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "959de29cc9f246318bd5f860ddf173ae",
+    "zip": "releases/agent-plugin/story-workbench/1.0.0/story-workbench-1.0.0.zip"
+  },
+  "subscription-entitlement-review": {
+    "type": "swarmskill",
+    "version": "1.0.0",
+    "hub_asset_id": "d6286992e1524191a74f6b83b34e5ff4",
+    "zip": "releases/swarmskill/subscription-entitlement-review/1.0.0/subscription-entitlement-review-1.0.0.zip"
+  },
+  "survey-skip-logic-review-team": {
+    "type": "agent-group",
+    "version": "1.0.0",
+    "hub_asset_id": "44ea543a8f734db3953f228e3d9919bd",
+    "zip": "expert-teams/survey-skip-logic-review-team/release/1.0.0/survey-skip-logic-review-team-1.0.0.zip"
+  },
+  "takeout-photo-timeline": {
+    "type": "skill",
+    "version": "1.0.0",
+    "hub_asset_id": "4fa2b2cd25c64e6e88f7aff9c49cf91c",
+    "zip": "releases/skill/takeout-photo-timeline/1.0.0/takeout-photo-timeline-1.0.0.zip"
+  },
+  "talk-recording-review": {
+    "type": "swarmskill",
+    "version": "1.0.0",
+    "hub_asset_id": "79c2abac270c4e27bf4fae2b4787b026",
+    "zip": "releases/swarmskill/talk-recording-review/1.0.0/talk-recording-review-1.0.0.zip"
+  },
+  "timber-cut-list-review-team": {
+    "type": "agent-group",
+    "version": "1.0.0",
+    "hub_asset_id": "ca1bd403512d4ae9a077df649272ca7e",
+    "zip": "expert-teams/timber-cut-list-review-team/release/1.0.0/timber-cut-list-review-team-1.0.0.zip"
+  },
+  "tou-bill-review-team": {
+    "type": "agent-group",
+    "version": "1.0.0",
+    "hub_asset_id": "a4238811d16d4a5db65e34fbeae6d1e1",
+    "zip": "expert-teams/tou-bill-review-team/release/1.0.0/tou-bill-review-team-1.0.0.zip"
+  },
+  "training-qualification-coverage-team": {
+    "type": "agent-group",
+    "version": "1.0.0",
+    "hub_asset_id": "2be229abce54442da22024e620bf9252",
+    "zip": "expert-teams/training-qualification-coverage-team/release/1.0.0/training-qualification-coverage-team-1.0.0.zip"
+  },
+  "vcard-contact-merge": {
+    "type": "skill",
+    "version": "1.0.0",
+    "hub_asset_id": "e81d89d983ec47049e2aaa52f4119026",
+    "zip": "releases/skill/vcard-contact-merge/1.0.0/vcard-contact-merge-1.0.0.zip"
+  },
+  "verified-file-volumes": {
+    "type": "skill",
+    "version": "1.0.0",
+    "hub_asset_id": "ae547a9bf350400c83ee77246de1d36e",
+    "zip": "releases/skill/verified-file-volumes/1.0.0/verified-file-volumes-1.0.0.zip"
+  },
+  "video-channel-ops": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "eaeb244320fe45fd8b8cad14c568e738",
+    "zip": "releases/agent-plugin/video-channel-ops/1.0.0/video-channel-ops-1.0.0.zip"
+  },
+  "video-revision-caption-review-team": {
+    "type": "agent-group",
+    "version": "1.0.0",
+    "hub_asset_id": "20637a6d743e46729ddc287a25c75edb",
+    "zip": "expert-teams/video-revision-caption-review-team/release/1.0.0/video-revision-caption-review-team-1.0.0-agent-group.zip"
+  },
+  "video-size-budget": {
+    "type": "skill",
+    "version": "1.0.0",
+    "hub_asset_id": "466fdce4e78a4d2c917163c495f37c12",
+    "zip": "releases/skill/video-size-budget/1.0.0/video-size-budget-1.0.0.zip"
+  },
+  "warehouse-stocktake-reconciliation-team": {
+    "type": "agent-group",
+    "version": "1.0.0",
+    "hub_asset_id": "358d560188904cd38f2eb25d95bc5a34",
+    "zip": "expert-teams/warehouse-stocktake-reconciliation-team/release/1.0.0/warehouse-stocktake-reconciliation-team-1.0.0.zip"
+  },
+  "web-app-icon-kit": {
+    "type": "skill",
+    "version": "1.0.0",
+    "hub_asset_id": "98dc805d47274571b5248de778488049",
+    "zip": "releases/skill/web-app-icon-kit/1.0.0/web-app-icon-kit-1.0.0.zip"
+  },
+  "web-archive-replay": {
+    "type": "swarmskill",
+    "version": "1.0.0",
+    "hub_asset_id": "1fad3446d286469b9f36fadf26c75413",
+    "zip": "releases/swarmskill/web-archive-replay/1.0.0/web-archive-replay-1.0.0.zip"
+  },
+  "web3d-asset-lab": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "a75666dd62474dd2a66132c11d129bb1",
+    "zip": "releases/agent-plugin/web3d-asset-lab/1.0.0/web3d-asset-lab-1.0.0.zip"
+  },
+  "weekly-timesheet-review-team": {
+    "type": "agent-group",
+    "version": "1.0.0",
+    "hub_asset_id": "641187ace0ae4e3488aa7cbfe2d1d075",
+    "zip": "expert-teams/weekly-timesheet-review-team/release/1.0.0/weekly-timesheet-review-team-1.0.0.zip"
+  },
+  "windows-toolkit": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "c5a9353cac1f43daaa4a426aa714cac0",
+    "zip": "releases/agent-plugin/windows-toolkit/1.0.0/windows-toolkit-1.0.0.zip"
+  },
+  "word-citation-notes": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "8317ec38aa6440aa872522d5c9d82be6",
+    "zip": "releases/agent-plugin/word-citation-notes/1.0.0/word-citation-notes-1.0.0.zip"
+  },
+  "word-vault-local": {
+    "type": "agent-plugin",
+    "version": "1.0.0",
+    "hub_asset_id": "e1e58d56e9c3473a93a696369ddd6d8c",
+    "zip": "releases/agent-plugin/word-vault-local/1.0.0/word-vault-local-1.0.0.zip"
+  }
+}

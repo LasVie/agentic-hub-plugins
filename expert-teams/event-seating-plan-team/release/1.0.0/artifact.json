@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "display_name": "宴席座位编排复核专家团",
   "zip": "event-seating-plan-team-1.0.0.zip",
-  "sha256": "ffe53a37408a434e7d2ea7f8a2264c1676568bee8bf6c069f6cbd9b4ae9dc18a",
+  "sha256": "e52301ecb2d945be966cee92eb87cb07f79d1cbe9ccf3d425bad62b9d4d1b1b6",
   "payload_sha256": {
     "README.md": "c36f590858a314d919e51d907be988b59994ab9c2bac05fffab9f3d60693487f",
     "agents/intake/manifest.json": "a7f843e172d2c41f3cbe8a5293d3d49e3e3c2d2561b38439562b45970fc26bc9",
@@ -28,11 +28,10 @@
     "scripts/seating_tools.py": "0baac0f776174315df70664dbf4717ed7980225af84230c1eeea04ca85712f91",
     "skills/seating-evidence/SKILL.md": "69589717e50626fc252e915897106f9d0ee4c2909cce5e5401fcfbccff8ad300"
   },
-  "origin": "public Agentic Hub archive reconciliation",
   "hub_asset_id": "f67e7678aec040a69d0a299e583841d5",
   "hub_url": "https://agentichub.openjiuwen.com/assets/f67e7678aec040a69d0a299e583841d5?version=1.0.0",
-  "hub_publisher": "LasVie",
   "hub_download_sha256": "84376162f2328ab2b1f1bb859414f1d826a06d5982796382501d68ea1af2db61",
-  "verified_on": "2026-12-07",
-  "archive_source": "wrapped official payload"
+  "hub_icon_sha256": "6fd7509298fb98258af9a8e51052c5c4e40f86096555c58732883a54b19184ab",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07"
 }

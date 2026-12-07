@@ -1,11 +1,10 @@
 {
-  "schema_version": 1,
-  "asset_id": "repo:agent-plugin:archify-graph-tools",
-  "type": "agent-plugin",
   "name": "archify-graph-tools",
+  "type": "agent-plugin",
   "version": "1.0.0",
+  "display_name": "交互图谱校验与交付",
   "zip": "archify-graph-tools-1.0.0.zip",
-  "sha256": "a3df97a8c026b6f70ae7e045c46319e20629824ab0058db243e171f47a0c6258",
+  "sha256": "d0264fb0b56d3d0deff9a0c93bc802403f1b453bea500f4eaf10de01d0f96a1b",
   "payload_sha256": {
     "README.md": "5b7e46e6e49bed01d4cd634754028e4d66c3a32b3251dbc49ecc911785830106",
     "THIRD_PARTY_NOTICES.md": "1cd1889b932f53fc9f55ebcd7974d55d8103cff85d9506503a1ff8bf607a5f40",
@@ -160,7 +159,16 @@
     "vendor/archify/scripts/update-contract.mjs": "b6eb5e18ebea770c0a0c2cf2ba45d122d85abe61e94b9a5426602a9f84910b31",
     "vendor/archify/skill-release.json": "1ea25551e0359e547267d40e83812ffd1a7bdf7398826b65f2a2fcf1a11ba596"
   },
-  "provenance_mode": "ported",
-  "source_review_sha256": "434f8ae64dadee92565e0942dcb922f7a346c58273e77f0468bce9eef5eb3953",
-  "functional_test_report_sha256": "063f21b7459453eceb72bd2354e3931192a32f149c2dbdfd8a8c594506491a81"
+  "hub_asset_id": "21cbd7759f7440e1a5c043161368be30",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/21cbd7759f7440e1a5c043161368be30?version=1.0.0",
+  "hub_download_sha256": "b0b5b2487844ffad90682c9bbfab0a15a3de5b780f886dcb313c42fd96e03140",
+  "hub_icon_sha256": "0540a64c8302c6038d26059c4cc9fd0ab845214ac38fc45a2c3f100110dc9306",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07",
+  "tested_source_handoff": {
+    "version": "1.0.0",
+    "sha256": "a3df97a8c026b6f70ae7e045c46319e20629824ab0058db243e171f47a0c6258",
+    "source_review_sha256": "434f8ae64dadee92565e0942dcb922f7a346c58273e77f0468bce9eef5eb3953",
+    "functional_test_report_sha256": "063f21b7459453eceb72bd2354e3931192a32f149c2dbdfd8a8c594506491a81"
+  }
 }

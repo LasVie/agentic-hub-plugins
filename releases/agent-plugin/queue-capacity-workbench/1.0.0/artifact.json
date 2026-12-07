@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "display_name": "离线排队容量实验台",
   "zip": "queue-capacity-workbench-1.0.0.zip",
-  "sha256": "a55a70fa2555951ec96b239a90294e84c6de04cc4e4400f1c0b61de814b29242",
+  "sha256": "75c3790c1bcca5fb626018cdd072ea9b96ecda02d211bb5df9468720a8e7bef0",
   "payload_sha256": {
     "README.md": "fe66e248f189dde9988c9d7aaa7811a67209ef414b42a97388643714fb44f08d",
     "THIRD_PARTY_NOTICES.md": "76a1a6a5c4e2783f1071a84ebfc1d93edf67852e88edeb0b6bbd8cf9fa3c01b7",
@@ -38,11 +38,16 @@
     "web/index.html": "97e0b9299ccd937c8cd04558cb4b0e3bb49596b30e15be36283ce4f2229f3857",
     "web/style.css": "d1eefc4d7588d3a8eb4d62af345cbbda254a24b4726632f3b28ef948bf76b01c"
   },
-  "origin": "public Agentic Hub archive reconciliation",
   "hub_asset_id": "0c724ffc0ad9404cb7d9c453edf744d9",
   "hub_url": "https://agentichub.openjiuwen.com/assets/0c724ffc0ad9404cb7d9c453edf744d9?version=1.0.0",
-  "hub_publisher": "LasVie",
   "hub_download_sha256": "ecf649af5aa7e7abf1be530100640236cbbc2a222d28da5690c302dca94a2911",
+  "hub_icon_sha256": "041b0467c7ac246866043e0502d26b8f326cc06eaaae6ca9de56f53eef32fe74",
+  "hub_publisher": "LasVie",
   "verified_on": "2026-12-07",
-  "archive_source": "wrapped official payload"
+  "tested_source_handoff": {
+    "version": "1.0.1",
+    "sha256": "2335d36aa1e5c2276084ba76441d2e455a1353988d810eb61894928743f89438",
+    "source_review_sha256": "eca08ea9e003bc7e969132c177aac4ba1a887b67305065e39376ef0da796857f",
+    "functional_test_report_sha256": "c9cc1c45375a11e218475213794ba47251acc09e2c5c8390ffed60c9ce4f42e8"
+  }
 }

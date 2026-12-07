@@ -1,11 +1,10 @@
 {
-  "schema_version": 1,
-  "asset_id": "repo:agent-plugin:project-context",
-  "type": "agent-plugin",
   "name": "project-context",
+  "type": "agent-plugin",
   "version": "1.0.0",
+  "display_name": "项目资料导航",
   "zip": "project-context-1.0.0.zip",
-  "sha256": "6e153ee7694cf04ff6cf8dc5969632fde35928842ae391ec4e104a2e255ed669",
+  "sha256": "eff8e0783058d5bcd48e6cc1d055edb1ea26d8036e6e99f862e4bdbaabf46aea",
   "payload_sha256": {
     "README.md": "f495734d173e7cea5ab34c95d4effc31ea5694e35949d6bdf3ece295028552fc",
     "THIRD_PARTY_NOTICES.md": "3fb83cb4a68ef8cf553c8d14978eff991caee3096b6c688c56c2926a95dcf921",
@@ -16,7 +15,7 @@
     "demo/src/login.py": "f15277a1e445ad3f63854a073e6f8554b57ae7d62885ba63b7b8979370cc3c8a",
     "demo/tests/test_login.py": "99d93789207ef1cb5b60551cea0309013bcd03c7dc52f11725da0fe6768b7a14",
     "licenses/dsh-knit/LICENSE": "8f0d3535cb8e31e61cf6ebf0d9d4f0aa9509659c3ff43d8d77e1f6c5f6972cbb",
-    "manifest.json": "8e6834b92cd5c3f07ec2fdb17476cb5775533ef6491f6212822c6312dab3e228",
+    "manifest.json": "ce846c825ed76788a839f06debe9be9121923d638c5628a852d215dac9231ec4",
     "mcps/project-context/mcp.json": "87a1b07bba21dec7a760a24f0ed88e0a23282cbd45b7577642af43ae8d6c281b",
     "runtime/engine.py": "28999021acc18005ca54299bf7cd1ee4007e76d64ae46fc85a39c39506554751",
     "runtime/rank.mjs": "9535b69b925fb99a37bff550ff8260124beeaeed3c18ab0fb2c1e62ab75154bf",
@@ -30,7 +29,16 @@
     "vendor/dsh-knit/relations.js": "6b56ad603a0e230224e97d87c3c95ef4eeb7eb745caf3f53b8d24e247db26a9b",
     "vendor/dsh-knit/relevance.js": "9dae39cd6d6d5336b887beb9a8c45b027c80969970350e9ebae93aad6259285f"
   },
-  "provenance_mode": "ported",
-  "source_review_sha256": "af4cd9c347694cacf3b034165480f12271f36f6e15e9c8a164032d7ad45ab6cb",
-  "functional_test_report_sha256": "16987fe561ecc65ec4c9830c399b6c2c648786ca5d17e76e6dd1eb6c3b647697"
+  "hub_asset_id": "9adb8c0fa967482482610b5fb328179f",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/9adb8c0fa967482482610b5fb328179f?version=1.0.0",
+  "hub_download_sha256": "c35b41c133a1734d2798dbac76b7927fb6c7bd7f7c94b93e1a8a567188e83063",
+  "hub_icon_sha256": "36be7249cc4b7c50e6b84107b89097ca05bbf305940184cac2ad777a65737719",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07",
+  "tested_source_handoff": {
+    "version": "1.0.0",
+    "sha256": "6e153ee7694cf04ff6cf8dc5969632fde35928842ae391ec4e104a2e255ed669",
+    "source_review_sha256": "af4cd9c347694cacf3b034165480f12271f36f6e15e9c8a164032d7ad45ab6cb",
+    "functional_test_report_sha256": "16987fe561ecc65ec4c9830c399b6c2c648786ca5d17e76e6dd1eb6c3b647697"
+  }
 }

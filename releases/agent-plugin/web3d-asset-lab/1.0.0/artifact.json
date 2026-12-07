@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "display_name": "网页 3D 模型瘦身台",
   "zip": "web3d-asset-lab-1.0.0.zip",
-  "sha256": "85b34f7a6d9751f6bf13652d62913de37fe749dc9a4ab380929c29f963f30fbd",
+  "sha256": "72b2cce9a06c0e9f19c95c05990b751618916888b2039c9485e663385f093b00",
   "payload_sha256": {
     "README.md": "552cd0962514d8c9e16aee89d45ff4891c4ee3ad7d0d33dd1c07ed0531f3645b",
     "THIRD_PARTY_NOTICES.md": "3e51c7c2e4a5ff3e3f079aec7d92277ffa90991be8f406debcd302ba3e291d26",
@@ -34,11 +34,16 @@
     "web/index.html": "27a7cb8926ca1d9c44e9f2a71bc1421b94507fbc7193a3ad94e8c4988cfa93c5",
     "web/style.css": "d5cd2a305273847b767670d0f8acacd9fed5ece3a618e816e58d7f0c198db840"
   },
-  "origin": "public Agentic Hub archive reconciliation",
   "hub_asset_id": "a75666dd62474dd2a66132c11d129bb1",
   "hub_url": "https://agentichub.openjiuwen.com/assets/a75666dd62474dd2a66132c11d129bb1?version=1.0.0",
-  "hub_publisher": "LasVie",
   "hub_download_sha256": "ae7f5fefc55fbe65b16e1f2f31dd32a60526bccc19532b8646dedf61bd5561c1",
+  "hub_icon_sha256": "482fb393449bb142acb2febffe11fb3f29c877d9c5896889abbeb95ccf65e581",
+  "hub_publisher": "LasVie",
   "verified_on": "2026-12-07",
-  "archive_source": "wrapped official payload"
+  "tested_source_handoff": {
+    "version": "1.0.5",
+    "sha256": "bfa66c5faa59cf88127633e94137de808b16c521a15a196e41ee0fb539384c0a",
+    "source_review_sha256": "1d2d1cb2184330d9a45d67a9b4f012f453ac6eabfe8cce8846f81d08ac701e01",
+    "functional_test_report_sha256": "b4d932baa4084cc8c7a96e83605af113b603573d09318966ee6db7475f0c21c6"
+  }
 }

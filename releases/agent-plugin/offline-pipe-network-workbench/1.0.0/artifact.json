@@ -1,11 +1,10 @@
 {
-  "schema_version": 1,
-  "asset_id": "repo:agent-plugin:offline-pipe-network-workbench",
-  "type": "agent-plugin",
   "name": "offline-pipe-network-workbench",
+  "type": "agent-plugin",
   "version": "1.0.0",
+  "display_name": "离线管网水力工作台",
   "zip": "offline-pipe-network-workbench-1.0.0.zip",
-  "sha256": "dd16d4fe65be52c55a3f379a2014e69cdc11e3f1a6eb8e730e9091668bc1d3f6",
+  "sha256": "79c7262bcdafe267bb46a428816e540fc758a267d644d3f8c584df35bcb82550",
   "payload_sha256": {
     "README.md": "e647cd95215124ff81fb1b6bd8f8f05ed1c501140ce819b34c0914f066d09b51",
     "THIRD_PARTY_NOTICES.md": "8618315c5600352c339fc7b1a015028d2ed6f4b585b870a269069864befd26d5",
@@ -41,7 +40,16 @@
     "web/vendor/epanet/index.mjs": "13f8402606a0a604a0136bfb4fea66041b67bb070e1daf5997d1520ee3cf40f9",
     "web/worker.js": "5f0a0bf0efa9a34fcd931ca7240b50f93b7af67a17aacf89604dd481bdf1aedd"
   },
-  "provenance_mode": "ported",
-  "source_review_sha256": "95ec1688e3664764da603146b09ec3dde46d08bdc918929c6467fe53ccc678a8",
-  "functional_test_report_sha256": "22111ed0d62c85e250ae686a29bd533937383904ca907672fdb98f0ace56dca0"
+  "hub_asset_id": "718d194bc78d41d9874504268c6e9798",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/718d194bc78d41d9874504268c6e9798?version=1.0.0",
+  "hub_download_sha256": "50683300fcf623fb68d355b95e874c31d6f6b852b15365129f785bcbf063ef45",
+  "hub_icon_sha256": "771dcc7c745061943a5a6f69be6bc345c0d553968ccd4f5421d1ffc4f702e197",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07",
+  "tested_source_handoff": {
+    "version": "1.0.0",
+    "sha256": "dd16d4fe65be52c55a3f379a2014e69cdc11e3f1a6eb8e730e9091668bc1d3f6",
+    "source_review_sha256": "95ec1688e3664764da603146b09ec3dde46d08bdc918929c6467fe53ccc678a8",
+    "functional_test_report_sha256": "22111ed0d62c85e250ae686a29bd533937383904ca907672fdb98f0ace56dca0"
+  }
 }

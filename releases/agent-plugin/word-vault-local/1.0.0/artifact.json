@@ -1,11 +1,10 @@
 {
-  "schema_version": 1,
-  "asset_id": "repo:agent-plugin:word-vault-local",
-  "type": "agent-plugin",
   "name": "word-vault-local",
+  "type": "agent-plugin",
   "version": "1.0.0",
+  "display_name": "词汇练习室",
   "zip": "word-vault-local-1.0.0.zip",
-  "sha256": "9769327de19ef7413ec4d6f1571c9fa618adbed089e377ad358217f4739d69c0",
+  "sha256": "d4cea484718cb6029f6cf555d8777f07fb329c1b99b97c3d58337c1e92db11c6",
   "payload_sha256": {
     "README.md": "a5b9233f3d125f59ae078d6b2bb637da73d65ddf4239c9e00af0486397f3330d",
     "THIRD_PARTY_NOTICES.md": "b31103e3eb54fdc2a42090802e4427744f53b8d19b3b0b6ee981db3bec223d5c",
@@ -26,7 +25,16 @@
     "ui/style.css": "e46b66c607568cd3eabab0d906c2115cbf4e300023c693471c2e9f6d88e2e05d",
     "vendor/words.mjs": "8243f11daf53f9b1ba161a9454d7d80cf481e8e45e6ef41c80f7c07ff306bce8"
   },
-  "provenance_mode": "ported",
-  "source_review_sha256": "1384310ae637c6e98a5ecfb2218a35947b19fc6198492aeea433de1dbf3fd6a5",
-  "functional_test_report_sha256": "f12127441743c948ed952ee075ae10fb1abb05a6d0f9b5b3d62123c13812168c"
+  "hub_asset_id": "e1e58d56e9c3473a93a696369ddd6d8c",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/e1e58d56e9c3473a93a696369ddd6d8c?version=1.0.0",
+  "hub_download_sha256": "cc72c32bf0803b0810a4c78bc7a92cdbb4b1e11eaf4b88bf6c467c32d03a4829",
+  "hub_icon_sha256": "e609630289e5a77c67b71dc97fbaa4da63d72a6b5c7628eb50ab15a851cbc763",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07",
+  "tested_source_handoff": {
+    "version": "1.0.0",
+    "sha256": "9769327de19ef7413ec4d6f1571c9fa618adbed089e377ad358217f4739d69c0",
+    "source_review_sha256": "1384310ae637c6e98a5ecfb2218a35947b19fc6198492aeea433de1dbf3fd6a5",
+    "functional_test_report_sha256": "f12127441743c948ed952ee075ae10fb1abb05a6d0f9b5b3d62123c13812168c"
+  }
 }

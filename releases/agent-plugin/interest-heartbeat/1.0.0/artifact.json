@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "display_name": "兴趣心跳主动分享",
   "zip": "interest-heartbeat-1.0.0.zip",
-  "sha256": "cb8529fd1bcd167cb8ba94183e459703292042d472e2b844841cd03c96bbe1c5",
+  "sha256": "e7546f957a8ff379297883bf2347a04ea9deb4a08be4d85bb356956dfcf7888f",
   "payload_sha256": {
     "README.md": "62a1875515e8bb373280323530b9b16cee403703669cb547313841f27b5c71eb",
     "THIRD_PARTY_NOTICES.md": "aa162ca1dc444360e6a9f3e32341737ba430d9cac4a88a39d476fef3c6e81413",
@@ -18,11 +18,16 @@
     "tools/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "tools/plugin_tool.py": "e9508e2ba6eebe62209178435ad2fe58ec5d4bf4a18a67ffd850ad56235a9eaa"
   },
-  "origin": "public Agentic Hub archive reconciliation",
   "hub_asset_id": "e7dab01d207542ee90d25ceb0774865e",
   "hub_url": "https://agentichub.openjiuwen.com/assets/e7dab01d207542ee90d25ceb0774865e?version=1.0.0",
-  "hub_publisher": "LasVie",
   "hub_download_sha256": "8d352d0cdf6e9765c6069d39774960d305797a6a3e478b5430e83507ff61d624",
+  "hub_icon_sha256": "a96bb49e7510be79af4b9031155e3dd0372fd9059cb0ad902a52d8bbf1a9fd4d",
+  "hub_publisher": "LasVie",
   "verified_on": "2026-12-07",
-  "archive_source": "wrapped official payload"
+  "tested_source_handoff": {
+    "version": "1.0.3",
+    "sha256": "11a86df6170ae62ad06398bae4ad142438a8cca8e7df7083a04fa81beed3d034",
+    "source_review_sha256": "91505e52a1c79beb5fdda1b97c4553f39b9b95631a42d72ef4f0b8d9de52cd65",
+    "functional_test_report_sha256": "0b0ed0f54af9224036553d14a116e25015d7fcac2094dd81632f6d343290dd72"
+  }
 }

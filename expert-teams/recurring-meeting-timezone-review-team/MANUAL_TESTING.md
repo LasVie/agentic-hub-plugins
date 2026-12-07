@@ -13,7 +13,7 @@
 | 文件 | SHA-256 |
 | --- | --- |
 | [原生测试 ZIP（历史）](https://github.com/LasVie/agentic-hub-plugins/blob/f1a66c2f8f7c7e734f563124f3a8c4bd832e97b3/expert-teams/recurring-meeting-timezone-review-team/test-packages/recurring-meeting-timezone-review-team-1.0.0-native.zip) | `7fd40e9c9121331ddb268c77434fc522f59074b3fe1ac9ec9cced78bc4a951d9` |
-| [同一载荷的市场包装 ZIP](release/1.0.0/recurring-meeting-timezone-review-team-1.0.0-agent-group.zip) | `b3439f95f0d6c6f19cb36015968ce737b70d624fe06b82bac1f4ef7701ee055a` |
+| [同一载荷的市场包装 ZIP](https://github.com/LasVie/agentic-hub-plugins/blob/fd93cb4468328723ab91d2cdd7ed634a6792aaf5/expert-teams/recurring-meeting-timezone-review-team/release/1.0.0/recurring-meeting-timezone-review-team-1.0.0-agent-group.zip) | `b3439f95f0d6c6f19cb36015968ce737b70d624fe06b82bac1f4ef7701ee055a` |
 
 ## 首轮测试
 

@@ -1,21 +1,29 @@
 {
-  "schema_version": 1,
-  "asset_id": "repo:agent-plugin:flow-cost-calculator",
-  "type": "agent-plugin",
   "name": "flow-cost-calculator",
+  "type": "agent-plugin",
   "version": "1.0.0",
+  "display_name": "流动效率与持续成本测算",
   "zip": "flow-cost-calculator-1.0.0.zip",
-  "sha256": "a75d6c68f867bb0f8c06c10a76bb542dc6838ce230f98e00508aa107ab1bebb8",
+  "sha256": "42017ff0217da3c87e98f29bd2c58b3297e8360979be9b2f0142423b9ae50053",
   "payload_sha256": {
+    "README.md": "41c605a23b193102d2136aa1f330581f09a89fcccecb45b0834a9de16a5ed0aa",
+    "THIRD_PARTY_NOTICES.md": "964504002c2479035c645d09474066c2ee776de3d92f0b7c3cb07bdce01f9d66",
     "licenses/agile-forge-praxis-plugin/LICENSE": "e48574787df82fe240185a85682b0020e066ca48d53810d4ae91d38df7e642be",
     "manifest.json": "6fd6a1ee81e654ad1e5168f21610c18c04b033a8c77ec592b1adf4810d684d9e",
-    "README.md": "41c605a23b193102d2136aa1f330581f09a89fcccecb45b0834a9de16a5ed0aa",
     "skills/business-case-running-costs/SKILL.md": "92faa9bbbca8667ead790031cb2ac62fbc13969038722c3c467842f5c2525d64",
     "skills/flow-efficiency/SKILL.md": "f1e126460f1e2263140d5558e61d61c310c062d8f461ec08b8f27d8453a441bd",
-    "THIRD_PARTY_NOTICES.md": "964504002c2479035c645d09474066c2ee776de3d92f0b7c3cb07bdce01f9d66",
     "tools/flow_cost.py": "c401b80b7deff5f067e8bc4c084a6e736a4df6ab06d5b56bc383b603695e043e"
   },
-  "provenance_mode": "ported",
-  "source_review_sha256": "d719ad5f9d2c21e4361f240c9605999310c6161279e67701fbc28ec2ee8576eb",
-  "functional_test_report_sha256": "2502f82467c0c2f57dcf16b84157fcd3ee1e103ba4d9c0bf2760a13ebadd25ac"
+  "hub_asset_id": "3023459826564993a5884f30aa26e3b4",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/3023459826564993a5884f30aa26e3b4?version=1.0.0",
+  "hub_download_sha256": "e54548415fad0fb5bb11eaf825c2d4adfc502e55a97038b162df2d6e35f0b2d5",
+  "hub_icon_sha256": "000d40e74f444f0e1e4ba7bc4089ee430c4550268d77d97e9891ac313fed212f",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07",
+  "tested_source_handoff": {
+    "version": "1.0.0",
+    "sha256": "a75d6c68f867bb0f8c06c10a76bb542dc6838ce230f98e00508aa107ab1bebb8",
+    "source_review_sha256": "d719ad5f9d2c21e4361f240c9605999310c6161279e67701fbc28ec2ee8576eb",
+    "functional_test_report_sha256": "2502f82467c0c2f57dcf16b84157fcd3ee1e103ba4d9c0bf2760a13ebadd25ac"
+  }
 }

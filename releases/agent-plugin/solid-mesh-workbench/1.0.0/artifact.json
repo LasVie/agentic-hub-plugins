@@ -1,11 +1,10 @@
 {
-  "schema_version": 1,
-  "asset_id": "repo:agent-plugin:solid-mesh-workbench",
-  "type": "agent-plugin",
   "name": "solid-mesh-workbench",
+  "type": "agent-plugin",
   "version": "1.0.0",
+  "display_name": "立体网格布尔工坊",
   "zip": "solid-mesh-workbench-1.0.0.zip",
-  "sha256": "5c3c4315bab1107752220c13e4061d931dfd23a3a3e970519130f51b16904de6",
+  "sha256": "7263732c1813287a8e465e5fbadb02eab60f1d0295eef9a6da4be96224ff8c9d",
   "payload_sha256": {
     "README.md": "809bf8aee388fb12c7462bace487a00f0f8511f8c73513e61a9f5b02e153c175",
     "THIRD_PARTY_NOTICES.md": "04838f7dd08293a86c92e4e2fdfffc57a4a3a2d84602fa7db38f78dfc6be4033",
@@ -40,7 +39,7 @@
     "licenses/quickhull/UPSTREAM_STATEMENT.txt": "33a17d786038d3beb8f18c81c81e5ac02b2174788088a6ba04e15ce4a5d0b40e",
     "licenses/sun-math/LICENSE": "fab59bf30f8584efc423cafe2e71d9f055b165708a505f80209db0ba34ea7b27",
     "licenses/tbtsvd/LICENSE": "f14d104e7287f2393836a00f3122bc8583e602c0bb8873b153e0da33a2613ba8",
-    "manifest.json": "95176f71aa6e0620137eb6bd848388cc7dfb909b1fbf7593127f1b42d965d6cc",
+    "manifest.json": "a0189b07d99366c134e8abe814c6f05a2ed41281a9f9a545652f36a7fdd010f5",
     "runtime/runtime.py": "fb9c172f34de44d7f5b908cb1953420d70cdafc91e4e08d085e3fd547b110fc2",
     "runtime/server.py": "d1c6b3ed51841f480e725d1ab54ba72a9a0114d6db676f550387fb67b083a610",
     "skills/solid-mesh/SKILL.md": "37f10d1dff53d52562dc56b277d017530b7f6feeb9363bfc020f3b2980df1d8c",
@@ -53,7 +52,16 @@
     "web/style.css": "4eff55056f5cd293985b4b23a45832ad3042a6d920738ad937f8326162824662",
     "web/ui_helpers.mjs": "09ba358561976827cef1a8832c559cfffa8f352195c6b2e14abe9b1360a9b62b"
   },
-  "provenance_mode": "ported",
-  "source_review_sha256": "339c2b2e69a3ee02aa61884e5c17986d7d8387b4d67ebf1188b47d68b983542b",
-  "functional_test_report_sha256": "9f9694370edd9489e57527a5571016a6e95687b7ab2a325b9195332d8f3b4623"
+  "hub_asset_id": "0f3918fc33d040f4b4dfcc12fdbe1a5e",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/0f3918fc33d040f4b4dfcc12fdbe1a5e?version=1.0.0",
+  "hub_download_sha256": "aba429dbe3cafbddf2273c1e01778e2e283d1b2197754e0bfbcfa0611a4fb3cf",
+  "hub_icon_sha256": "e7b6a9309a14f41488c51c67c0485ed96761d68e2190db77ff48c025aee04ef6",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07",
+  "tested_source_handoff": {
+    "version": "1.0.0",
+    "sha256": "5c3c4315bab1107752220c13e4061d931dfd23a3a3e970519130f51b16904de6",
+    "source_review_sha256": "339c2b2e69a3ee02aa61884e5c17986d7d8387b4d67ebf1188b47d68b983542b",
+    "functional_test_report_sha256": "9f9694370edd9489e57527a5571016a6e95687b7ab2a325b9195332d8f3b4623"
+  }
 }

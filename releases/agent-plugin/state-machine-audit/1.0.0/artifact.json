@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "display_name": "状态机行为审计",
   "zip": "state-machine-audit-1.0.0.zip",
-  "sha256": "2200f100dbea3f8a3b0765bb4a0a0d6d5361621509b24f46cadf6f1d7731e088",
+  "sha256": "3d4662764d33fa86a4b7ce1cf590ca00439ff8a6f19801a2e394c35574eba61f",
   "payload_sha256": {
     "README.md": "40fcf4b314e6e2a604dac431af34e20dad0fa0184fe0b1f052c56682e4942f49",
     "THIRD_PARTY_NOTICES.md": "554df690db2506cdb1f0573d5fad7f3ec6ed1ad958aabc824e4a12442a942231",
@@ -21,11 +21,16 @@
     "skills/model-audit/SKILL.md": "9b2433cfe726f19d4066ea8f8e3a085b640ed919824cd90feb748ddbf779d850",
     "tools/audit_tools.py": "4d46c718b597d0980c80e37aef38c38ce8457ec6ef5a41d2edd7f4aa7099a7ed"
   },
-  "origin": "public Agentic Hub archive reconciliation",
   "hub_asset_id": "375824af2f734790b818f3dc358bc31a",
   "hub_url": "https://agentichub.openjiuwen.com/assets/375824af2f734790b818f3dc358bc31a?version=1.0.0",
-  "hub_publisher": "LasVie",
   "hub_download_sha256": "df2a8236f0add23f30651fb21393db94a45d376c9e7c3b5106c4da7d8fd8cec8",
+  "hub_icon_sha256": "986b71496c2de19ae0581d174709387e8475c315368774d48b429d23ea608265",
+  "hub_publisher": "LasVie",
   "verified_on": "2026-12-07",
-  "archive_source": "wrapped official payload"
+  "tested_source_handoff": {
+    "version": "1.0.1",
+    "sha256": "9280fb9d391e31136c66f7b088524309e03a257d03ce1a3e833c8bc70e21f212",
+    "source_review_sha256": "3e33926d70003128504f8d4549c645cf52d3906789b1bdb8fd3c9667677300b0",
+    "functional_test_report_sha256": "1882e34fa962d361c4b1435e5e1d174c6c945adb6e2912d523572672efcc02d5"
+  }
 }

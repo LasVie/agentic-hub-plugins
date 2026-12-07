@@ -1,11 +1,10 @@
 {
-  "schema_version": 1,
-  "asset_id": "repo:agent-plugin:git-branch-atlas",
-  "type": "agent-plugin",
   "name": "git-branch-atlas",
+  "type": "agent-plugin",
   "version": "1.0.0",
+  "display_name": "Git 分支全景",
   "zip": "git-branch-atlas-1.0.0.zip",
-  "sha256": "ebd09a1e5f8838aae5c079349e0429c30f5dd698f36b1f727f9a2bc24207b025",
+  "sha256": "606a8c214192df637d7696390673cfd78906d54b313ac2089d5063ca24a3d3bb",
   "payload_sha256": {
     "README.md": "c8addc73ada3729e405eae153095b09003903da296111b9da155b7aa06b0f344",
     "THIRD_PARTY_NOTICES.md": "571215ffb8773ac72b6d88135a5b297dc60380ddc07db07779affdacb1034d8d",
@@ -27,7 +26,16 @@
     "vendor/readonly-argv.mjs": "a8bb50e18f17ec9bc3f679cbb0f4ef5f3c9ece839c7688725d94d64e6d13a337",
     "vendor/types.ts": "a7876578f2e9dcb3d1a7c3a47221c8d779e7b54b72d47e339767f094d5f515c5"
   },
-  "provenance_mode": "ported",
-  "source_review_sha256": "cc5c0ebcafa8f661326c7d5f6e44ed8af281d312c88dd1aef49a6b48b348708b",
-  "functional_test_report_sha256": "d5fbbed3ff19f2983fe46a48aba86269bd1891e1f06dcfce1ea40f831b92139f"
+  "hub_asset_id": "62e0712de2884cdb86abd80145b429d8",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/62e0712de2884cdb86abd80145b429d8?version=1.0.0",
+  "hub_download_sha256": "ce769e43c2ea2fb003e363dc5774c52fbe8f69cef6a2f17c84b440561f85bdf4",
+  "hub_icon_sha256": "9dd59dcc23d01e0fc3808f0ca58ea8a0cdc033018d943fe652f4a400aeb10618",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07",
+  "tested_source_handoff": {
+    "version": "1.0.0",
+    "sha256": "ebd09a1e5f8838aae5c079349e0429c30f5dd698f36b1f727f9a2bc24207b025",
+    "source_review_sha256": "cc5c0ebcafa8f661326c7d5f6e44ed8af281d312c88dd1aef49a6b48b348708b",
+    "functional_test_report_sha256": "d5fbbed3ff19f2983fe46a48aba86269bd1891e1f06dcfce1ea40f831b92139f"
+  }
 }

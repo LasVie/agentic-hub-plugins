@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "display_name": "Exa 深度研究",
   "zip": "exa-deep-research-1.0.0.zip",
-  "sha256": "c6876aaae4aa27cd6d9b62607a97c7cb164cf1780bdfefa3eaef7e4caaade715",
+  "sha256": "01ba42f2c3e8a377435cc862c1709384e058a38d5945f0d5a1654a8ad2dfc443",
   "payload_sha256": {
     "README.md": "bdbfaf409667376941f25f54c91251925391972192c5c88a9fb03150cb5b79dc",
     "THIRD_PARTY_NOTICES.md": "78dd51e98ede36a2c0268dea3380889ef137415c60e68d31d184855ac2ff1302",
@@ -26,11 +26,16 @@
     "skills/exa-search/references/synthesis.md": "8587e82d3eec34f2709f54a5a73313afba2878cbcfbf809d64595bed033c9d50",
     "tools/exa_tools.py": "5a909a935df962ba99d29d27df4ff18492a5cc6bcb78d1cb6697fa9a8f663452"
   },
-  "origin": "public Agentic Hub archive reconciliation",
   "hub_asset_id": "95f2d2d135264a468d07a57bb6dba7e4",
   "hub_url": "https://agentichub.openjiuwen.com/assets/95f2d2d135264a468d07a57bb6dba7e4?version=1.0.0",
-  "hub_publisher": "LasVie",
   "hub_download_sha256": "8eba9e6122aa4ec5bb4e42322db6b9c50e53e30964b66bb34692aa2be362c2f7",
+  "hub_icon_sha256": "2c9eeb8a351ec3300e29ddfc801258cf83c2641f4cdba74c0a38591467d0a111",
+  "hub_publisher": "LasVie",
   "verified_on": "2026-12-07",
-  "archive_source": "wrapped official payload"
+  "tested_source_handoff": {
+    "version": "1.0.1",
+    "sha256": "a924aac36f89663c7d02e8a823e13bb28238729b81754b769fa8e0e79e7f9c16",
+    "source_review_sha256": "6dac8aeda3d90c32a6dc0ffdf50a492f19e2ab5dbd2c0cf039cf688d1e483d46",
+    "functional_test_report_sha256": "08e2896e5d30aff719e53e448c9fc5979847ba037ee0f9d1e4fecc1ff4742b5e"
+  }
 }

@@ -1,11 +1,10 @@
 {
-  "schema_version": 1,
-  "asset_id": "repo:agent-plugin:offline-circuit-lab",
-  "type": "agent-plugin",
   "name": "offline-circuit-lab",
+  "type": "agent-plugin",
   "version": "1.0.0",
+  "display_name": "离线电路实验室",
   "zip": "offline-circuit-lab-1.0.0.zip",
-  "sha256": "f588be67bf47de305e5622c671e017fc53e2f54c1aa4acc634ddc27b7b23fab7",
+  "sha256": "0ac1d7daf8e1ad6edf87a41ea3f76ba30308ed9bac583990f0490528a846eb86",
   "payload_sha256": {
     "README.md": "67936cedfdd80f1a36d8987fb7738a3a5b9e5ce6ce96a5ba66e48adeb332dd26",
     "THIRD_PARTY_NOTICES.md": "c7f1e40499570d84d43b2e7f7f1924b3632465e2ceda65f76100d4319b21f384",
@@ -23,7 +22,16 @@
     "web/index.html": "b8406493700ea8fcba70c5b8c38f0445a1f840169215298b396f14176b3cd345",
     "web/style.css": "7e3486458e0e0a82da52db422924a35cac7ee4a1fae191ec0c64397cb47a08c3"
   },
-  "provenance_mode": "ported",
-  "source_review_sha256": "28dd005940ab4fc235225fce4cebff24b1cbd5bf0a67a339c218cf998fb947d8",
-  "functional_test_report_sha256": "f4fd91a5f6344d4a0ae79d416d270fd9afbdfb8c01d01323c72921ca59ef5018"
+  "hub_asset_id": "bd2a8c9e99ac4665bcc7a58c19fd0f35",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/bd2a8c9e99ac4665bcc7a58c19fd0f35?version=1.0.0",
+  "hub_download_sha256": "3eb0156318943a80544cc3bb57b6c8b27a42c331820bf5802c972191b85c3038",
+  "hub_icon_sha256": "49c5b5f362cd27100bc9f95ba5c72b81cfc2217c99912d60eca3b60a2cfd17f6",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07",
+  "tested_source_handoff": {
+    "version": "1.0.0",
+    "sha256": "f588be67bf47de305e5622c671e017fc53e2f54c1aa4acc634ddc27b7b23fab7",
+    "source_review_sha256": "28dd005940ab4fc235225fce4cebff24b1cbd5bf0a67a339c218cf998fb947d8",
+    "functional_test_report_sha256": "f4fd91a5f6344d4a0ae79d416d270fd9afbdfb8c01d01323c72921ca59ef5018"
+  }
 }

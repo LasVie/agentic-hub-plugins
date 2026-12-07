@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "display_name": "视频频道日更流水线",
   "zip": "video-channel-ops-1.0.0.zip",
-  "sha256": "f7fc7c8bb29f6cd9a5548e85a2bae6dc1c8fd4c2b313d1ee22118dab3ede4b13",
+  "sha256": "113cb8adadb232932e166134f32b74bcdbe778f3a7621b6377126883ef0c8ec0",
   "payload_sha256": {
     "README.md": "dbe2009f3b28b02f8169f52a568749e25e6c54b6d3bd0baf69828b9a25c2cec1",
     "THIRD_PARTY_NOTICES.md": "1325ded29caa77c884e54eb1a944520d4b2f84d5b974163413e31b1ae1fcd6b0",
@@ -21,11 +21,16 @@
     "tools/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "tools/plugin_tool.py": "2bf4197f72f238b742ca522aa283578d9709484fccb48db4c9b905b5e247ca8d"
   },
-  "origin": "public Agentic Hub archive reconciliation",
   "hub_asset_id": "eaeb244320fe45fd8b8cad14c568e738",
   "hub_url": "https://agentichub.openjiuwen.com/assets/eaeb244320fe45fd8b8cad14c568e738?version=1.0.0",
-  "hub_publisher": "LasVie",
   "hub_download_sha256": "4416d7990cfd1f94c537b83f5df683a1b480c8e4b49f0d5cbceb66003f3911f4",
+  "hub_icon_sha256": "7539dc401ad16516f7c8ae6a2c156327e365a80bdf8a0a8be7024beff9a961fc",
+  "hub_publisher": "LasVie",
   "verified_on": "2026-12-07",
-  "archive_source": "wrapped official payload"
+  "tested_source_handoff": {
+    "version": "1.0.1",
+    "sha256": "3f7223a7b167d5050221a7bfd1622f4d6f3136b34cf1511adaf46c842393d39c",
+    "source_review_sha256": "0b2ec94a49eebbbf20ac32e6c28ad5eeaf55e9c0315b860a0363c6ac0c2b9c8d",
+    "functional_test_report_sha256": "f3c5580ed5f1e5c9273dc8c8569e9ea310640c4e169472367a679d649978d2a2"
+  }
 }

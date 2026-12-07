@@ -1,11 +1,10 @@
 {
-  "schema_version": 1,
-  "asset_id": "repo:agent-plugin:dsh-vault",
-  "type": "agent-plugin",
   "name": "dsh-vault",
+  "type": "agent-plugin",
   "version": "1.0.0",
+  "display_name": "本地凭据保险库",
   "zip": "dsh-vault-1.0.0.zip",
-  "sha256": "9d6065d4c8a2d49b803bfd48c5863daa2c9317599532e2aea234c734c7ccb4f3",
+  "sha256": "dbb54e5e13c6568950b572ef0a80cd23fe7a8671af4af13b122ae620bc4edd91",
   "payload_sha256": {
     "README.md": "ab80d04507b3509bc69581a5c34dfa06489e9146806f3ca915d433fd04d119fb",
     "THIRD_PARTY_NOTICES.md": "7a48dd6bbfc624a6b9d1b313b71b6b69c31c0d36de438f103b5fe4faf3f29eac",
@@ -23,7 +22,16 @@
     "vendor/crypto.ts": "d21bbfde0bb5a131e520c2506fe527ce5afdd5528ecfcfc1f0a050fcf9ddeffe",
     "vendor/totp.ts": "d52a764e9c182f61603ff794f7542b0b55243a48ed7c4503721cb43d49cc2bf8"
   },
-  "provenance_mode": "ported",
-  "source_review_sha256": "0d752f9f3b2bafe11654c48e9cb014e6b6419cf4feadd16c2f4dc4cec30a2d0b",
-  "functional_test_report_sha256": "66af4f10831376213b082c682db92647aea020a35421ec0a3fd1ac3e61371511"
+  "hub_asset_id": "2c760446a88c433aaff1bf94f046701a",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/2c760446a88c433aaff1bf94f046701a?version=1.0.0",
+  "hub_download_sha256": "ca43194194b021214b084476b6746b93cb4bab620ba8abb5c8aa85f336a4640f",
+  "hub_icon_sha256": "49df3f57e234a972e5f99b7975bf7d4915278db4006c179f044de47e039e77f3",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07",
+  "tested_source_handoff": {
+    "version": "1.0.0",
+    "sha256": "9d6065d4c8a2d49b803bfd48c5863daa2c9317599532e2aea234c734c7ccb4f3",
+    "source_review_sha256": "0d752f9f3b2bafe11654c48e9cb014e6b6419cf4feadd16c2f4dc4cec30a2d0b",
+    "functional_test_report_sha256": "66af4f10831376213b082c682db92647aea020a35421ec0a3fd1ac3e61371511"
+  }
 }

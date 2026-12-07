@@ -4,7 +4,7 @@
   "version": "2.0.0",
   "display_name": "Google 云端硬盘连接器",
   "zip": "google-drive-2.0.0.zip",
-  "sha256": "c7d95bfc8eb450d8bb3c562dbcfd3249d6f24316e77238e2a442ebc59bc7251f",
+  "sha256": "db44d43a45186ba4704b0bdb5aa7efcec861216659e4457af302559810fd1a6f",
   "payload_sha256": {
     "README.md": "00332ca1aea0a1ed9103fa6222e95ee049599cc1fe5160588a86613ff747986e",
     "drive.cjs": "300acefde82fe237a8e3b130f3f35fa3865e153c20cc540ae897c28412fa6a57",
@@ -18,11 +18,10 @@
     "setup.html": "110bddb9224dbdbfe0167240d11ebaee406d3dc212955b0384257034c5aa7d03",
     "skills/google-drive-guide/SKILL.md": "c4058e283ad89f6efe6c2913d33876bdf12eebc3270bb3b79bdc18d089d4702e"
   },
-  "origin": "public Agentic Hub archive reconciliation",
   "hub_asset_id": "e6221f0e97e847e892a2a2ecc5da3119",
   "hub_url": "https://agentichub.openjiuwen.com/assets/e6221f0e97e847e892a2a2ecc5da3119?version=2.0.0",
-  "hub_publisher": "LasVie",
   "hub_download_sha256": "505f7eacc448f806d4fdae5400cfbc46a8f04c62ca3e1168be6ed71e73728d12",
-  "verified_on": "2026-12-07",
-  "archive_source": "verified upload wrapper"
+  "hub_icon_sha256": "39e2c15449e7fa75ebe3a29f3f99e2e9ee11b5ef36aebf4dda3d30e484635495",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07"
 }

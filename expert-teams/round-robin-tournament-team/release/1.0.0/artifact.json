@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "display_name": "循环赛赛程编排专家团",
   "zip": "round-robin-tournament-team-1.0.0.zip",
-  "sha256": "cdb309b5578e3a07b16ea752245f4d3320c0716ca5b967e55cf3ef7de950c3f2",
+  "sha256": "d3b522bfea7c0e6268bc903c6dc5e6481a2e97f5c4f5b14831941a24f5bb8ebf",
   "payload_sha256": {
     "README.md": "43be792a129109d80a92f518f6aa983e9dbe99b6f1a8c9554217a2c0986bef92",
     "agents/leader/AGENT.md": "986cb2aaa5baa7195dc9aeba9ea2acdfff958f2381d24e6bbc7824590b59faab",
@@ -19,11 +19,10 @@
     "agents/reviewer/tools/stage.py": "1126a6d5f4fc732a17295f81663ab47878336ddd3cd912a61ba034cc9865bced",
     "manifest.json": "9922d4812b1ef2f6dbe8a595759edbb5bb486af0a717426a037d623e0b0e646f"
   },
-  "origin": "public Agentic Hub archive reconciliation",
   "hub_asset_id": "b17b66ed3e994d229af82819980d9f8f",
   "hub_url": "https://agentichub.openjiuwen.com/assets/b17b66ed3e994d229af82819980d9f8f?version=1.0.0",
-  "hub_publisher": "LasVie",
   "hub_download_sha256": "b95b66a65250b93f72cb8d0a0c0d16b5e4e2b16875e85521a12de95f57bd5d99",
-  "verified_on": "2026-12-07",
-  "archive_source": "wrapped official payload"
+  "hub_icon_sha256": "f31b217037ad7338f5ecd49c7da19121917789fde5f4be5aaf2db40af2791c2e",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07"
 }

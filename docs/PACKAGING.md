@@ -20,11 +20,15 @@ Commit only canonical delivery ZIPs and their release artifact records. Separate
 
 Native installation/test ZIPs and their dedicated manifests were removed from the current tree on 2026-12-04. Historical test reports, confirmations, hash records and layout audits retain their original facts; a native ZIP path in them describes a past or local test artifact, not a current download. The pre-cleanup files remain available in [Git history](https://github.com/LasVie/agentic-hub-plugins/tree/f1a66c2f8f7c7e734f563124f3a8c4bd832e97b3). Do not rewrite historical evidence or rebuild a confirmed release merely to remove such a reference.
 
-The already-approved `pc-build-team` 0.2.1 native ZIP and its existing `artifact.json` stay together under `expert-teams/pc-build-team/release/0.2.1/`. Its former `teams/` source path has moved; the tested bytes, hashes and historical PR evidence are unchanged. Do not rewrap or silently replace a confirmed historical ZIP to satisfy a new directory convention.
+Earlier handoffs, including the PC Build Team 0.2.1 package, can be recovered from their original PR or commit. The public index links to the current edition.
 
 ## Recovering a published package
 
-Consult the [public package index](../published/README.md) for a repository asset’s public version. Verify the official ID, version and download SHA-256, then match the complete inner file map. Reuse a matching wrapped release or archive a missing version at its normal location. For a same-version handoff with different contents, preserve the original and put the verified public wrapper and its record in `published/<type>/<slug>/<version>/`. Point the index to one current package per official ID. Keep unrelated pending versions and their evidence intact.
+1. The Project Lead or their assigned maintainer checks the official asset ID, publisher, type and latest **public** version. Download that version and its current listing image. Check the Hub-provided SHA-256 on the download. A GitHub merge alone does not change the public index.
+2. Use the wrapped upload format for the asset type. Compare every native relative path and file hash to the public download (unwrap it first if the Hub serves a wrapper). Match the wrapper identity and version, preserve native bytes, and copy the exact public PNG to the outer `icon.png`. An inner avatar remains part of the native payload. If the official image or artifact cannot be verified, keep the last verified edition until resolved.
+3. Store one public ZIP and its adjacent `artifact.json` in the normal release path. Record the official ID, version, URL, publisher and verification date, native file hashes, catalog PNG SHA-256, Hub download SHA-256 and repository ZIP SHA-256. Update `published/catalog.json` and the [public package index](../published/README.md). Remove superseded ZIPs and their generated records, including same-version duplicates. Any explicitly pending upgrade must carry `pending_publication_for` with the official ID in its handoff record. Keep a first delivery pending publication in the normal delivery path.
+4. Keep development source and original license texts, notices, design/source reviews, functional tests, and test or acceptance evidence with their actual version/PR. For sources checked by the repository packer, copy the original tested handoff version, ZIP hash, test-report hash and source-review hash from its verified record into `tested_source_handoff` when retiring its ZIP. A public reconciliation does not attest to another user test. When the development tree differs, extract the indexed ZIP to work from the exact market edition.
+5. Run `python tools/asset_release.py check-repo` and the changed-release Hub validator. Run `python tools/verify_public_release.py <slug>` to check the download and listing PNG against the live Hub. Omit the slug to audit the entire public index. After merge, replace the existing Asset Ledger archive pointer for that official ID and retain the PR and original evidence links. Apply the usual publication/completion rules.
 
 ## Native payload versus marketplace wrapper
 
@@ -77,7 +81,7 @@ The packer writes the deterministic wrapped ZIP and `artifact.json` under `relea
 
 ## Dynamic JavaScript preflight
 
-For new or updated packages, run the preflight on the native payload directory as early as possible. The repository packer also enforces it before writing a wrapped ZIP. Repeat it on each exact ZIP given to testers or prepared for delivery, including the WorkSwarm installation ZIP when one exists. Historical ZIPs remain inspectable with `check-repo`.
+For new or updated packages, run the preflight on the native payload directory as early as possible. The repository packer also enforces it before writing a wrapped ZIP. Repeat it on each exact ZIP given to testers or prepared for delivery, including the WorkSwarm installation ZIP when one exists. The current public ZIPs are checked by `check-repo`.
 
 ```bash
 python tools/asset_release.py preflight <native-payload-directory>

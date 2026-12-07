@@ -1,23 +1,10 @@
 {
-  "asset": "household-essentials-restock-review-team",
+  "name": "household-essentials-restock-review-team",
   "type": "agent-group",
   "version": "1.0.0",
-  "task_id": "AH-20261126-household-essentials-restock-review-team",
-  "tool": {
-    "name": "official agentichub CLI",
-    "version": "0.0.1",
-    "commit": "c8ee4ef44be0453470114aa5a19f4e1017462907",
-    "checks": [
-      {
-        "command": "validate",
-        "exit": 0
-      },
-      {
-        "command": "pack",
-        "exit": 0
-      }
-    ]
-  },
+  "display_name": "家庭日用品补货核验专家团",
+  "zip": "household-essentials-restock-review-team-1.0.0-agent-group.zip",
+  "sha256": "eb7006d51a47735a183fde9174602d9a2c1a2dd8211af4efa316dabc4db350d7",
   "payload_sha256": {
     "README.md": "c56949f55624058052537ddfb541fab204620fc21cec01ee8f95311479f1fc49",
     "agents/inventory-analyst/manifest.json": "e7575202a8cf208411911130aaeff2eda44a05840749c537bf94e47243d8956a",
@@ -37,32 +24,10 @@
     "skills/restock-evidence/scripts/restock.py": "1b40e8ac334650e5fff6a1d723809670a245390c501ebcfdbd95fd4985bfada8",
     "skills/restock-evidence/scripts/stock.py": "a1132b3ea703a0b2972547cb82e4536e0f3b2bebff3a583784cb283a61a00230"
   },
-  "payload_equality": true,
-  "artifacts": {
-    "native": {
-      "path": "test-packages/household-essentials-restock-review-team-1.0.0-native.zip",
-      "sha256": "d84845ebdd42aae9a1950058622425d2f4b99f172eca671327ebf8fcdbdd3d4d",
-      "bytes": 31455
-    },
-    "wrapped": {
-      "path": "release/1.0.0/household-essentials-restock-review-team-1.0.0-agent-group.zip",
-      "sha256": "6c035111a5bee2f750facde8a25436a4d750f7fb5fb36640ed4ece73cfd70e7c",
-      "bytes": 19826
-    }
-  },
-  "records_sha256": {
-    "SOURCE_REVIEW.md": "7213ec083c6556f3945a451879ad7fb8fbd6eaf6814095844913ef54f6a5f13a",
-    "TEST_REPORT.md": "32d57294153c783aec5d084982ab692d291c732744900fb4d60fa01c94051f4a",
-    "MANUAL_TESTING.md": "237d38e819e0a895f8fa8f086cb87417070e0051ba93b6d1248052c923e8b419",
-    "NATIVE_DESIGN.md": "b9a1511c9d7099c394b462d3a842c4f2b341b952d9f82fa1f988bd33f975338c",
-    "provenance.json": "e8021bce4d71c4c4b6950b1967a55033e78d4bd5539756d62eb53e35b031c63f",
-    "tests/records/extracted-tests.txt": "93ce7214861eed6821708ba84e71625d7515de20be13983652883702925578e0",
-    "tests/records/host-creator.json": "84d0f8a2a085460082ebec113609ff0e1fafb6290aa75d371a4c821052ca4bff",
-    "tests/records/host-execution.json": "670642d4ca595b9fb25758d71c8c516e4d810330f22c083d49c4a4b85a4e50b2",
-    "tests/records/host-import.json": "e31d89f39d90a8c0735bf4f3118720bb4a79b26e0e6c249d643b7b687c34434b",
-    "tests/records/package-preflight.txt": "81ca0635101de4da3cad5d937bf53fd081b85950bb4338037e356bee9eea3a07",
-    "tests/records/source-tests.txt": "7ce529648975af430d4b4cf6475218f46650c1c5c121d0609f67746c0bcc8817",
-    "evidence/1.0.0/index.json": "1c5ee37b2c79935de2aa4356fb9de85f4ffd29c4f98bb0e923f0ba54c793194a",
-    "tests/records/phase3-verification.json": "e2f1d7bd126960f861181af5653b1a183615dac86bbef6d120118ed13134c054"
-  }
+  "hub_asset_id": "c5215fbb73824f1a8552b9e382d00079",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/c5215fbb73824f1a8552b9e382d00079?version=1.0.0",
+  "hub_download_sha256": "a411393ebde1dbe64af1ea5a787656c150335c4b8dbb2c20778cc999d3caf0b4",
+  "hub_icon_sha256": "0aa9726cbc154e66fd8e1b7e4dd782c107016803735e91b14d9bf47dc646dcfc",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07"
 }

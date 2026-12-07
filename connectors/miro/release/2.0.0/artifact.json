@@ -4,7 +4,7 @@
   "version": "2.0.0",
   "display_name": "Miro 白板连接器",
   "zip": "miro-2.0.0-agent-mcp.zip",
-  "sha256": "309be0db1c7aabba18490833e7914ba9784d6e612e0f1ad52bff1085fde6854b",
+  "sha256": "9f557c4c7d9aef0df7b32823dcb321898f3116eaf2e5507f680bdacf3382e3c4",
   "payload_sha256": {
     "README.md": "8a0753e3d9dfbb13a58ba52bcb7c440c4978c3eab841dfa5bc647224221aaea7",
     "THIRD_PARTY_NOTICES.md": "6c4273cd63dcd867e52862e4f9903735cfb505b0b9633af5363efa58ef65895e",
@@ -18,11 +18,10 @@
     "skills/miro-guide/scripts/miro-cli.cjs": "538565354efe519a73fc34d726b1a6d5235efb0656bef9a91094e15487622e9b",
     "skills/miro-guide/scripts/scope.cjs": "8a3a267fe1f4f30edae213d536f0650c5659a51495a5dc596024a3363c2726e1"
   },
-  "origin": "public Agentic Hub archive reconciliation",
   "hub_asset_id": "93f1db3dc9764257849c110ed8d58600",
   "hub_url": "https://agentichub.openjiuwen.com/assets/93f1db3dc9764257849c110ed8d58600?version=2.0.0",
-  "hub_publisher": "LasVie",
   "hub_download_sha256": "af9dde75b071457cf9f40d7a9f173f9bd76fc0f1d6b5dcd2ba0c384fdfe9e939",
-  "verified_on": "2026-12-07",
-  "archive_source": "verified upload wrapper"
+  "hub_icon_sha256": "59b889cd6aff4ab6a49ea5d0af3743c060d2dc5495955917091669320e516235",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07"
 }

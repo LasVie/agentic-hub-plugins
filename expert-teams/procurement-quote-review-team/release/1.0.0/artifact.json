@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "display_name": "采购报价比选复核专家团",
   "zip": "procurement-quote-review-team-1.0.0.zip",
-  "sha256": "74c73d7d5eb187f10fea9057223c051f71ee507dbd7294a674cb2e85be944604",
+  "sha256": "6b8333611d92f77a78415b25f801a5475f4665d98ac2a5a857307aaab5713672",
   "payload_sha256": {
     "README.md": "bf3cab75d8636087fac96251c2af51eb9fb895ea834472170df02939034a102e",
     "SOURCE_NOTES.md": "c652b2cddc60fcbf6d6a46244dff28148d6034201b52cca0209fb428b14e0af6",
@@ -24,11 +24,10 @@
     "skills/quote-evaluation/references/report.schema.json": "af108e352707b5784d338c7698604e4c929c3519c7475cd9e0091171c38340f6",
     "skills/quote-evaluation/scripts/quote_review.py": "2bacd979c3c89b56260b7b363ad208ebed65033367193e9ce0ca5d81cc4b93e1"
   },
-  "origin": "public Agentic Hub archive reconciliation",
   "hub_asset_id": "db12e07d26894c639d46495016da35ab",
   "hub_url": "https://agentichub.openjiuwen.com/assets/db12e07d26894c639d46495016da35ab?version=1.0.0",
-  "hub_publisher": "LasVie",
   "hub_download_sha256": "32a38f2453fc9b687055f4341d40a31788de86e5c4c53ff53a081dee5e1a1f44",
-  "verified_on": "2026-12-07",
-  "archive_source": "wrapped official payload"
+  "hub_icon_sha256": "70dc5a02e8d4f44cb04b1bd515c8f128ae3f564686d0833f57998c693eab66a9",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07"
 }

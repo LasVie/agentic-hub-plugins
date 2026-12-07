@@ -1,11 +1,10 @@
 {
-  "schema_version": 1,
-  "asset_id": "repo:agent-plugin:family-document-registry",
-  "type": "agent-plugin",
   "name": "family-document-registry",
+  "type": "agent-plugin",
   "version": "1.0.0",
+  "display_name": "家庭文档台账",
   "zip": "family-document-registry-1.0.0.zip",
-  "sha256": "7434f44e68a3a42850c423019c7449f467c4d89d22896f2dea30087cc174dc56",
+  "sha256": "390ae9c5484d9967ccbf521b1d4a3cdc097eee37a231fca85263bbf91bd67c8f",
   "payload_sha256": {
     "README.md": "09d64e8fb50d9f137a531bf24acab4f27c513b3a9b8370828762570406393798",
     "THIRD_PARTY_NOTICES.md": "cd3a7b678ecadc59ceba04d62fd0497d9f72b63a238ff9e1d119fb0ceed15940",
@@ -26,7 +25,16 @@
     "skills/family-documents/SKILL.md": "cfdc934dab9ea4e04c1d4e0f87f8cc4af7755ffab24cad97f262115c3fb97136",
     "tools/registry_tools.py": "134d9e210223bfe0127d82ab721474c46bfa207f8cc335a3c46212bb37b7990d"
   },
-  "provenance_mode": "ported",
-  "source_review_sha256": "3c780cb17eff7ad22f43cafe9c79b34a603eb4af3928b14a753a96cf70ecf038",
-  "functional_test_report_sha256": "5b52ac65f423b1f3883b502fe7b1e5d7ebe7938f8a9c157d1e208f7a7436b805"
+  "hub_asset_id": "b572ad04d6c5478a8fa07c916af46b7d",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/b572ad04d6c5478a8fa07c916af46b7d?version=1.0.0",
+  "hub_download_sha256": "8ca369919093fd1885f1b0688f01c9d9406a3b1ce1d12579cd2cb7d2f2bc3b8a",
+  "hub_icon_sha256": "e478ea345fb62d68b16d3bf27fb9016c11c13ef53394218f1d0e2c3ebda10e22",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07",
+  "tested_source_handoff": {
+    "version": "1.0.0",
+    "sha256": "7434f44e68a3a42850c423019c7449f467c4d89d22896f2dea30087cc174dc56",
+    "source_review_sha256": "3c780cb17eff7ad22f43cafe9c79b34a603eb4af3928b14a753a96cf70ecf038",
+    "functional_test_report_sha256": "5b52ac65f423b1f3883b502fe7b1e5d7ebe7938f8a9c157d1e208f7a7436b805"
+  }
 }

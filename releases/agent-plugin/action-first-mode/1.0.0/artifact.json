@@ -1,11 +1,10 @@
 {
-  "schema_version": 1,
-  "asset_id": "repo:agent-plugin:action-first-mode",
-  "type": "agent-plugin",
   "name": "action-first-mode",
+  "type": "agent-plugin",
   "version": "1.0.0",
+  "display_name": "行动优先表达",
   "zip": "action-first-mode-1.0.0.zip",
-  "sha256": "77fcb326985f7bdd5db4a49588b1c82dd4a8ae84381a743198ce0f4948c63f77",
+  "sha256": "a84e13e7170dfb908ec27c1808436669b35fcbd102ef582070ee971821587ef7",
   "payload_sha256": {
     "README.md": "f03c8c5a02551cc9991446080bab533decabff87d1dfa93a14215ea11190fd3d",
     "THIRD_PARTY_NOTICES.md": "d27862e4e6ed664dda1f4a7a152bc18bcb577590f5f7e853fd532097cec66c3d",
@@ -23,7 +22,16 @@
     "tools/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "tools/plugin_tool.py": "9181cb923307cc4c40678dc8c98a8fd84b2eee4cd1efcf4bb225a3a1bd7ec949"
   },
-  "provenance_mode": "ported",
-  "source_review_sha256": "1bb0f96cf1e198ab01a936c9da1daa427388791f5959db558261dd72b101af80",
-  "functional_test_report_sha256": "358260a8e75f17b6fa7434b5d73497499d4d4f2aad841499bd518b5efab894e7"
+  "hub_asset_id": "83e4e182e1c1481f9360984fd6691a3f",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/83e4e182e1c1481f9360984fd6691a3f?version=1.0.0",
+  "hub_download_sha256": "49201ef364d83cd2c39370701d4a170b7bf6e44c3fc2e0d801cdca16b95823dc",
+  "hub_icon_sha256": "129ceebff5e54cd8c6343cdfe1e51a301f757f91b8adcbe79a9206602b5c2463",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07",
+  "tested_source_handoff": {
+    "version": "1.0.0",
+    "sha256": "77fcb326985f7bdd5db4a49588b1c82dd4a8ae84381a743198ce0f4948c63f77",
+    "source_review_sha256": "1bb0f96cf1e198ab01a936c9da1daa427388791f5959db558261dd72b101af80",
+    "functional_test_report_sha256": "358260a8e75f17b6fa7434b5d73497499d4d4f2aad841499bd518b5efab894e7"
+  }
 }

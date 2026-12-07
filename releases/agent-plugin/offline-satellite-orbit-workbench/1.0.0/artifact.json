@@ -1,11 +1,10 @@
 {
-  "schema_version": 1,
-  "asset_id": "repo:agent-plugin:offline-satellite-orbit-workbench",
-  "type": "agent-plugin",
   "name": "offline-satellite-orbit-workbench",
+  "type": "agent-plugin",
   "version": "1.0.0",
+  "display_name": "离线卫星轨道工作台",
   "zip": "offline-satellite-orbit-workbench-1.0.0.zip",
-  "sha256": "3527dcede1c53acb0e556ba9520fb5f22d95f80a4d9be7b43d7d30fe0c923e60",
+  "sha256": "d99de452132763073f903733fe3014a550857fdcb348f1659f7c3f63989a865b",
   "payload_sha256": {
     "README.md": "e52c2ae198084900feeee6ead0550ad3f925a74e674dd0245095fe6ddf54c7e0",
     "THIRD_PARTY_NOTICES.md": "5246c889473cf4c295f0243e330e29257cbec8896f32fb6824dd8843ea76dbc8",
@@ -29,6 +28,7 @@
     "web/vendor/satellite-js/constants.js": "39efed0e8259640b7132afefd116197a6eee4171479143b363829e4f04237df1",
     "web/vendor/satellite-js/ext.js": "713607c9f084a46e886cf089aade527cbfe5d680c539a6728fe52a392edf7194",
     "web/vendor/satellite-js/io.js": "2cf2254f776eb35aee60f1d914edf7be257bb390edb9f8d21ef4ce3c8a59923d",
+    "web/vendor/satellite-js/propagation.js": "98bffd4671df7ba2550f65c2cd4c2a3e100ed59cf6861044352462b9ec98ba06",
     "web/vendor/satellite-js/propagation/SatRec.js": "edcffa5f13d8960b4480ff844286ca76ca9d2952e989d9f32fad82c14aa6fd7b",
     "web/vendor/satellite-js/propagation/check-for-decay.js": "cd13c5ca230657ae6f94f47cac8cc2201d60a5f23f8ddf6a79bf93f580844ee1",
     "web/vendor/satellite-js/propagation/dpper.js": "ccd5dbde780f132298da240369e685a0654f6feeca2ca99e8c1234206e632b20",
@@ -40,11 +40,19 @@
     "web/vendor/satellite-js/propagation/propagate.js": "e937521a49439d9881b46b5c015f9d8e4716ae9646797b34a3a55f4f00ce7ee4",
     "web/vendor/satellite-js/propagation/sgp4.js": "9dd959b01f49395996e93bf483f906696d20b7bb64d4ba1e61d1d73c1c2d7f04",
     "web/vendor/satellite-js/propagation/sgp4init.js": "cc47b4efcf8bf9ecca73f40e7a922e18668d0de7082f942b4bdedddaca182b78",
-    "web/vendor/satellite-js/propagation.js": "98bffd4671df7ba2550f65c2cd4c2a3e100ed59cf6861044352462b9ec98ba06",
     "web/vendor/satellite-js/transforms.js": "21666598552a4bba263b1f315d989f116d89d99f33385e94d3cabf676b504ece",
     "web/worker.js": "ad987f4a7e47bb5e43d50d82773881b98f5c5b5ebf0258c9e4271ed7372e7483"
   },
-  "provenance_mode": "ported",
-  "source_review_sha256": "de1a2ece973787311d79f273dff741e55680deaf31b36b5b2fe76d3cabee379f",
-  "functional_test_report_sha256": "8f8dc0a4941df3338795f338127269fa0d7f0277766ad3a550f45b447b0e72e8"
+  "hub_asset_id": "5d8e939bfa8f4934b0bab483b39d1cd7",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/5d8e939bfa8f4934b0bab483b39d1cd7?version=1.0.0",
+  "hub_download_sha256": "f3819bcc6dac70417e7dc325720f03095ffe8ea5220ba4a8ab9ea13432d54aed",
+  "hub_icon_sha256": "dc64d3117ed5f9febe88f05595b0c1bed7ec8ec585f6bdf0a2abb319bbf564e4",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07",
+  "tested_source_handoff": {
+    "version": "1.0.0",
+    "sha256": "3527dcede1c53acb0e556ba9520fb5f22d95f80a4d9be7b43d7d30fe0c923e60",
+    "source_review_sha256": "de1a2ece973787311d79f273dff741e55680deaf31b36b5b2fe76d3cabee379f",
+    "functional_test_report_sha256": "8f8dc0a4941df3338795f338127269fa0d7f0277766ad3a550f45b447b0e72e8"
+  }
 }

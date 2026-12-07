@@ -1,11 +1,10 @@
 {
-  "schema_version": 1,
-  "asset_id": "repo:agent-plugin:dsh-simulated-life",
-  "type": "agent-plugin",
   "name": "dsh-simulated-life",
+  "type": "agent-plugin",
   "version": "1.0.0",
+  "display_name": "本地模拟生活",
   "zip": "dsh-simulated-life-1.0.0.zip",
-  "sha256": "8e12f48d1afced64e983d3c80f07c75e36ae80ef8021801dbec252d19c235faf",
+  "sha256": "efe0e3baf5468f2f6780f9e83276865c57213b6012a881aaba8aa20edd21a307",
   "payload_sha256": {
     "README.md": "60531fddfa9cc48c9b8b12c2bc8f873680aef4837e00861eba6bce00a0424e0e",
     "THIRD_PARTY_NOTICES.md": "d77beda3ad234f5f8cecf93c9c0615def7b54e5432274ac7f42bc49e347cbf9a",
@@ -27,7 +26,16 @@
     "vendor/loader.ts": "c1dc409af326e2d6743d783f83dfef641b2f683466f07eb83faacd9ae7b727d3",
     "vendor/types.ts": "983f734f1c87bf687f59f036e6f7bfdde13e950267fc28f7aae56bc7644c3e60"
   },
-  "provenance_mode": "ported",
-  "source_review_sha256": "3563d6d6311c04925ea3ce7babedd0a5c1e3f8c8e2f77a2ff81f496b055332ac",
-  "functional_test_report_sha256": "5b90f197c582a75811ff5990c442b7f4f67dd6f8acc87932cddf6cfe8781a356"
+  "hub_asset_id": "f0911ebc45294177bc8bbf958dd759ed",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/f0911ebc45294177bc8bbf958dd759ed?version=1.0.0",
+  "hub_download_sha256": "c4a3f5418d283bfee19a9e221da129dd73f8bbc69dccc8197862670a9ce5ca41",
+  "hub_icon_sha256": "00da5b4702f40af720bb68f0404ec98b88196b0c750a8f123786cf867fec4a96",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07",
+  "tested_source_handoff": {
+    "version": "1.0.0",
+    "sha256": "8e12f48d1afced64e983d3c80f07c75e36ae80ef8021801dbec252d19c235faf",
+    "source_review_sha256": "3563d6d6311c04925ea3ce7babedd0a5c1e3f8c8e2f77a2ff81f496b055332ac",
+    "functional_test_report_sha256": "5b90f197c582a75811ff5990c442b7f4f67dd6f8acc87932cddf6cfe8781a356"
+  }
 }

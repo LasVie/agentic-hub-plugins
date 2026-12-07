@@ -289,11 +289,18 @@ def pack(asset: Path, output: Path | None = None) -> Path:
     body, hashes = build_bytes(c, payload)
     inspect_zip(body)
     out = output or ROOT / "releases" / c["type"] / c["name"] / c["version"]
+    catalog = ROOT / "published/catalog.json"
+    public = read_json(catalog).get(c["name"]) if catalog.exists() else None
+    if public:
+        require(out.resolve() != (ROOT / public["zip"]).parent.resolve(),
+                "this directory contains the current public edition; use a new version or a local output directory")
     out.mkdir(parents=True, exist_ok=True)
     path = out / f"{c['name']}-{c['version']}.zip"
     require(not path.exists() or path.read_bytes() == body, "existing version differs; bump version")
     path.write_bytes(body)
     record = {"schema_version": 1, "asset_id": f"repo:{c['type']}:{c['name']}", "type": c["type"], "name": c["name"], "version": c["version"], "zip": path.name, "sha256": sha(body), "payload_sha256": hashes, "provenance_mode": provenance["mode"], "source_review_sha256": sha((asset / provenance["audit_file"]).read_bytes()), "functional_test_report_sha256": sha(test_report.read_bytes())}
+    if public and public["version"] != c["version"]:
+        record["pending_publication_for"] = public["hub_asset_id"]
     (out / "artifact.json").write_text(json.dumps(record, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return path
 
@@ -317,19 +324,87 @@ def audit_upstream(root: Path) -> dict:
     return {"automatic_detection_only": True, "permission_status": "unknown", "evidence": records, "next": "AI must inspect the exact upstream revision, scope, file headers, dependencies and intended reuse; do not infer permission from visibility or this scan."}
 
 
+def published_records(root: Path) -> dict:
+    """Check the canonical public copy, including its market image, for each registered asset."""
+    index_path = root / "published/catalog.json"
+    if not index_path.exists():
+        require(not (root / "published").exists(), "published catalog is missing")
+        return {}
+    index = read_json(index_path)
+    owners = {"agent-mcp": "connectors", "agent-group": "expert-teams", "agent-template": "experts",
+              "app": "apps", "system-plugin": "system-plugins"}
+    records = {}
+    public_ids = set()
+    for slug, entry in index.items():
+        kind, version = entry["type"], entry["version"]
+        require(SLUG.fullmatch(slug) and VERSION.fullmatch(version), f"{slug}: invalid public identity")
+        path = relative_file(root, entry["zip"])
+        base = root / "releases" / kind / slug if kind in KINDS else root / owners[kind] / slug / "release"
+        require(path.parent == base / version and path.suffix == ".zip", f"{slug}: invalid current ZIP path")
+        record = read_json(path.parent / "artifact.json")
+        public_id = entry["hub_asset_id"]
+        require(public_id and public_id not in public_ids, f"{slug}: duplicate or empty Hub ID")
+        public_ids.add(public_id)
+        require((record["hub_asset_id"], record["name"], record["type"], record["version"], record["zip"])
+                == (public_id, slug, kind, version, path.name), f"{slug}: release/index mismatch")
+        require(record["hub_url"] == f"https://agentichub.openjiuwen.com/assets/{public_id}?version={version}"
+                and re.fullmatch("[a-f0-9]{64}", record["hub_download_sha256"]), f"{slug}: invalid Hub receipt")
+        require(sha(path.read_bytes()) == record["sha256"], f"{slug}: public ZIP checksum mismatch")
+        require(list(path.parent.glob("*.zip")) == [path], f"{slug}: duplicate public delivery")
+        for sibling_zip in base.rglob("*.zip"):
+            require(sibling_zip.parent.parent == base and (sibling_zip.parent / "artifact.json").is_file(),
+                    f"{sibling_zip}: unregistered delivery")
+            require(len(list(sibling_zip.parent.glob("*.zip"))) == 1, f"{sibling_zip}: duplicate delivery")
+        for sibling in base.glob("*/artifact.json"):
+            if sibling.parent != path.parent:
+                pending = read_json(sibling)
+                require(pending.get("pending_publication_for") == public_id,
+                        f"{sibling}: superseded delivery or missing pending-publication declaration")
+        with zipfile.ZipFile(path) as archive:
+            entries = safe_zip_entries(archive)
+            wrapper, = [f.filename for f in entries if f.filename.endswith("/plugin.yaml") and f.filename.count("/") == 1]
+            outer = wrapper.split("/")[0] + "/"
+            meta = yaml.safe_load(archive.read(wrapper))
+            runtime = "skill" if kind == "swarmskill" else kind
+            require((meta["name"], str(meta["version"]), meta["runtime"]["type"]) == (slug, version, runtime),
+                    f"{slug}: public wrapper identity mismatch")
+            require(sha(archive.read(outer + "icon.png")) == record["hub_icon_sha256"], f"{slug}: public icon mismatch")
+            prefix = outer + slug + "/"
+            hashes = {f.filename[len(prefix):]: sha(archive.read(f)) for f in entries
+                      if not f.is_dir() and f.filename.startswith(prefix)}
+            require(hashes and hashes == record["payload_sha256"], f"{slug}: public payload mismatch")
+        records[slug] = record
+    paths = list((root / "releases").glob("*/*/*/artifact.json"))
+    for area in owners.values():
+        paths.extend((root / area).glob("*/release/*/artifact.json"))
+    for path in paths:
+        receipt = read_json(path)
+        if "hub_icon_sha256" in receipt:
+            slug = receipt["name"]
+            require(slug in index and root / index[slug]["zip"] == path.parent / receipt["zip"],
+                    f"{path}: public release missing from index")
+    require(not list((root / "published").rglob("*.zip")), "duplicate public archive outside its canonical location")
+    return records
+
+
 def check_repo(root: Path = ROOT) -> dict:
     misplaced = sorted(root.glob("*.zip")) + sorted((root / "test-packages").rglob("*.zip"))
     require(not misplaced, "archives in wrong repository location: "
             + ", ".join(str(p.relative_to(root)) for p in misplaced)
             + "; commit canonical release ZIPs only; keep native installation/test ZIPs local and untracked")
+    public = published_records(root)
     source_count = archive_count = 0
     for area in ("skills", "plugins"):
         for f in sorted((root / area).glob("*/asset.json")):
             c, payload, provenance = check_asset(f.parent)
             require((area == "plugins") == (c["type"] == "agent-plugin"), "source in wrong type directory")
             record_path = root / "releases" / c["type"] / c["name"] / c["version"] / "artifact.json"
-            require(record_path.is_file(), f"current source requires a tested release ZIP: {f.parent}")
-            a = read_json(record_path)
+            a = read_json(record_path) if record_path.is_file() else {}
+            if not a or "hub_asset_id" in a:
+                # The official wrapper can legitimately differ from the user-tested handoff.
+                # Preserve the original test binding without retaining a second delivery ZIP.
+                a = public.get(c["name"], {}).get("tested_source_handoff", {})
+            require(a.get("version") == c["version"], f"{f.parent}: current source requires a tested release ZIP or its verified handoff receipt")
             expected, _ = build_bytes(c, payload)
             require(a["sha256"] == sha(expected), "current source and release ZIP differ")
             require(a["functional_test_report_sha256"] == sha(relative_file(f.parent, "TEST_REPORT.md").read_bytes()), "test report differs from release record")

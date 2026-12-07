@@ -1,11 +1,10 @@
 {
-  "schema_version": 1,
-  "asset_id": "repo:agent-plugin:offline-score-workbench",
-  "type": "agent-plugin",
   "name": "offline-score-workbench",
+  "type": "agent-plugin",
   "version": "1.0.0",
+  "display_name": "离线乐谱工作台",
   "zip": "offline-score-workbench-1.0.0.zip",
-  "sha256": "b49526395c26d1757988e28fe01bf91ad4d4a855c49aebd7844d2682ff2bb1d3",
+  "sha256": "1dd28d109046bccf8c9e509b427bb31b005f835d9d300768676b087fe560ac45",
   "payload_sha256": {
     "README.md": "1164c6406fbad3abaa11a8208539ddbe974287d4d4f6a353b6a10eec922e08e6",
     "THIRD_PARTY_NOTICES.md": "1cf7e0fb3a848d38a04c5bc2f5873a57b0b389ca01f7283be27fabaf9a3116ee",
@@ -53,11 +52,16 @@
     "web/vendor/verovio-toolkit-wasm.js": "586d4e04f4ac4596436ca62081fb1d0c0ad7a14477cbe19f631dba5d62242df5",
     "web/worker.js": "0bec59ce3627e87b84d626a88d3e3c7783e7a690e22c64c007b5f852a0f4b55d"
   },
-  "provenance_mode": "ported",
-  "source_review_sha256": "0d92ad8d570bfde1eb662eb8ad6b83999d40dd152bfab4904a2e7ff184036976",
-  "functional_test_report_sha256": "83e5f4e3a18836b5fa0a83fc820dd7beaf68112ef589031e04e44cd6aeecaae2",
-  "native_package": {
-    "path": "plugins/offline-score-workbench/test-packages/offline-score-workbench-1.0.0-workswarm.zip",
-    "sha256": "4be76815a149d1dd96cbe5bd77a9b16ca3bc2f4f607402ff79cff5b5d6ba0e1c"
+  "hub_asset_id": "0415dc28ac0a48a090d84c878eacfd8a",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/0415dc28ac0a48a090d84c878eacfd8a?version=1.0.0",
+  "hub_download_sha256": "036eb1991d21e5e0d756ab511a090ee0f8ca3cd7162e85d4de816dd543f59be9",
+  "hub_icon_sha256": "f051668c1f8a809f0dbd5be545000995cf0856d65cb1684d2c5c2f189fabd754",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07",
+  "tested_source_handoff": {
+    "version": "1.0.0",
+    "sha256": "b49526395c26d1757988e28fe01bf91ad4d4a855c49aebd7844d2682ff2bb1d3",
+    "source_review_sha256": "0d92ad8d570bfde1eb662eb8ad6b83999d40dd152bfab4904a2e7ff184036976",
+    "functional_test_report_sha256": "83e5f4e3a18836b5fa0a83fc820dd7beaf68112ef589031e04e44cd6aeecaae2"
   }
 }

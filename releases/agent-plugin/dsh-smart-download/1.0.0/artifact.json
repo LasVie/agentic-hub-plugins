@@ -1,20 +1,28 @@
 {
-  "schema_version": 1,
-  "asset_id": "repo:agent-plugin:dsh-smart-download",
-  "type": "agent-plugin",
   "name": "dsh-smart-download",
+  "type": "agent-plugin",
   "version": "1.0.0",
+  "display_name": "智能下载",
   "zip": "dsh-smart-download-1.0.0.zip",
-  "sha256": "77873887154682d3419ed68d95e3d0269aa21ec27237735882b07c794ba2aa0d",
+  "sha256": "76528db450f246af804abf40dcb2a7d208bfbedd1c6ed780d3e39364c87556ab",
   "payload_sha256": {
-    "README.md": "88233226deda9fe5e4b07dbcb09cd2316b5f596f45c8a3f9c8d7717a7a1073a1",
-    "THIRD_PARTY_NOTICES.md": "629fbfd52b4ecf50b3279959d5bda0af43defa33a6b08c16ff7dedbd970c5574",
+    "README.md": "4fff7936dafd9ac72df2749bf44898cba7f43f08e8ce15037ab93ae2a30b3b50",
+    "THIRD_PARTY_NOTICES.md": "556b1521a8af9def2ebba19636832be15dde3cac77f1b51ffefe22bb4e42f6d8",
     "licenses/dsh-smart-download/LICENSE": "ac0fc870e1cf8671b5beb57e0a58a11b2514076c867318e98b0d2c03db0389e6",
-    "manifest.json": "50ffdaefec0253f50b4770485f667479d7d688255e3f5a7c817d0207fbb10692",
-    "skills/smart-download/SKILL.md": "56e89a0a0b1ef237cbb052f86e3cc19b017306696efbecdb98c9cadd3172ecd3",
-    "tools/smart_download.py": "f4648f75705cddbbc1ba578815c0ec16bbdd89164f3658530f25aebc10efe973"
+    "manifest.json": "127edcaa84d8b3ec5be65f56c415c4e38affd189a22764498311929ae9cfc009",
+    "skills/smart-download/SKILL.md": "a43328ba485f4abf02925bc3b9d7e81ffd821bdc666fc5fa386881fae3e71854",
+    "tools/smart_download.py": "42a7d2bf97fb06ce6d41af179950890ab5a0b747a520d57654da0beeab732e23"
   },
-  "provenance_mode": "ported",
-  "source_review_sha256": "a41a7a2b690c97868b1bd171e554c91b4f43d22a6a913214ff7b8886da8cc12f",
-  "functional_test_report_sha256": "0af4516585b542cfadaf062940b2141181b99d355c983d99acf249a2212c5f0e"
+  "hub_asset_id": "f557d643da4d4d21b7d7b55510e0d341",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/f557d643da4d4d21b7d7b55510e0d341?version=1.0.0",
+  "hub_download_sha256": "9aac77c0cdbf343ed1cacea2dab4e21eed026a91d995e7f18d32e86574ea3411",
+  "hub_icon_sha256": "9dbacf483cc9d88775dae7fc9e13c6c89c5cc40f0ca4fc92cd0d9613a5217aa7",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07",
+  "tested_source_handoff": {
+    "version": "1.0.1",
+    "sha256": "c5d95dece5001b57cdfd26c0bfab04101c95f3d827c3c8640a077868bcbd3074",
+    "source_review_sha256": "6a53caf3d04c1dbd72172334a0eec4f53df782ac84a81c1c78b8d532d2aeb30c",
+    "functional_test_report_sha256": "e4f3e7e71e1f5d7c57223457be270781be045440b244a52482c969a2d2313193"
+  }
 }

@@ -4,7 +4,7 @@
   "version": "2.0.0",
   "display_name": "Google 文档连接器",
   "zip": "google-docs-2.0.0.zip",
-  "sha256": "c917d59e2e9fa629b70c934d45a7e15bfe1f05a2dfd4a24d0f3a22955780fe14",
+  "sha256": "518f0a0a9d9341d08d401de69ece21d4a3d606031716ce599e9df01e867943f3",
   "payload_sha256": {
     "README.md": "d79d810d378c45db43d5be226862b9c41d92717e9b316e791f7c7cb710f5a57c",
     "docs.cjs": "293cf5a9a5281674408869213f0e82a3a6a1c7fa8bfc8d5eaf361cffbffc75ed",
@@ -18,11 +18,10 @@
     "setup.html": "b5b151a1d452abbc134cb2aafaf6be46ce8cb5a59dfe9f46293fa9d8a503879e",
     "skills/google-docs-guide/SKILL.md": "c41d8a1657e5b00b62af6e6109bc6ed253b652be3e4ef438e66236998ab2c72b"
   },
-  "origin": "public Agentic Hub archive reconciliation",
   "hub_asset_id": "d1920449c0f14b0689591bb63bcc309d",
   "hub_url": "https://agentichub.openjiuwen.com/assets/d1920449c0f14b0689591bb63bcc309d?version=2.0.0",
-  "hub_publisher": "LasVie",
   "hub_download_sha256": "bac00dc6f8314fc55805120162f47e4ef40b58f9c6d8a5709bd4d7a4774b2ddf",
-  "verified_on": "2026-12-07",
-  "archive_source": "verified upload wrapper"
+  "hub_icon_sha256": "4e31fbb79725a4f88eecb919771ce33f7ac0389f5f84b59d82434061aeb8abfd",
+  "hub_publisher": "LasVie",
+  "verified_on": "2026-12-07"
 }
