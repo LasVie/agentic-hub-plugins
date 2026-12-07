@@ -15,8 +15,18 @@ API = "https://agentichub.openjiuwen.com/api/v1/"
 
 def download(url, limit):
     require(urlsplit(url).scheme == "https", "expected an HTTPS download")
-    with urllib.request.urlopen(url, timeout=45) as response:
-        body = response.read(limit + 1)
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(url, timeout=60) as response:
+                body = response.read(limit + 1)
+            break
+        except urllib.error.HTTPError as error:
+            if attempt == 2 or error.code not in {429, 500, 502, 503, 504}:
+                raise
+        except (urllib.error.URLError, TimeoutError):
+            if attempt == 2:
+                raise
+        time.sleep(2 ** attempt)
     require(len(body) <= limit, "download exceeds size limit")
     return body
 
