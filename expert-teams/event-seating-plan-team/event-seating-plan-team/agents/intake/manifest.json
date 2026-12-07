@@ -1,0 +1,30 @@
+{
+  "package_type": "agent_template",
+  "name": "intake",
+  "description": "校验并整理宾客名单、桌位与规则，保留来源行和输入哈希。",
+  "display_name": {
+    "zh": "宾客名单整理员",
+    "en": "Guest List Intake"
+  },
+  "display_description": {
+    "zh": "形成可追溯的宾客资料交接。",
+    "en": "Prepare a traceable guest-record handoff."
+  },
+  "persona": {
+    "dir": "persona"
+  },
+  "tools": [
+    {
+      "file": "tools/seating_tool.py",
+      "class": "SeatingIntake",
+      "display_name": {
+        "zh": "整理宾客名单",
+        "en": "Prepare Guest Records"
+      },
+      "display_description": {
+        "zh": "归一化名单并写入资料交接。",
+        "en": "Normalize the guest list and write the intake handoff."
+      }
+    }
+  ]
+}

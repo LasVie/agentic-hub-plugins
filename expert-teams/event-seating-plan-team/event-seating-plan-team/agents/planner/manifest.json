@@ -1,0 +1,30 @@
+{
+  "package_type": "agent_template",
+  "name": "planner",
+  "description": "按硬性规则编排宾客座位，或载入用户已有座位表并列出违规。",
+  "display_name": {
+    "zh": "座位编排员",
+    "en": "Seat Planner"
+  },
+  "display_description": {
+    "zh": "按规则编排座位并说明无法安排的原因。",
+    "en": "Plan seats and explain anything that cannot be placed."
+  },
+  "persona": {
+    "dir": "persona"
+  },
+  "tools": [
+    {
+      "file": "tools/seating_tool.py",
+      "class": "SeatingPlan",
+      "display_name": {
+        "zh": "编排座位",
+        "en": "Plan Seating"
+      },
+      "display_description": {
+        "zh": "按规则编排或载入座位表。",
+        "en": "Plan seats under the rules or load the user's chart."
+      }
+    }
+  ]
+}

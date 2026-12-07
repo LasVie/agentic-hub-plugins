@@ -1,0 +1,42 @@
+{
+  "package_type": "agent_template",
+  "name": "leader",
+  "description": "统筹座位编排任务、逐段交接和中文交付。",
+  "display_name": {
+    "zh": "座位负责人",
+    "en": "Seating Lead"
+  },
+  "display_description": {
+    "zh": "主持预检、交接和交付。",
+    "en": "Coordinate preflight, handoffs and delivery."
+  },
+  "persona": {
+    "dir": "persona"
+  },
+  "tools": [
+    {
+      "file": "tools/seating_tool.py",
+      "class": "SeatingPreflight",
+      "display_name": {
+        "zh": "座位资料预检",
+        "en": "Seating Input Preflight"
+      },
+      "display_description": {
+        "zh": "检查输入并写入预检回执。",
+        "en": "Validate inputs and write a bound preflight receipt."
+      }
+    },
+    {
+      "file": "tools/seating_tool.py",
+      "class": "SeatingPublish",
+      "display_name": {
+        "zh": "发布座位交付文件",
+        "en": "Publish Seating Deliverables"
+      },
+      "display_description": {
+        "zh": "校验交接后生成中文交付文件。",
+        "en": "Validate all handoffs and publish the Chinese deliverables."
+      }
+    }
+  ]
+}

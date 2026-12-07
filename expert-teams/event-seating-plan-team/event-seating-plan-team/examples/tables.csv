@@ -1,0 +1,6 @@
+table_id,capacity,kind,accessible
+T01,8,主桌,是
+T02,10,普通,是
+T03,10,普通,否
+T04,10,普通,否
+T05,12,普通,是
