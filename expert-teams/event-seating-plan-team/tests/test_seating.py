@@ -309,6 +309,13 @@ class InputValidationTests(SeatingCase):
                 self.assertEqual(list(self.output.iterdir()), [])
                 (self.source / name).write_text(original, encoding="utf-8", newline="")
 
+    def test_manual_duplicate_id_fixture_is_rejected_before_any_handoff(self):
+        shutil.copy(FIXTURES / "duplicate_id_guests.csv", self.source / "guests.csv")
+        error = self.assert_rejected("duplicate_guest_id")
+        self.assertEqual((error.file, error.line), ("guests.csv", 39))
+        self.assertIn("G032 与第 33 行重复", str(error))
+        self.assertEqual(list(self.output.iterdir()), [])
+
     def test_rule_file_problems(self):
         original = (self.source / "seating_rules.json").read_text(encoding="utf-8")
         cases = [
