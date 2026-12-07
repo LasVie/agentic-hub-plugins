@@ -1,0 +1,50 @@
+{
+  "$schema": "../workswarm-theme/schema/theme.schema.json",
+  "theme_api": 1,
+  "id": "workswarm-theme-blueprint",
+  "name": "晨雾蓝图",
+  "version": "1.2.0",
+  "description": "静态背景示例：淡蓝灰渐变上的工程蓝图线稿，不含开场动画，适合长时间工作。",
+  "tags": [
+    "静态背景",
+    "示例"
+  ],
+  "preview": "background.svg",
+  "appearance": {
+    "accent": "#2f6fae",
+    "surface_opacity": 0.82,
+    "mascot": {
+      "src": "mascot/idle.png",
+      "hover_src": "mascot/hover.webp",
+      "hover_ms": 4000
+    },
+    "logo": "brand/logo.svg",
+    "welcome": {
+      "default": {
+        "zh": "把每个想法画成蓝图！",
+        "en": "turns every idea into a blueprint!"
+      },
+      "modes": {
+        "code": {
+          "zh": "让每段代码结构清晰！",
+          "en": "keeps every piece of code well structured!"
+        },
+        "design": {
+          "zh": "精准落笔每一处细节！",
+          "en": "draws every detail with precision!"
+        }
+      },
+      "highlight": [
+        "#1f5fa8",
+        "#4a90d9"
+      ]
+    }
+  },
+  "background": {
+    "type": "image",
+    "src": "background.svg",
+    "color": "#e9eef3",
+    "fit": "cover",
+    "position": "center"
+  }
+}

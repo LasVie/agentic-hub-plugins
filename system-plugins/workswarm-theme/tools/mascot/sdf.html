@@ -1,0 +1,426 @@
+<!doctype html>
+<!--
+  科研终端、晨雾蓝图、流光极昼三套主题的首页吉祥物渲染页：单个片元着色器做光线步进（SDF），
+  带软阴影、环境光遮蔽与工作室环境反射。?m=terminal|blueprint|aurora 选择角色。
+  capture.mjs 逐帧调用 renderFrame(t, background, hover)，同一帧分别画在黑底与白底上，matte.py 据此求出透明度。
+-->
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    html, body { margin: 0; background: #000; }
+    canvas { display: block; width: 480px; height: 480px; }
+  </style>
+</head>
+<body>
+  <canvas id="stage"></canvas>
+  <script id="fs" type="x-shader/x-fragment">#version 300 es
+precision highp float;
+out vec4 outColor;
+uniform vec2 uRes;
+uniform float uTime, uHover, uBg, uDist;
+uniform int uMode;
+
+#define PI 3.14159265
+
+// ---------------------------------------------------------------- helpers
+float hash12(vec2 p) { vec3 q = fract(vec3(p.xyx) * 0.1031); q += dot(q, q.yzx + 33.33); return fract((q.x + q.y) * q.z); }
+float smin(float a, float b, float k) { float h = clamp(0.5 + 0.5 * (b - a) / k, 0.0, 1.0); return mix(b, a, h) - k * h * (1.0 - h); }
+float smax(float a, float b, float k) { return -smin(-a, -b, k); }
+mat2 rot(float a) { float c = cos(a), s = sin(a); return mat2(c, -s, s, c); }
+float sdSphere(vec3 p, float r) { return length(p) - r; }
+float sdEllipsoid(vec3 p, vec3 r) { float k0 = length(p / r); float k1 = length(p / (r * r)); return k0 * (k0 - 1.0) / k1; }
+float sdRoundBox(vec3 p, vec3 b, float r) { vec3 q = abs(p) - b + r; return length(max(q, 0.0)) + min(max(q.x, max(q.y, q.z)), 0.0) - r; }
+float sdTorus(vec3 p, vec2 t) { vec2 q = vec2(length(p.xz) - t.x, p.y); return length(q) - t.y; }
+float sdCapsule(vec3 p, vec3 a, vec3 b, float r) { vec3 pa = p - a, ba = b - a; float h = clamp(dot(pa, ba) / dot(ba, ba), 0.0, 1.0); return length(pa - ba * h) - r; }
+float sdCylX(vec3 p, float r, float h) { vec2 d = abs(vec2(length(p.yz), p.x)) - vec2(r, h); return min(max(d.x, d.y), 0.0) + length(max(d, 0.0)); }
+float sdCone(vec3 p, vec3 a, vec3 b, float ra, float rb) {
+  vec3 pa = p - a, ba = b - a; float h = clamp(dot(pa, ba) / dot(ba, ba), 0.0, 1.0);
+  return length(pa - ba * h) - mix(ra, rb, h);
+}
+// iq: unsigned distance to a triangle
+float udTriangle(vec3 p, vec3 a, vec3 b, vec3 c) {
+  vec3 ba = b - a, pa = p - a, cb = c - b, pb = p - b, ac = a - c, pc = p - c;
+  vec3 nor = cross(ba, ac);
+  float s = sign(dot(cross(ba, nor), pa)) + sign(dot(cross(cb, nor), pb)) + sign(dot(cross(ac, nor), pc));
+  float d = s < 2.0
+    ? min(min(dot(ba * clamp(dot(ba, pa) / dot(ba, ba), 0.0, 1.0) - pa, ba * clamp(dot(ba, pa) / dot(ba, ba), 0.0, 1.0) - pa),
+              dot(cb * clamp(dot(cb, pb) / dot(cb, cb), 0.0, 1.0) - pb, cb * clamp(dot(cb, pb) / dot(cb, cb), 0.0, 1.0) - pb)),
+          dot(ac * clamp(dot(ac, pc) / dot(ac, ac), 0.0, 1.0) - pc, ac * clamp(dot(ac, pc) / dot(ac, ac), 0.0, 1.0) - pc))
+    : dot(nor, pa) * dot(nor, pa) / dot(nor, nor);
+  return sqrt(d);
+}
+
+// Solid tetrahedron: the furthest of its four face planes.
+float sdTetra(vec3 p, vec3 a, vec3 b, vec3 c, vec3 d) {
+  vec3 ctr = (a + b + c + d) * 0.25;
+  float r = -1e3;
+  vec3 f[12] = vec3[12](a, b, c, a, b, d, a, c, d, b, c, d);
+  for (int i = 0; i < 4; i++) {
+    vec3 x = f[i * 3], y = f[i * 3 + 1], z = f[i * 3 + 2];
+    vec3 n = normalize(cross(y - x, z - x));
+    if (dot(n, ctr - x) > 0.0) n = -n;
+    r = max(r, dot(p - x, n));
+  }
+  return r;
+}
+
+// Material ids
+#define M_CERAMIC 1.0
+#define M_VISOR 2.0
+#define M_METAL 3.0
+#define M_ATOM 4.0
+#define M_PAPER 5.0
+#define M_PLUSH 6.0
+#define M_TAIL 7.0
+#define M_EYE 8.0
+#define M_INNER 9.0
+#define M_POD 10.0
+
+vec2 opU(vec2 a, vec2 b) { return a.x < b.x ? a : b; }
+
+// ---------------------------------------------------------------- 科研终端：分子小机器人
+const vec3 BOT_R = vec3(0.92, 0.86, 0.84);
+vec3 atomPos(int i) {
+  float a = float(i) * 2.0944 + 0.6 + uHover * uTime * 2.0 * PI / 2.0;
+  vec3 p = vec3(cos(a) * 1.24, 0.0, sin(a) * 1.24);
+  p.yz *= rot(0.38); p.xy *= rot(0.16);
+  return p + vec3(0.0, -0.02, 0.0);
+}
+vec2 mapTerminal(vec3 p) {
+  p.y -= 0.04 * sin(uTime * PI) * uHover;
+  float body = sdEllipsoid(p, BOT_R);
+  vec3 vp = p - vec3(0.0, 0.08, 0.0);
+  float cut = sdRoundBox(vp - vec3(0.0, 0.0, 0.85), vec3(0.6, 0.27, 0.5), 0.26);
+  float shell = smax(body, -cut, 0.035);
+  float visor = max(sdEllipsoid(p, BOT_R * 0.955), cut + 0.002);
+  vec2 res = vec2(shell, M_CERAMIC);
+  res = opU(res, vec2(visor, M_VISOR));
+  // side pods
+  vec3 q = p; q.x = abs(q.x);
+  float pod = sdCylX(q - vec3(0.86, 0.02, 0.0), 0.2, 0.07) - 0.025;
+  res = opU(res, vec2(pod, M_POD));
+  // orbit ring
+  vec3 r = p; r.xy *= rot(-0.16); r.yz *= rot(-0.38);
+  float ring = sdTorus(r - vec3(0.0, 0.02, 0.0), vec2(1.24, 0.02));
+  res = opU(res, vec2(ring, M_METAL));
+  for (int i = 0; i < 3; i++) res = opU(res, vec2(sdSphere(p - atomPos(i), 0.115), M_ATOM + float(i) * 0.1));
+  return res;
+}
+
+// ---------------------------------------------------------------- 晨雾蓝图：折纸纸鹤
+float facet(vec3 p, vec3 a, vec3 b, vec3 c) { return udTriangle(p, a, b, c) - 0.008; }
+// Convex polyhedron: the furthest of many planes, so the body reads as folded paper facets.
+float sdFacets(vec3 p, vec3 r) {
+  vec3 q = p / r;
+  float d = -1e3;
+  for (int i = 0; i < 26; i++) {
+    float fi = float(i) + 0.5;
+    float y = 1.0 - 2.0 * fi / 26.0;
+    float rr = sqrt(1.0 - y * y);
+    float a = fi * 2.39996 + 0.35;
+    vec3 n = vec3(cos(a) * rr, y, sin(a) * rr);
+    d = max(d, dot(q, n) - 1.0);
+  }
+  return d * min(r.x, min(r.y, r.z));
+}
+vec2 mapBlueprint(vec3 p) {
+  p.y -= 0.04 * sin(uTime * PI) * uHover;
+  p.xz *= rot(-0.2);
+  float body = sdFacets(p - vec3(0.0, -0.06, 0.0), vec3(0.86, 0.8, 0.8));
+  vec2 res = vec2(body, M_PAPER);
+  // folded wings on both sides, raised by the flap
+  float flap = uHover * sin(uTime * 2.0 * PI * 1.5) * 0.85;
+  vec3 q = p; float side = sign(q.x); q.x = abs(q.x);
+  float a = -0.35 + flap;
+  vec3 w0 = vec3(0.74, -0.08, 0.18), w1 = vec3(0.68, -0.46, -0.2);
+  vec3 tip = w0 + vec3(cos(a) * 0.5, sin(a) * 0.5 + 0.05, -0.55);
+  vec3 crease = mix(w0, tip, 0.5) + vec3(0.06, -0.1, 0.1);
+  float wing = min(facet(q, w0, crease, tip), facet(q, w1, crease, tip));
+  wing = min(wing, facet(q, w0, w1, crease));
+  res = opU(res, vec2(wing, M_PAPER));
+  // folded crest and tail
+  float crest = min(facet(p, vec3(-0.1, 0.66, 0.1), vec3(0.12, 0.7, 0.0), vec3(-0.05, 1.02, -0.18)),
+                    facet(p, vec3(0.12, 0.7, 0.0), vec3(-0.05, 1.02, -0.18), vec3(0.05, 0.92, -0.32)));
+  res = opU(res, vec2(crest, M_PAPER));
+  float tail = min(facet(p, vec3(-0.2, -0.3, -0.62), vec3(0.2, -0.3, -0.62), vec3(0.0, 0.1, -1.12)),
+                   facet(p, vec3(-0.2, -0.3, -0.62), vec3(0.0, -0.5, -0.6), vec3(0.0, 0.1, -1.12)));
+  res = opU(res, vec2(tail, M_PAPER));
+  // beak: a small folded paper point
+  float beak = sdTetra(p, vec3(-0.15, -0.1, 0.7), vec3(0.15, -0.1, 0.7), vec3(0.0, -0.33, 0.68), vec3(0.0, -0.2, 1.08)) - 0.006;
+  res = opU(res, vec2(beak, M_INNER + 0.3));
+  float eyes = sdEllipsoid(q - vec3(0.32, 0.12, 0.7), vec3(0.16, 0.19, 0.12));
+  res = opU(res, vec2(eyes, M_EYE));
+  return res;
+}
+
+// ---------------------------------------------------------------- 流光极昼：极光小狐
+vec3 bez(vec3 a, vec3 b, vec3 c, vec3 d, float t) {
+  vec3 ab = mix(a, b, t), bc = mix(b, c, t), cd = mix(c, d, t);
+  return mix(mix(ab, bc, t), mix(bc, cd, t), t);
+}
+vec3 tailPoint(float s) {
+  float ease = sin(PI * uTime / 2.0); ease *= ease;
+  float sway = uHover * ease * sin(uTime * 2.0 * PI - s * 2.2) * 0.2 * s;
+  return bez(vec3(0.42, -0.62, -0.25), vec3(1.42, -0.78, 0.05), vec3(1.5, 0.3, 0.22), vec3(0.98 + sway, 0.86, 0.3), s);
+}
+vec2 mapAurora(vec3 p) {
+  // the tail reaches to the right: centre the whole fox, tail included
+  p.x += 0.3;
+  p.y -= 0.035 * sin(uTime * PI) * uHover;
+  vec3 q = p; q.x = abs(q.x);
+  float body = sdEllipsoid(p, vec3(0.86, 0.8, 0.78));
+  body = smin(body, sdEllipsoid(q - vec3(0.42, -0.26, 0.26), vec3(0.4, 0.32, 0.38)), 0.22);
+  body = smin(body, sdEllipsoid(p - vec3(0.0, -0.2, 0.6), vec3(0.3, 0.2, 0.22)), 0.16);
+  float ear = sdCone(q, vec3(0.38, 0.5, -0.04), vec3(0.64, 1.16, -0.1), 0.31, 0.06);
+  body = smin(body, ear, 0.1);
+  // plush: a fine fuzz on the surface
+  body = smin(body, sdCone(q, vec3(0.55, -0.24, 0.18), vec3(0.98, -0.4, 0.12), 0.2, 0.025), 0.1);
+  vec3 f = p * 70.0;
+  body += (sin(f.x) * sin(f.y + 1.3) * sin(f.z + 2.1)) * 0.0022 + (sin(f.x * 1.7 + f.y) * sin(f.z * 1.9)) * 0.0012;
+  vec2 res = vec2(body, M_PLUSH);
+  float inner = sdCone(q - vec3(0.0, 0.0, 0.06), vec3(0.4, 0.6, 0.02), vec3(0.62, 1.08, -0.04), 0.17, 0.02);
+  res = opU(res, vec2(max(inner, -(q.z - 0.02)), M_INNER));
+  float eyes = sdEllipsoid(q - vec3(0.3, 0.06, 0.67), vec3(0.15, 0.185, 0.11));
+  res = opU(res, vec2(eyes, M_EYE));
+  float nose = sdEllipsoid(p - vec3(0.0, -0.13, 0.82), vec3(0.055, 0.04, 0.035));
+  res = opU(res, vec2(nose, M_EYE));
+  float tail = 1e3;
+  for (int i = 0; i < 12; i++) {
+    float s = float(i) / 11.0;
+    float r = 0.13 + 0.25 * sin(pow(s, 0.8) * PI) * (1.0 - 0.45 * s);
+    tail = smin(tail, sdSphere(p - tailPoint(s), r), 0.14);
+  }
+  res = opU(res, vec2(tail, M_TAIL));
+  return res;
+}
+
+vec2 map(vec3 p) {
+  if (uMode == 0) return mapTerminal(p);
+  if (uMode == 1) return mapBlueprint(p);
+  return mapAurora(p);
+}
+
+vec3 calcNormal(vec3 p) {
+  const vec2 e = vec2(1.0, -1.0) * 0.0009;
+  return normalize(e.xyy * map(p + e.xyy).x + e.yyx * map(p + e.yyx).x + e.yxy * map(p + e.yxy).x + e.xxx * map(p + e.xxx).x);
+}
+float softShadow(vec3 ro, vec3 rd) {
+  // Improved penumbra estimate (iq), free of the banding of the plain min(h / t) form.
+  float res = 1.0, ph = 1e20, t = 0.03;
+  for (int i = 0; i < 80; i++) {
+    float h = map(ro + rd * t).x;
+    float y = h * h / (2.0 * ph);
+    float d = sqrt(max(h * h - y * y, 0.0));
+    res = min(res, 9.0 * d / max(0.0001, t - y));
+    ph = h;
+    t += clamp(h, 0.004, 0.1);
+    if (res < 0.0005 || t > 5.0) break;
+  }
+  res = clamp(res, 0.0, 1.0);
+  return res * res * (3.0 - 2.0 * res);
+}
+float calcAO(vec3 p, vec3 n) {
+  float occ = 0.0, sca = 1.0;
+  for (int i = 0; i < 5; i++) {
+    float h = 0.012 + 0.11 * float(i);
+    occ += (h - map(p + n * h).x) * sca;
+    sca *= 0.9;
+  }
+  return clamp(1.0 - 2.2 * occ, 0.0, 1.0);
+}
+// Studio environment: a large soft box above, a warm floor bounce, neutral sides.
+vec3 env(vec3 d) {
+  vec3 c = mix(vec3(0.20, 0.21, 0.23), vec3(0.62, 0.64, 0.68), smoothstep(-0.2, 0.6, d.y));
+  c += vec3(2.2) * smoothstep(0.78, 0.95, d.y) * smoothstep(-0.6, 0.2, d.z);
+  c += vec3(1.1, 1.05, 1.0) * smoothstep(0.9, 0.99, dot(d, normalize(vec3(-0.7, 0.45, 0.55))));
+  c += vec3(0.55, 0.6, 0.7) * smoothstep(0.92, 0.995, dot(d, normalize(vec3(0.9, 0.2, -0.3))));
+  return c;
+}
+
+vec3 aurora(float s) {
+  vec3 a = vec3(0.36, 0.27, 0.86), b = vec3(0.16, 0.66, 0.80), c = vec3(0.93, 0.44, 0.70);
+  return s < 0.5 ? mix(a, b, smoothstep(0.0, 0.5, s)) : mix(b, c, smoothstep(0.5, 1.0, s));
+}
+
+vec3 shade(vec3 p, vec3 n, vec3 rd, float m) {
+  vec3 L = normalize(vec3(-0.55, 0.75, 0.6));
+  vec3 F = normalize(vec3(0.8, 0.1, 0.45));
+  vec3 v = -rd;
+  vec3 h = normalize(L + v);
+  float dif = clamp(dot(n, L), 0.0, 1.0);
+  float wrap = clamp((dot(n, L) + 0.35) / 1.35, 0.0, 1.0);
+  float fil = clamp(dot(n, F) * 0.5 + 0.5, 0.0, 1.0);
+  float sha = softShadow(p + n * 0.01, L);
+  float ao = calcAO(p, n);
+  float fre = pow(1.0 - clamp(dot(n, v), 0.0, 1.0), 5.0);
+  vec3 refl = env(reflect(rd, n));
+  vec3 keyCol = vec3(1.25, 1.2, 1.12), fillCol = vec3(0.35, 0.4, 0.48);
+  vec3 col;
+  if (m < 1.5) {                                   // glossy ceramic
+    vec3 alb = vec3(0.93, 0.94, 0.93);
+    col = alb * (keyCol * wrap * mix(0.35, 1.0, sha) + fillCol * fil + vec3(0.22) * ao);
+    col *= mix(0.55, 1.0, ao);
+    col += keyCol * pow(clamp(dot(n, h), 0.0, 1.0), 90.0) * 0.6 * sha;
+    col = mix(col, refl, 0.04 + 0.5 * fre);
+  } else if (m < 2.5) {                            // dark glass visor with LED face
+    vec3 lp = p - vec3(0.0, 0.08, 0.0);
+    col = vec3(0.012, 0.02, 0.02) + refl * (0.06 + 0.9 * fre);
+    col += keyCol * pow(clamp(dot(n, h), 0.0, 1.0), 220.0) * 1.5 * sha;
+    float blink = 1.0 - uHover * smoothstep(0.92, 1.0, sin(uTime * 2.0 * PI * 0.5 + 1.0)) * 0.9;
+    vec2 e = vec2(abs(lp.x) - 0.215, (lp.y - 0.03) / blink);
+    float eye = length(max(abs(e) - vec2(0.035, 0.07), 0.0)) - 0.045;
+    vec3 led = vec3(0.09, 0.85, 0.62);
+    col += led * (smoothstep(0.006, -0.004, eye) * 1.6 + exp(-max(eye, 0.0) * 38.0) * 0.35);
+    vec2 sm = vec2(lp.x, lp.y + 0.115);
+    float arc = abs(length(sm) - 0.065);
+    float sml = smoothstep(0.014, 0.005, arc) * smoothstep(0.012, -0.012, sm.y);
+    col += led * sml * 1.3;
+  } else if (m < 3.5) {                            // brushed metal ring
+    vec3 alb = vec3(0.72, 0.76, 0.75);
+    col = alb * (keyCol * dif * sha * 0.5 + fillCol * fil * 0.6) + refl * alb * 0.75;
+  } else if (m < 4.35) {                           // glass atoms
+    float k = floor((m - 4.0) * 10.0 + 0.5);
+    vec3 tint = k < 0.5 ? vec3(0.09, 0.72, 0.58) : k < 1.5 ? vec3(0.81, 0.91, 0.29) : vec3(0.78, 0.95, 0.89);
+    col = tint * (0.35 + 0.65 * wrap) * 0.9 + tint * 0.35 + refl * (0.08 + 0.8 * fre);
+    col += keyCol * pow(clamp(dot(n, h), 0.0, 1.0), 160.0) * 1.4;
+  } else if (m > 9.5) {                            // graphite side pods with a light ring
+    vec3 alb = vec3(0.16, 0.18, 0.18);
+    col = alb * (keyCol * wrap * mix(0.4, 1.0, sha) + fillCol * fil) + refl * (0.05 + 0.6 * fre);
+    col += keyCol * pow(clamp(dot(n, h), 0.0, 1.0), 120.0) * 0.8 * sha;
+    float rr = length(p.yz - vec2(0.02, 0.0));
+    col += vec3(0.09, 0.85, 0.62) * smoothstep(0.02, 0.0, abs(rr - 0.13)) * step(0.0, abs(p.x) - 0.9) * 1.4;
+  } else if (m < 5.5) {                            // blueprint paper
+    vec3 alb = vec3(0.07, 0.2, 0.42);
+    // grid printed on each facet in that facet's own plane, so it never beats against the fold angle
+    vec3 tu = normalize(cross(n, abs(n.y) < 0.9 ? vec3(0.0, 1.0, 0.0) : vec3(1.0, 0.0, 0.0)));
+    vec3 tv = cross(n, tu);
+    vec2 g = vec2(dot(p, tu), dot(p, tv)) * 9.0;
+    vec2 gw = fwidth(g) * 1.2;
+    float grid = max(1.0 - smoothstep(0.0, gw.x + 0.04, (1.0 - abs(fract(g.x) - 0.5) * 2.0)),
+                     1.0 - smoothstep(0.0, gw.y + 0.04, (1.0 - abs(fract(g.y) - 0.5) * 2.0)));
+    alb = mix(alb, vec3(0.70, 0.80, 0.93), grid * 0.14);
+    alb *= 0.94 + 0.06 * hash12(floor(p.xy * 160.0));
+    float back = clamp(dot(-n, L), 0.0, 1.0) * 0.25;
+    col = alb * (keyCol * wrap * mix(0.45, 1.0, sha) + fillCol * fil * 0.9 + vec3(0.18) * ao + back);
+    col += vec3(0.9, 0.95, 1.0) * pow(clamp(dot(n, h), 0.0, 1.0), 24.0) * 0.12 * sha;
+    col = mix(col, refl * alb * 1.4, 0.15 * fre);
+  } else if (m > 9.2 && m < 9.5) {                 // folded beak: warm paper
+    vec3 alb = vec3(0.93, 0.62, 0.26);
+    col = alb * (keyCol * wrap * mix(0.5, 1.0, sha) + fillCol * fil * 0.8 + vec3(0.15) * ao);
+  } else if (m < 6.5 || m > 8.5) {                 // plush fur (and inner ear)
+    vec3 alb = m > 8.5 ? vec3(0.96, 0.74, 0.86) : vec3(0.97, 0.96, 1.0);
+    vec3 lp = p;
+    alb = mix(alb, aurora(0.15), smoothstep(0.95, 1.18, p.y) * 0.9);
+    float blush = smoothstep(0.22, 0.0, length(vec2(abs(lp.x) - 0.5, lp.y + 0.2))) * step(0.3, lp.z);
+    alb = mix(alb, vec3(0.97, 0.66, 0.80), blush * 0.55);
+    float fuzz = 0.92 + 0.08 * hash12(floor(p.xy * 220.0) + floor(p.z * 220.0));
+    float sheen = pow(1.0 - clamp(dot(n, v), 0.0, 1.0), 2.2);
+    col = alb * fuzz * (keyCol * wrap * mix(0.5, 1.0, sha) + fillCol * fil + vec3(0.25) * ao);
+    col *= mix(0.6, 1.0, ao);
+    col += vec3(0.75, 0.72, 0.98) * sheen * 0.45;
+  } else if (m < 7.5) {                            // aurora tail: glowing gradient fur
+    float s = clamp((p.y + 0.75) / 1.65, 0.0, 1.0);
+    float sway = 0.5 + 0.5 * sin(uTime * 2.0 * PI + p.y * 3.0);
+    float ease = sin(PI * uTime / 2.0); ease *= ease;
+    vec3 alb = aurora(clamp(s + 0.12 * uHover * ease * (sway - 0.5), 0.0, 1.0));
+    float sheen = pow(1.0 - clamp(dot(n, v), 0.0, 1.0), 2.0);
+    vec3 fz = p * 40.0;
+    float fuzz = 0.9 + 0.1 * sin(fz.x) * sin(fz.y) * sin(fz.z);
+    col = alb * fuzz * (keyCol * wrap * 0.55 * mix(0.6, 1.0, sha) + fillCol * fil * 0.5 + vec3(0.14) * ao);
+    col += alb * 0.22 + mix(alb, vec3(1.0), 0.35) * sheen * 0.55;
+  } else {                                         // glossy eyes and nose
+    col = vec3(0.09, 0.07, 0.2) * (0.3 + 0.7 * dif) + refl * (0.05 + 0.6 * fre);
+    col += vec3(1.0) * pow(clamp(dot(n, h), 0.0, 1.0), 300.0) * 3.0;
+    col += vec3(1.0) * smoothstep(0.93, 0.95, dot(n, normalize(vec3(-0.4, 0.48, 0.78)))) * 1.4;
+    col += vec3(1.0) * smoothstep(0.982, 0.99, dot(n, normalize(vec3(0.32, -0.32, 0.89)))) * 0.9;
+  }
+  return col;
+}
+
+vec3 tonemap(vec3 c) {
+  c = c * (2.51 * c + 0.03) / (c * (2.43 * c + 0.59) + 0.14);
+  return pow(clamp(c, 0.0, 1.0), vec3(1.0 / 2.2));
+}
+
+void main() {
+  vec2 uv = (gl_FragCoord.xy - 0.5 * uRes) / uRes.y;
+  vec3 ro = vec3(0.0, 0.18, uDist);
+  vec3 ta = vec3(0.0, 0.02, 0.0);
+  vec3 ww = normalize(ta - ro), uu = normalize(cross(ww, vec3(0.0, 1.0, 0.0))), vv = cross(uu, ww);
+  vec3 rd = normalize(uv.x * uu + uv.y * vv + 2.6 * ww);
+  float t = 0.0; float m = -1.0;
+  for (int i = 0; i < 160; i++) {
+    vec2 h = map(ro + rd * t);
+    if (h.x < 0.0006 * t) { m = h.y; break; }
+    t += h.x * 0.9;
+    if (t > 12.0) break;
+  }
+  vec3 bg = vec3(uBg);
+  vec3 col = bg;
+  float glow = 0.0;
+  if (m > 0.0) {
+    vec3 p = ro + rd * t;
+    vec3 n = calcNormal(p);
+    col = tonemap(shade(p, n, rd, m));
+  }
+  // additive glow around the terminal's LED atoms and the aurora tail; becomes a soft halo after matting
+  if (uMode == 2) {
+    for (int i = 0; i < 6; i++) {
+      float fi = float(i);
+      vec3 sp = vec3(sin(fi * 2.3 + uTime * 2.0 * PI * uHover * 0.5) * 1.25, 0.9 - fi * 0.33, 0.4);
+      vec3 sc = ro + rd * dot(sp - ro, rd);
+      float d = length(sc - sp);
+      float ease = sin(PI * uTime / 2.0); ease *= ease;
+      float tw = uHover * ease * (0.5 + 0.5 * sin(uTime * 2.0 * PI * 2.0 + fi * 1.7));
+      glow += exp(-d * d * 2200.0) * tw;
+    }
+    col = m > 0.0 ? col : bg;
+    col += aurora(0.5) * glow * 1.4;
+  }
+  outColor = vec4(clamp(col, 0.0, 1.0), 1.0);
+}
+  </script>
+  <script>
+    (function () {
+      'use strict';
+      var params = new URLSearchParams(location.search);
+      var mode = { terminal: 0, blueprint: 1, aurora: 2 }[params.get('m') || 'terminal'];
+      var canvas = document.getElementById('stage');
+      var gl = canvas.getContext('webgl2', { preserveDrawingBuffer: true, antialias: false });
+      function compile(type, src) {
+        var s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s);
+        if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(s));
+        return s;
+      }
+      var vs = '#version 300 es\nvoid main(){vec2 p=vec2((gl_VertexID<<1)&2,gl_VertexID&2);gl_Position=vec4(p*2.0-1.0,0.0,1.0);}';
+      var prog = gl.createProgram();
+      gl.attachShader(prog, compile(gl.VERTEX_SHADER, vs));
+      gl.attachShader(prog, compile(gl.FRAGMENT_SHADER, document.getElementById('fs').textContent));
+      gl.linkProgram(prog);
+      if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(prog));
+      var u = {};
+      ['uRes', 'uTime', 'uHover', 'uBg', 'uDist', 'uMode'].forEach(function (n) { u[n] = gl.getUniformLocation(prog, n); });
+      // Supersampling: draw at 2x the CSS size times the device ratio, the browser downsamples the canvas.
+      var SS = Number(params.get('ss') || 2);
+      window.LOOP = 2;
+      window.renderFrame = function (t, background, hover) {
+        var dpr = window.devicePixelRatio || 1;
+        canvas.width = Math.round(480 * dpr * SS); canvas.height = Math.round(480 * dpr * SS);
+        gl.viewport(0, 0, canvas.width, canvas.height);
+        gl.useProgram(prog);
+        gl.uniform2f(u.uRes, canvas.width, canvas.height);
+        gl.uniform1f(u.uTime, t);
+        gl.uniform1f(u.uHover, hover === undefined ? 1 : hover);
+        gl.uniform1f(u.uBg, background === 'white' ? 1 : 0);
+        gl.uniform1f(u.uDist, Number(params.get('distance') || 8.2));
+        gl.uniform1i(u.uMode, mode);
+        gl.drawArrays(gl.TRIANGLES, 0, 3);
+        gl.finish();
+        return [canvas.width, canvas.height];
+      };
+      document.title = 'ready';
+    })();
+  </script>
+</body>
+</html>

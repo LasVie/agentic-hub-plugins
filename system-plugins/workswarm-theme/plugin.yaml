@@ -1,0 +1,13 @@
+name: workswarm-theme
+display_name: 主题壁纸
+description: 为 WorkSwarm 提供动态背景、界面配色、主页 Logo、欢迎语与吉祥物以及启动开场动画，内置 4 套主题，可导入主题接口 v1 的主题包。
+version: 2.2.8
+runtime:
+  type: system-plugin
+metadata:
+  author: LasVie
+  tags:
+  - 主题
+  - 背景
+  - 开场动画
+  - 吉祥物

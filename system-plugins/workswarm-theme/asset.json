@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "name": "workswarm-theme",
+  "display_name": "主题壁纸",
+  "description": "为 WorkSwarm 提供动态背景、界面配色、主页 Logo、欢迎语与吉祥物以及启动开场动画，内置 4 套主题，可导入主题接口 v1 的主题包。",
+  "type": "system-plugin",
+  "version": "2.2.8",
+  "domain": "gateway",
+  "owner": "Song Haoran",
+  "publisher": "LasVie",
+  "category": "Multimodal & Media",
+  "tags": [
+    "主题",
+    "背景",
+    "开场动画",
+    "吉祥物"
+  ],
+  "native_path": "workswarm-theme",
+  "hub_asset_id": "0127865c4c154715926bd2cb699225da",
+  "hub_url": "https://agentichub.openjiuwen.com/assets/0127865c4c154715926bd2cb699225da?version=2.2.8"
+}

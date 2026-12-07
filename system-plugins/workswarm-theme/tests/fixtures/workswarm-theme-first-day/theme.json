@@ -1,0 +1,40 @@
+{
+  "$schema": "../workswarm-theme/schema/theme.schema.json",
+  "theme_api": 1,
+  "id": "workswarm-theme-first-day",
+  "name": "蜂巢第一天",
+  "version": "1.0.0",
+  "description": "WorkSwarm 专属 3D 开场短片（约 35 秒，第一人称）：第一天来到蜂巢办公室，蜜蜂向导在门口迎接，沿途认识工程师、研究员、设计师和憨憨新同事，最后坐到自己的工位进入 WorkSwarm；附原创开场音乐与晨光办公室壁纸。",
+  "tags": ["3D", "开场短片", "第一人称", "开场音乐", "静态背景"],
+  "preview": "preview.jpg",
+  "appearance": {
+    "accent": "#6b4cc0",
+    "surface_opacity": 0.84,
+    "tokens": {
+      "--color-scrollbar-thumb": "rgba(107, 76, 192, .3)",
+      "--color-sidebar-nav-active": "rgba(214, 154, 28, .14)",
+      "--color-sidebar-nav-active-hover": "rgba(214, 154, 28, .2)",
+      "--color-conversation-active-surface": "rgba(214, 154, 28, .14)"
+    }
+  },
+  "background": {
+    "type": "image",
+    "src": "background.jpg",
+    "color": "#efe5d6",
+    "blur": 2,
+    "dim": 0.04
+  },
+  "boot": {
+    "type": "html",
+    "src": "boot/index.html",
+    "background": "#cfd4db",
+    "policy": "session",
+    "skippable": true,
+    "skip_after_ms": 1500,
+    "max_duration_ms": 40000,
+    "wait_for_host": true,
+    "reduced_motion": "skip",
+    "exit": "fade",
+    "audio": { "type": "file", "src": "boot/first-day.m4a", "volume": 0.6, "fade_in_ms": 200, "fade_out_ms": 1200 }
+  }
+}

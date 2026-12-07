@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- 市场图标：深蓝底上几张主题壁纸叠放，最前面一张是山景日落。tools/storefront/build_storefront.py 渲染为 workswarm-theme/assets/avatar.png -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e3a8a"/><stop offset="0.55" stop-color="#172554"/><stop offset="1" stop-color="#0b1120"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.4" r="0.7">
+      <stop offset="0" stop-color="#60a5fa" stop-opacity="0.4"/><stop offset="1" stop-color="#60a5fa" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#60a5fa"/><stop offset="0.6" stop-color="#f0abfc"/><stop offset="1" stop-color="#fdba74"/>
+    </linearGradient>
+    <linearGradient id="far" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#6d28d9"/>
+    </linearGradient>
+    <linearGradient id="near" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4c1d95"/><stop offset="1" stop-color="#2e1065"/>
+    </linearGradient>
+    <clipPath id="card"><rect x="104" y="156" width="304" height="216" rx="28"/></clipPath>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#0b1a4a" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <rect width="512" height="512" fill="url(#glow)"/>
+  <rect x="104" y="156" width="304" height="216" rx="28" fill="#22d3ee" opacity="0.6" transform="rotate(-14 256 300)"/>
+  <rect x="104" y="156" width="304" height="216" rx="28" fill="#f59e0b" opacity="0.75" transform="rotate(-7 256 300)"/>
+  <g filter="url(#shadow)">
+    <g clip-path="url(#card)">
+      <rect x="104" y="156" width="304" height="216" fill="url(#sky)"/>
+      <circle cx="342" cy="212" r="44" fill="#fff7ed" opacity="0.22"/>
+      <circle cx="342" cy="212" r="27" fill="#fff7ed"/>
+      <path d="M104 318 L178 246 L232 292 L292 230 L408 320 V372 H104 Z" fill="url(#far)" opacity="0.85"/>
+      <path d="M104 344 C160 300 214 302 262 334 C302 360 352 330 408 312 V372 H104 Z" fill="url(#near)"/>
+    </g>
+    <rect x="104" y="156" width="304" height="216" rx="28" fill="none" stroke="#ffffff" stroke-opacity="0.85" stroke-width="8"/>
+  </g>
+</svg>
