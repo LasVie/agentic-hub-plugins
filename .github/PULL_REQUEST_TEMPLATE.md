@@ -28,6 +28,7 @@ If the developer explicitly specified another acceptance method, identify its sc
 
 - Source review and pinned upstream version:
 - Permission review / independent implementation basis:
+- App development or updates only — link to this App's `apps/<slug>/DEVELOPMENT.md` and check it covers the delivered version ([App guide](https://github.com/LasVie/agentic-hub-plugins/blob/main/apps/README.md#development-document)).
 - Actual functional-test environment, commands and results:
 - ZIP path, version and SHA-256:
 - [ ] Repository format checks pass and every declared file exists
