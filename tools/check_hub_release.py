@@ -34,6 +34,16 @@ def changed_releases(base):
     return sorted({d for name in names if (d := release_directory(Path(name))) and d.exists()})
 
 
+def require_listed_release(directory, catalog):
+    """New or updated delivery directories in a PR must be the exact public archive."""
+    receipt = read_json(directory / "artifact.json")
+    entry = catalog.get(receipt.get("name"), {})
+    archive = (directory / receipt["zip"]).as_posix()
+    require(receipt.get("hub_asset_id") and entry.get("hub_asset_id") == receipt["hub_asset_id"]
+            and entry.get("version") == receipt.get("version") and entry.get("zip") == archive,
+            f"{directory}: publish and verify this exact version before submitting the delivery PR")
+
+
 def recorded_hashes(record, filename):
     # Existing releases use a flat record, a list of artifacts, or named archive records.
     entries = [record, record.get("wrapped", {})]
@@ -104,6 +114,12 @@ if __name__ == "__main__":
     if not args.directories and args.base is None:
         parser.error("provide release directories or --base")
     directories = args.directories or changed_releases(args.base)
+    # Existing pre-policy archives stay in Git history or their original location until individually reconciled.
+    # Explicit directory checks also serve local pre-publication package testing.
+    is_delivery_diff = args.base is not None and bool(args.base.strip("0"))
+    catalog = read_json(Path("published/catalog.json")) if is_delivery_diff and directories else {}
     for directory in directories:
+        if is_delivery_diff:
+            require_listed_release(directory, catalog)
         check_directory(directory)
     print(f"Checked {len(directories)} release directories")

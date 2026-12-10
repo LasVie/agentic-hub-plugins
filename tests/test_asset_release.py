@@ -51,12 +51,12 @@ class PackagingContractTests(unittest.TestCase):
         discarded = target.parent.parent / "0.0.1/old.zip"
         discarded.parent.mkdir()
         discarded.touch()
-        with self.assertRaisesRegex(ValueError, "unregistered delivery"):
+        with self.assertRaisesRegex(ValueError, "only the indexed public version"):
             release.published_records(self.base)
         discarded.unlink()
         old_report = discarded.with_name("TEST_REPORT.md")
         old_report.write_text("Results from the retired edition.")
-        with self.assertRaisesRegex(ValueError, "retired release"):
+        with self.assertRaisesRegex(ValueError, "only the indexed public version"):
             release.published_records(self.base)
         old_report.unlink()
         discarded.parent.rmdir()
@@ -66,10 +66,7 @@ class PackagingContractTests(unittest.TestCase):
         (pending / "candidate.zip").write_bytes(b"unpublished fixture")
         pending_record = {"version": "2.0.0", "zip": "candidate.zip", "pending_publication_for": public_id}
         (pending / "artifact.json").write_text(json.dumps(pending_record))
-        self.assertIn(slug, release.published_records(self.base))
-        pending_record["hub_icon_sha256"] = data["hub_icon_sha256"]
-        (pending / "artifact.json").write_text(json.dumps(pending_record))
-        with self.assertRaisesRegex(ValueError, "superseded delivery"):
+        with self.assertRaisesRegex(ValueError, "only the indexed public version"):
             release.published_records(self.base)
         shutil.rmtree(pending)
 
