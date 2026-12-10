@@ -299,8 +299,6 @@ def pack(asset: Path, output: Path | None = None) -> Path:
     require(not path.exists() or path.read_bytes() == body, "existing version differs; bump version")
     path.write_bytes(body)
     record = {"schema_version": 1, "asset_id": f"repo:{c['type']}:{c['name']}", "type": c["type"], "name": c["name"], "version": c["version"], "zip": path.name, "sha256": sha(body), "payload_sha256": hashes, "provenance_mode": provenance["mode"], "source_review_sha256": sha((asset / provenance["audit_file"]).read_bytes()), "functional_test_report_sha256": sha(test_report.read_bytes())}
-    if public and public["version"] != c["version"]:
-        record["pending_publication_for"] = public["hub_asset_id"]
     (out / "artifact.json").write_text(json.dumps(record, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return path
 
@@ -351,15 +349,10 @@ def published_records(root: Path) -> dict:
                 and re.fullmatch("[a-f0-9]{64}", record["hub_download_sha256"]), f"{slug}: invalid Hub receipt")
         require(sha(path.read_bytes()) == record["sha256"], f"{slug}: public ZIP checksum mismatch")
         require(list(path.parent.glob("*.zip")) == [path], f"{slug}: duplicate public delivery")
-        for sibling_zip in base.rglob("*.zip"):
-            require(sibling_zip.parent.parent == base and (sibling_zip.parent / "artifact.json").is_file(),
-                    f"{sibling_zip}: unregistered delivery")
-            require(len(list(sibling_zip.parent.glob("*.zip"))) == 1, f"{sibling_zip}: duplicate delivery")
-        for sibling in base.glob("*/artifact.json"):
-            if sibling.parent != path.parent:
-                pending = read_json(sibling)
-                require(pending.get("pending_publication_for") == public_id,
-                        f"{sibling}: superseded delivery or missing pending-publication declaration")
+        require(set(base.iterdir()) == {path.parent},
+                f"{base}: remove other release directories and retired files; only the indexed public version is maintained")
+        require(set(path.parent.iterdir()) == {path, path.parent / "artifact.json"},
+                f"{path.parent}: keep only the canonical public ZIP and receipt")
         with zipfile.ZipFile(path) as archive:
             entries = safe_zip_entries(archive)
             wrapper, = [f.filename for f in entries if f.filename.endswith("/plugin.yaml") and f.filename.count("/") == 1]

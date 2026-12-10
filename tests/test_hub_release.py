@@ -21,6 +21,18 @@ class ReleaseSelectionTests(unittest.TestCase):
                 self.assertEqual(release.release_directory(Path(path)), Path(path).parent)
         self.assertIsNone(release.release_directory(Path("connectors/demo/test-packages/1.0.0/demo.zip")))
 
+    def test_delivery_diff_requires_the_public_id_version_and_archive(self):
+        with tempfile.TemporaryDirectory() as temp:
+            directory = Path(temp)
+            receipt = {"name": "demo", "version": "2.0.0", "zip": "demo.zip", "hub_asset_id": "demo-id"}
+            (directory / "artifact.json").write_text(json.dumps(receipt))
+            entry = {"version": "2.0.0", "zip": (directory / "demo.zip").as_posix(), "hub_asset_id": "demo-id"}
+            release.require_listed_release(directory, {"demo": entry})
+            for catalog in ({}, {"demo": dict(entry, version="1.0.0")}, {"demo": dict(entry, hub_asset_id="other")},
+                            {"demo": dict(entry, zip="another.zip")}):
+                with self.subTest(catalog=catalog), self.assertRaisesRegex(ValueError, "publish and verify"):
+                    release.require_listed_release(directory, catalog)
+
     def test_historical_record_matches_only_the_named_zip(self):
         record = {"artifacts": [{"filename": "demo-local.zip", "sha256": "other"},
                                 {"path": "release/1.0.0/demo.zip", "sha256": "delivery"}]}

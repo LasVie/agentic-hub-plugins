@@ -1,6 +1,6 @@
 # Current Agentic Hub packages
 
-Each verified asset has one current marketplace ZIP. Its inner files match the official download and its outer `icon.png` contains the exact public catalog image. The adjacent `artifact.json` records separate SHA-256 digests for the Hub download, market logo and repository upload ZIP. Developer test reports refer to the version and bytes they actually tested. See the [packaging contract](../docs/PACKAGING.md#recovering-a-published-package).
+Each verified asset has one current marketplace ZIP. Its inner files match the official download and its outer `icon.png` contains the exact public catalog image. The adjacent `artifact.json` records separate SHA-256 digests for the Hub download, market logo and repository upload ZIP. The current installation and development guides, functional tests and reports are maintained with that edition. Retired packages and version-specific materials can be retrieved from their original commits and PRs. See the [packaging contract](../docs/PACKAGING.md#recovering-a-published-package).
 
 ## Skill (10)
 

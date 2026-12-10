@@ -1,5 +1,5 @@
 {
-  "schema_version": 12,
+  "schema_version": 13,
   "spreadsheet_id": "12MqKOUOb49c9-i4KF_lii5A2TbmsoeJBF9kCwBIO4eM",
   "url": "https://docs.google.com/spreadsheets/d/12MqKOUOb49c9-i4KF_lii5A2TbmsoeJBF9kCwBIO4eM/edit?usp=sharing",
   "repository": "https://github.com/LasVie/agentic-hub-plugins",
@@ -141,9 +141,9 @@
     "Agentic Hub Submission Screenshot"
   ],
   "completion_gates": [
-    "Verified corresponding asset/version publicly listed on the official Agentic Hub marketplace is sufficient for Completed / Accepted; no missing PR, test evidence, archive or separate confirmation may block or reopen a published task.",
-    "Without a verified public listing, apply pre_publication_completion_gates to the GitHub handoff.",
-    "Synchronize the original task, applicable first-delivery candidate (Delivered), report, actual date basis and Asset Ledger by stable IDs; verify readback without inventing evidence."
+    "The exact public Agentic Hub asset/version has been verified and the delivery PR opened afterward.",
+    "Current-package user testing, original evidence, licensing and CI checks are complete.",
+    "Song Haoran approved the delivery and the PR actually merged. Record Completed / Accepted and the actual completion date, then synchronize the original task, report, applicable first-delivery candidate and Asset Ledger archive link."
   ],
   "asset_identity": {
     "pre_hub": "repo:<type>:<slug>",
@@ -203,7 +203,7 @@
       "Planned": "A linked development task exists; first delivery is still open.",
       "Deferred": "Explicit Project Lead decision to defer the candidate as a whole. A member's personal wish to develop later is released to To Evaluate instead.",
       "Excluded": "Explicit Project Lead rejection, verified full functional coverage, or cancellation due to intrinsic WorkSwarm/host incompatibility or license/permission barriers. Cancellation cases release Owner to Unassigned and remove the cancelled live task link, preserving reasons/evidence and unrelated active work.",
-      "Delivered": "Verified corresponding public marketplace listing is sufficient for first-delivery Delivered and matching task Completed / Accepted, even if historical handoff archives are incomplete. An accepted unpublished handoff may also qualify under pre-publication gates. Preserve distinct later upgrades and other live task scope."
+      "Delivered": "Set on first delivery after Project Lead approval and PR merge. While listed and awaiting approval, keep Planned. Preserve earlier accepted deliveries for upgrades."
     },
     "finish_fields": [
       "Owner",
@@ -228,7 +228,7 @@
       "Verified Version (Research Snapshot)",
       "Research Provenance"
     ],
-    "evidence": "Preserve actual test/PR evidence and record known version/asset IDs in linked records. Independently verified public listing text with the official URL is sufficient for published-task completion; never invent missing archives.",
+    "evidence": "Link genuine evidence to its tested version and PR. Record the verified public asset/version URL and check date at listing; record internal approval separately.",
     "not_applicable": "Independent plugin requirements may have no candidate. Pure repository maintenance skips candidate and task tracking entirely; do not invent either record.",
     "restore_rule": "Never overwrite live claims, owners, statuses, links or notes with the initial import snapshot.",
     "duplicate_check_options_snapshot": [
@@ -253,6 +253,7 @@
     "User Testing",
     "Ready for Submission",
     "Submitting",
+    "Awaiting Approval",
     "Awaiting Acceptance",
     "Completed",
     "Blocked",
@@ -269,7 +270,7 @@
       "Build",
       "Submit"
     ],
-    "routing": "Collect/reuse the member name and assist Review. Explicit user selection starts claim/task registration, then source/license review and Chinese package development. Submit starts only after explicit current-package test completion, resolved blockers and receipt of all materials including original test screenshots.",
+    "routing": "Review and claim the selected asset, test the Chinese package, then let its developer publish to Agentic Hub. Verify the public version, set Awaiting Approval and open its delivery PR for Project Lead review.",
     "review": {
       "role": "candidates agent",
       "skip_confirmed_duplicates": "Skip Already Covered or an explicit complete-coverage conclusion without repeating upstream downloads or functional review. Reopen only for explicit user re-review or a new requested scope/version.",
@@ -322,6 +323,7 @@
         "tracker progress updates"
       ],
       "not_before_submission_gate": [
+        "Agentic Hub submission by the developer",
         "git push of plugin delivery",
         "delivery PR creation",
         "PR merge",
@@ -332,7 +334,7 @@
       "task_identity": "Use a distinct AH-YYYYMMDD-<slug> Task ID, adding a suffix when necessary. Check live tasks and retired IDs in candidate Notes/Progress Reports; never reuse or resurrect a deleted cancelled Task ID."
     },
     "submit": {
-      "gate": "Before setting Ready for Submission/Submitting or pushing/opening a delivery PR, every pre_pr_material must be available, including explicit current-package user test completion and received original test screenshots. Automated tests/CI or screenshots alone are insufficient.",
+      "gate": "The tested Chinese package, explicit test confirmation, original screenshots, licensing and other Build materials are required for developer submission to Agentic Hub. Public verification of the same asset/version and the Awaiting Approval tracker update precede the delivery PR.",
       "ready_status": "Ready for Submission",
       "active_status": "Submitting",
       "confirmation_record": {
@@ -356,46 +358,38 @@
       "reuse_confirmation": "Reuse valid actual confirmation and already-supplied screenshots; once all materials are collected proceed normally without asking for the same approval again.",
       "invalidate_confirmation": "Changing tested source, packaged display names/localization, wrapper or final ZIP requires rebuild/retest and user confirmation for the changed package. Check screenshot applicability. Unrelated repository documentation that leaves the package unchanged does not invalidate it.",
       "sequence": [
-        "verify named owner, current Chinese package/user confirmation and every pre-PR material including original test screenshots",
-        "set Ready for Submission, then Submitting when beginning delivery",
-        "push and open delivery PR only after all materials are collected",
-        "attach collected original test screenshots when creating the PR; verify permanent evidence links",
-        "write/read back verified Test Screenshot evidence permalinks in the original task",
-        "verify tests, CI, distribution review and exact confirmed Chinese package before merge",
-        "merge ZIP and verify actual merge",
-        "delete eligible temporary branch",
-        "sync development task, candidate and report records; leave Asset Ledger unchanged",
-        "hand off merged release, Chinese display name/naming map, version/hash, instructions and test evidence",
-        "record Project Lead acceptance from his verified corresponding-version Hub submission screenshot or explicit acceptance; synchronize actual date and Final Plugin Name",
-        "mark Completed / Accepted and applicable first-delivery Delivered immediately after corresponding public marketplace verification; for unpublished handoffs apply pre-publication completion gates"
+        "After collecting and validating Build materials, set Ready for Submission.",
+        "The assigned developer submits to Agentic Hub and uses Submitting while the market reviews that version.",
+        "Verify the public ID, publisher, type, version and exact official URL. Immediately set Awaiting Approval / Pending Acceptance, leave Completed Date blank and record the public evidence. Register or update Asset Ledger by official ID.",
+        "Open the delivery PR with the exact verified edition and test evidence. Attach original test images, write permanent links to the original task and get Project Lead review.",
+        "After approval and verified merge, set Completed / Accepted, fill the date, synchronize candidates/reports and update the existing Asset Ledger archive link to the merge commit. Clean up the merged branch."
       ],
-      "pending_status": "Awaiting Acceptance",
-      "final_acceptance": "Verified corresponding public Agentic Hub marketplace listing establishes Completed / Accepted without additional handoff/test evidence. Song Haoran's matching verified submission screenshot or explicit handoff acceptance remains valid acceptance before publication; use pre-publication completion gates only for unpublished work.",
-      "legacy_tasks": "Preserve historical PRs, merges, claims and progress. Never invent past test confirmation or screenshots. New pushes/PRs/package versions must satisfy the complete gate; for existing open PRs collect and attach missing test evidence before merge. Do not resubmit an identical already merged ZIP. Later Hub submission/ledger registration remain Project Lead-owned.",
+      "pending_status": "Awaiting Approval",
+      "final_acceptance": "Song Haoran approves the delivery. Keep Awaiting Approval while review is pending. Complete only after approval and verified merge.",
+      "legacy_tasks": "Preserve previously completed historical records. Reuse existing PRs for in-flight legacy deliveries; record only verified publication, approval and actual dates.",
       "pre_pr_materials": [
         "confirmed member/owner and linked task/candidate identity",
         "current Chinese source and final Chinese package matching the tested version/ZIP SHA-256",
         "completed pinned-source/license review and all applicable bundled notices",
         "actual functional/format/Chinese-language test results and installation/use instructions",
         "explicit user test-completion record for the current package with blocking issues resolved",
-        "received, readable and current original test screenshots showing key operations/results"
+        "received, readable and current original test screenshots showing key operations/results",
+        "verified public version URL, real Hub ID and check date for the tested asset; existing task read back as Awaiting Approval"
       ],
-      "merge_gate": "Actual test screenshots must already be attached to the delivery PR and their tracker evidence permalinks verified; do not merge with a plan to add test screenshots later.",
+      "merge_gate": "The Project Lead approves the listed version and its delivery PR; test, licensing, package, screenshot and CI checks pass.",
       "acceptance_record": {
         "field": "Project Lead Acceptance",
         "value": "Accepted",
         "hub_evidence_field": "Agentic Hub Submission Screenshot",
         "date_field": "Completed Date",
-        "date_rule": "Use the evidenced completion/publication date; if unknown use the actual reconciliation date and identify it as reconciliation, without inventing earlier dates. For an accepted unpublished handoff use the actual evidenced acceptance date in Asia/Singapore.",
+        "date_rule": "Use the actual completion date in Asia/Singapore after both approval and merge. Leave it blank while review is pending.",
         "non_qualifying": [
-          "blank/broken evidence link",
-          "test-only image",
-          "wrong asset/version",
-          "failed upload",
-          "draft screenshot",
-          "unresolved explicit rejection or identity conflict"
+          "public listing without internal approval",
+          "Hub submission screenshot or receipt alone",
+          "open or unreviewed PR",
+          "CI alone"
         ],
-        "sync": "Publicly listed matching asset/version: set Completed / Accepted immediately, record public verification text/URL and known or reconciliation date, and synchronize original task/candidate/report. Missing archival evidence never blocks this completion. Apply outstanding handoff gates only to unpublished work."
+        "sync": "Record the Project Lead decision and merged PR, then synchronize Completed / Accepted, the original report and first-delivery candidate; backfill the merged archive link on the existing Hub ID row."
       }
     },
     "maintenance_exception": "Pure repository maintenance uses a maintenance PR only; plugin user-test confirmation, ZIP/evidence gates, plugin task/report registration and candidate/asset updates do not apply.",
@@ -446,17 +440,17 @@
     "failure_rule": "If no working route is available, report the actual connection/access blocker. For actual plugin work, preserve pending synchronization records; never claim the cloud sheet was updated without readback."
   },
   "hub_ownership": {
-    "owner": "Song Haoran",
-    "scope": "Agentic Hub submission, publication and associated Hub evidence are handled personally by the Project Lead.",
-    "contributor_rule": "Contributors and their agents deliver tested Hub-compatible packages through GitHub. Do not perform Hub operations or ask contributors to do them.",
-    "completion_rule": "Song Haoran owns Hub operations. A verified corresponding public marketplace listing is sufficient for Completed / Accepted and applicable first-delivery Delivered. Missing PR/test archives do not block published work. A matching lead submission screenshot can establish earlier handoff acceptance; ledger registration still requires public catalog verification."
+    "owner": "Assigned asset developer",
+    "scope": "Submit the tested package, follow Hub review, verify public listing and record the actual evidence before opening the delivery PR.",
+    "internal_approver": "Song Haoran",
+    "completion_rule": "Song Haoran approves the delivery. Keep Awaiting Approval while review is pending. Complete only after approval and verified merge."
   },
   "screenshot_evidence": {
     "storage": "Original full-resolution images attached to the delivery PR body or dedicated evidence comments.",
     "tracker_values": "Test Screenshot uses verified original-image PR permalinks. Agentic Hub Submission Screenshot preserves real evidence links or, for verified public listings, written verification with the official exact-version URL and check date. No embedded images, IMAGE formulas, local paths, base64, temporary signed URLs or Drive links.",
     "test": "After user test completion, proactively request missing/invalid original test screenshots. Verify task/version, readability and key results; receive originals before delivery push/PR creation.",
-    "hub": "For a verified public marketplace listing, record a written verification and exact official asset/version URL; no additional screenshot is required for Completed / Accepted. Preserve genuine Song Haoran-supplied screenshot permalinks when present. Do not ask contributors to perform Hub submission.",
-    "completion": "Verified corresponding public listing is sufficient for Completed / Accepted regardless of missing PR/test/screenshot archives. Before publication, retain normal original test-image, explicit confirmation, PR creation and merge gates. Do not invent past evidence.",
+    "hub": "The developer records the exact verified public version URL and date at listing and preserves any genuine Hub screenshot. When a screenshot is attached to the subsequent delivery PR, add the permanent link.",
+    "completion": "Listing starts Awaiting Approval. Record an actual Project Lead approval and merge before completing the task.",
     "legacy": "Preserve old evidence until originals are safely attached to an allowed delivery PR and replacement links verified.",
     "pre_pr": "Collect original screenshots in the conversation/local handoff before a delivery PR exists. A PR permalink is generated only after the complete materials gate allows PR creation. Record receipt/missing items in reports; never put local paths/images in tracker screenshot fields.",
     "upload_timing": "Attach collected originals when creating the delivery PR, verify actual images/permalinks, and write/read back Test Screenshot links before merging."
@@ -486,7 +480,7 @@
     "write": "Append New Asset or update the matching existing catalog asset once; preserve Historical Asset/New Asset cohorts, stable IDs and existing internal mapping. Use the actual Hub detail URL as source and record the actual catalog-check/registration date. For an unpublished upgrade retain the previously verified public version.",
     "identity": "Real Hub ID/detail URL required for catalog verification; preserve any established internal ID and record the actual Hub ID mapping in linked records. No invented public references or PR-only ledger sources.",
     "reconciliation": "On authorized cleanup, compare against a complete live official catalog and re-read targets by stable ID. Remove confirmed non-catalog ledger rows, retaining development/candidate/PR evidence and audit explanation. Restore the verified public version for an erroneous unpublished upgrade. Do not remove on a network error or name-only absence, or restore cleaned live rows from historical snapshots.",
-    "follow_up": "Verified public catalog listing both qualifies Asset Ledger registration and completes the corresponding task (Completed / Accepted) plus applicable first-delivery candidate (Delivered), regardless of historical archive gaps. Synchronize original records; do not create duplicate tasks or reopen published work for archive backfill."
+    "follow_up": "At public verification set the existing task to Awaiting Approval and record the public version by Hub ID. Add the immutable archive link after merge and mark the approved task Completed."
   },
   "package_language": {
     "test_package": "Simplified Chinese",
@@ -503,25 +497,16 @@
     "retest": "Changes to packaged names after user testing require rebuilding and renewed user confirmation plus applicable screenshots.",
     "task_field": "Development Tasks / Final Plugin Name: record the actual chosen Chinese package display name; verify the official Hub display name when available and retain any package/Hub difference in naming notes. Applies to Skills/SwarmSkills/Plugins; leave undecided names blank, preserve original candidate names and stable IDs."
   },
-  "pre_publication_completion_gates": [
-    "named owner and original/final name mapping verified",
-    "PR actually merged",
-    "functional tests passed",
-    "explicit user test-completion confirmation for the current version and final ZIP SHA-256, with known blocking issues resolved",
-    "real test-screenshot evidence links accessible",
-    "Project Lead acceptance evidenced by Song Haoran's verified corresponding-version Hub submission screenshot or explicit acceptance; no duplicate verbal approval",
-    "linked development task/candidate/report readback verification; Asset Ledger registration is separate",
-    "linked candidate owners, task IDs and delivery state synchronized when applicable"
-  ],
-  "public_marketplace_completion": {
-    "priority": "Project Lead instruction 2026-12-04; overrides handoff-material completion holds for already publicly listed assets.",
-    "trigger": "Verify the corresponding asset/version or agreed task scope in the official public Agentic Hub marketplace. An older listing does not complete an unpublished upgrade.",
-    "task_status": "Completed",
-    "project_lead_acceptance": "Accepted",
-    "candidate_status": "Delivered",
-    "hub_evidence": "A written verified-public-listing statement with the exact official asset/version URL and check date may replace a missing Hub screenshot. Preserve existing genuine screenshot links.",
-    "missing_materials": "Missing PR, original test screenshot, archive or separate current-package confirmation records are optional backfill; never keep or reopen an already published task as incomplete for these gaps.",
-    "date": "Use the evidenced completion/publication date; if unknown use the actual reconciliation date and identify it as reconciliation, without inventing earlier dates.",
-    "development": "Normal development, testing, licensing and delivery requirements remain in force for new unpublished work. Never fabricate missing historical evidence."
+  "public_listing_review": {
+    "effective_date": "2026-12-10",
+    "publisher": "Assigned asset developer",
+    "before_public_listing": "Submitting",
+    "task_status": "Awaiting Approval",
+    "project_lead_acceptance": "Pending Acceptance",
+    "completed_date": "blank",
+    "candidate_first_delivery": "Planned",
+    "submission_evidence": "Official exact-version URL, real Hub ID and check date",
+    "next": "Open the GitHub delivery PR for Project Lead review; complete after approval and merge.",
+    "legacy": "Preserve already completed historical decisions and dates."
   }
 }

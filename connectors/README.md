@@ -103,6 +103,6 @@ Follow the [official CLI procedure and release checks](../docs/PACKAGING.md#chec
 
 Record actual install/configuration, connection and capability discovery, a real read operation, any supported write operation with user authorization, and errors for missing/expired credentials, denied access and service unavailability. Check disable/uninstall behavior as applicable. Avoid destructive service tests; use authorized test data. Confirm Chinese usage/help/results and the exact delivery payload and hashes. Logs and mocked responses alone do not prove a live integration works.
 
-Then use the unchanged AGENTS.md gates for user test completion, original screenshots, PR and acceptance. Contributors deliver through GitHub; Hub submission and catalog checks remain the Project Lead's responsibility.
+Then use the AGENTS.md gates for user test completion, original screenshots, PR and acceptance. The developer submits to Hub, verifies the public Connector version, sets Awaiting Approval and then opens the delivery PR for Project Lead review.
 
 Pinned references for this revision: [Hub Connector contract](https://github.com/openJiuwen-ai/skillhub/blob/c8ee4ef44be0453470114aa5a19f4e1017462907/docs/zh/5.%20开发指南/Agent资产.md), [Hub validator](https://github.com/openJiuwen-ai/skillhub/blob/a74bed0b35f9e00fa7f87737702b122b36b17dd5/marketplace/plugins_market/validation/types/agent_mcp.py), [WorkSwarm Connector loader](https://github.com/openJiuwen-ai/jiuwenswarm/blob/6ce732dfc5602b206b5dc237281e7acb7e8859ba/jiuwenswarm/common/mcp_package_manifest.py).
