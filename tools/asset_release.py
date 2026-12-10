@@ -355,11 +355,19 @@ def published_records(root: Path) -> dict:
             require(sibling_zip.parent.parent == base and (sibling_zip.parent / "artifact.json").is_file(),
                     f"{sibling_zip}: unregistered delivery")
             require(len(list(sibling_zip.parent.glob("*.zip"))) == 1, f"{sibling_zip}: duplicate delivery")
-        for sibling in base.glob("*/artifact.json"):
-            if sibling.parent != path.parent:
-                pending = read_json(sibling)
-                require(pending.get("pending_publication_for") == public_id,
-                        f"{sibling}: superseded delivery or missing pending-publication declaration")
+        for edition in base.iterdir():
+            if edition == path.parent:
+                continue
+            receipt = edition / "artifact.json"
+            require(edition.is_dir() and not edition.is_symlink() and receipt.is_file(),
+                    f"{edition}: remove files left from a retired release")
+            pending = read_json(receipt)
+            require(pending.get("pending_publication_for") == public_id and "hub_icon_sha256" not in pending,
+                    f"{receipt}: superseded delivery or missing pending-publication declaration")
+            pending_zip = relative_file(edition, pending.get("zip"))
+            require(pending_zip.parent == edition and pending_zip.suffix == ".zip"
+                    and pending.get("version") == edition.name,
+                    f"{receipt}: pending handoff must identify its own version and ZIP")
         with zipfile.ZipFile(path) as archive:
             entries = safe_zip_entries(archive)
             wrapper, = [f.filename for f in entries if f.filename.endswith("/plugin.yaml") and f.filename.count("/") == 1]

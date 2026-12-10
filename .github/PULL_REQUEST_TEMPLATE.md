@@ -73,6 +73,12 @@ Song Haoran personally handles Hub operations. His verified Hub submission scree
 
 Update Asset Ledger only when the corresponding asset/version actually appears in the official public Hub catalog, verified by real Hub ID, display name, public version and detail URL. PR merge, a submission receipt, an owner-only detail page or Submitted - Pending Review alone is insufficient. Retain the previously verified public version for unpublished upgrades. Remove confirmed erroneous non-catalog ledger rows without deleting their development/PR evidence. Catalog registration is independent from lead acceptance.
 
+**When reconciling a public release (all asset types)**
+
+- [ ] Verified the official asset ID and current version, including the downloadable payload and listing logo.
+- [ ] Reviewed the full change from the prior public edition. This PR replaces the previous ZIP and receipt, updates current documentation and tests, removes superseded materials, and fixes links in the public index. Earlier evidence is traceable to its original PR or commit.
+- [ ] After merge, update and verify the existing Asset Ledger archive link for this Hub ID, using the official-catalog registration rule for a first listing.
+
 ## If this plugin task is cancelled
 
 Delete its entire Development Tasks row and release the corresponding claim. After recording the actual reason and retired Task ID in candidate Notes/history, remove that ID from live task links. Intrinsic WorkSwarm/host incompatibility or license barriers -> Excluded / Unassigned; personal account/access/time constraints or developing later -> To Evaluate / Unassigned. Preserve other active claims and actual delivered assets. Do not leave a Cancelled task row or recreate it from stale snapshots; do not submit this delivery PR for cancelled work.

@@ -15,7 +15,7 @@ Shared Google Sheets tracker: [open and edit](https://docs.google.com/spreadshee
 - [App](apps/README.md)使用 HTML 入口，由 WorkSwarm 应用市场启动和停止。
 
 - `releases/<type>/<slug>/<version>/`：当前打包器支持的 Skill / SwarmSkill / Plugin 标准 ZIP、SHA-256 和载荷清单。连接器、独立专家、专家团、系统插件和 App 使用各自 `release/<version>/` 保存交付包和校验记录，详见公共打包规则。
-- 原生安装／测试 ZIP 及其专用清单不再入仓；需要时从正式发布包的载荷在本地生成，放在已忽略的 `.research/` 或资产 `test-packages/` 中。源码、功能测试、测试素材、报告和截图证据继续保留。已上架资产只保留当前市场版本的发布包，版本号、运行文件和市场 Logo 均按官方核实。曾测试的版本和截图仍可从原 PR 追溯。
+- 原生安装／测试 ZIP 及其专用清单不再入仓；需要时从正式发布包的载荷在本地生成，放在已忽略的 `.research/` 或资产 `test-packages/` 中。所有类型的资产按官方资产 ID 维护唯一的当前市场版。核实新版上架后，在同一 PR 替换安装包、校验记录、安装与开发文档、测试用例、样例和报告，同时移除旧版专属内容，并更新目录和下载链接。仍覆盖新版的回归测试和必要许可继续保留；旧版证据可从原 PR 或提交追溯。
 - `plugins/<slug>/tests/fixtures/`、`skills/<slug>/tests/fixtures/`：可编辑测试输入，位于运行载荷之外。
 - `docs/deliveries/<batch>/`：跨资产交付说明，链接到各资产目录；仓库根目录不放安装 ZIP 或插件测试素材。
 - `templates/`：开发脚手架，不能作为已有成品统计。
