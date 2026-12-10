@@ -2,6 +2,17 @@
 
 Read [AGENTS.md](../AGENTS.md) for the development and acceptance workflow and [Shared Packaging](../docs/PACKAGING.md) for the release record and CI. Choose App for a user-facing application that WorkSwarm launches and stops from its application market. Define the interaction and the useful result a user can reproduce in the installed app.
 
+## Development document
+
+Every new App delivery must include `apps/<slug>/DEVELOPMENT.md` in the same PR as its editable source. Update this document when changing an existing App so it describes the version being delivered. Keep it beside `asset.json`, outside the runtime payload and release ZIP. The Chinese README inside the App is for end users.
+
+Write for the maintainer who will make the next change. Use the App's actual file paths, commands and examples.
+
+- **How the App was developed.** Describe the user workflow and acceptance criteria, the implementation steps from the initial design to the tested result, and why consequential choices were made. Record problems encountered during development and how they were resolved.
+- **How it works.** Identify the entry point and the files responsible for the main workflow. Trace one representative interaction from user input to its visible result. Where applicable, explain the server or AI integration, permissions, stored data and dependencies on the WorkSwarm host.
+- **How to reproduce the delivery.** Give the prerequisites, commands and working directories for local setup, build, testing and packaging. Explain how to exercise the main workflow in WorkSwarm and what success looks like. Link to `TEST_REPORT.md` for the version-specific results and to `SOURCE_REVIEW.md` for source and licensing details.
+- **What to watch when maintaining it.** Identify the parts most likely to break when edited, which regression checks to repeat, and known limitations. For known failures, give the symptom, likely cause and fix. Document any compatibility or data migration steps when an upgrade needs them.
+
 ## Repository and upload ZIP
 
 Develop in `apps/<slug>/`. Keep the native web application in its same-name subdirectory. Commit the tested Hub ZIP and `artifact.json` in `apps/<slug>/release/<version>/`. New work includes the shared development and provenance records. Stage this layout before packing:
