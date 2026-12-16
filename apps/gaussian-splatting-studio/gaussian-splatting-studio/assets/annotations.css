@@ -1,0 +1,37 @@
+.scene-annotations { position: absolute; z-index: 2; inset: 0; overflow: hidden; pointer-events: none; }
+.scene-annotations[hidden], .scene-annotation[hidden], .scene-annotation-photo[hidden] { display: none; }
+.scene-annotation { --callout: #7cdaca; --callout-line: #7cdacaba; position: absolute; inset: 0; pointer-events: none; }
+.scene-annotation[data-method='sparse-structure'] { --callout: #bbabf0; --callout-line: #bbabf0a8; }
+.scene-annotation.is-selected { z-index: 1; --callout: #ffd29b; --callout-line: #ffd29bdf; }
+.scene-annotation:focus-within { z-index: 2; }
+.scene-annotation-line, .scene-annotation-pin, .scene-annotation-label { position: absolute; inset: 0 auto auto 0; }
+.scene-annotation-line { height: 1px; transform-origin: left center; background: var(--callout-line); }
+.scene-annotation-pin::before, .scene-annotation-pin::after { content: ''; position: absolute; border-radius: 50%; }
+.scene-annotation-pin::before {
+  inset: -3px auto auto -3px; width: 6px; height: 6px; background: var(--callout); box-shadow: 0 0 0 2px #11141dc9;
+}
+.scene-annotation-pin::after {
+  left: 0; top: 0; translate: -50% -50%; width: var(--feature-diameter, 9px); aspect-ratio: 1;
+  border: 1px solid var(--callout-line); transition: opacity .16s; opacity: .62;
+}
+.scene-annotation.is-selected .scene-annotation-pin::after { opacity: 1; }
+.scene-annotation:focus-within .scene-annotation-pin::after { opacity: 1; box-shadow: 0 0 5px var(--callout-line); }
+.scene-annotation-label {
+  min-width: 0; height: 32px; padding: 0 3px; display: flex; align-items: center; gap: 2px; overflow: hidden;
+  border: 1px solid var(--callout-line); border-inline-start-width: 2px; border-radius: 5px;
+  background: #172028f2; box-shadow: 0 3px 16px #0a1019a6; transition: background-color .16s, box-shadow .16s;
+}
+.scene-annotation-label:hover, .scene-annotation:focus-within .scene-annotation-label { background: #23323c; }
+.scene-annotation.is-selected .scene-annotation-label { box-shadow: 0 0 15px #ffbf7644, 0 3px 16px #0a1019a6; }
+.scene-annotation-label button {
+  pointer-events: auto; min-width: 0; min-height: 27px; padding: 0 4px; border: 0; border-radius: 3px;
+  background: transparent; color: #edf2f6; text-align: start; font-size: 11px; line-height: 1.1;
+}
+.scene-annotation-label button:hover { background: #43565c73; }
+.scene-annotation-label button:focus-visible { outline: 1px solid var(--callout); outline-offset: -1px; }
+.scene-annotation-label .scene-annotation-pick { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.scene-annotation-label .scene-annotation-photo { flex: 0 0 auto; color: var(--callout); font-size: 10px; }
+.quiet-motion .scene-annotation-label, .quiet-motion .scene-annotation-pin::after { transition: none; }
+@media (prefers-reduced-motion: reduce) {
+  .scene-annotation-label, .scene-annotation-pin::after { transition: none; }
+}
