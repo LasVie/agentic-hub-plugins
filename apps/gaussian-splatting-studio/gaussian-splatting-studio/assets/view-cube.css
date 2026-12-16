@@ -1,0 +1,66 @@
+.studio-view-cube {
+  position: relative;
+  isolation: isolate;
+  box-sizing: border-box;
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 23%, #30394b 0%, #151c2b 65%, #111521 100%);
+  box-shadow: inset 0 0 0 1px #dbe7ff25, 0 5px 20px #05060c66;
+  color: #e7eeff;
+}
+
+.studio-view-cube-axes {
+  position: absolute;
+  inset: 0;
+  width: 112px;
+  height: 112px;
+  pointer-events: none;
+}
+
+button.studio-view-cube-button {
+  --axis-color: #bcd2ff;
+  position: absolute;
+  display: grid;
+  place-items: center;
+  box-sizing: border-box;
+  width: 24px;
+  min-width: 24px;
+  height: 24px;
+  min-height: 24px;
+  margin: 0;
+  padding: 0;
+  transform: translate(-50%, -50%);
+  border: 1px solid color-mix(in srgb, var(--axis-color) 60%, #28313e);
+  border-radius: 50%;
+  background: #202939;
+  color: var(--axis-color);
+  font: 700 10px/1 ui-monospace, SFMono-Regular, monospace;
+  white-space: nowrap;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+button.studio-view-cube-button[data-axis="x"] { --axis-color: #ff9199; }
+button.studio-view-cube-button[data-axis="y"] { --axis-color: #90e0b1; }
+button.studio-view-cube-button[data-axis="z"] { --axis-color: #87b3ff; }
+
+button.studio-view-cube-button.is-behind {
+  background: #171d2b;
+  border-style: dashed;
+}
+
+button.studio-view-cube-button[aria-pressed="true"],
+button.studio-view-cube-button:hover {
+  z-index: 1;
+  border-color: var(--axis-color);
+  background: var(--axis-color);
+  color: #0e1726;
+  box-shadow: 0 1px 8px #05112266;
+}
+
+button.studio-view-cube-button:focus-visible {
+  z-index: 2;
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}

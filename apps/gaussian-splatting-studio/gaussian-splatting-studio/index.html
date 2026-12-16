@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="application-name" content="AI 高斯重建工作室">
+  <meta name="application-version" content="1.0.0">
+  <meta name="description" content="由多角度照片在本机重建真实的三维高斯场景，逐步查看优化快照。WorkSwarm 助手根据实际配准测量给出补拍建议，项目在本机保存并可导出 PLY。">
+  <meta name="theme-color" content="#101118">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" type="image/png" href="./assets/app-icon.png">
+  <link rel="stylesheet" href="./assets/studio.css">
+  <link rel="stylesheet" href="./assets/view-cube.css">
+  <link rel="stylesheet" href="./assets/exploration.css">
+  <link rel="stylesheet" href="./assets/workbench.css">
+  <link rel="stylesheet" href="./assets/annotations.css">
+  <link rel="stylesheet" href="./assets/exploration-studio.css">
+  <link rel="stylesheet" href="./assets/viewport-inspector.css">
+  <link rel="stylesheet" href="./assets/intro-cinematic.css">
+  <link rel="stylesheet" href="./assets/living-workspace.css">
+  <link rel="stylesheet" href="./assets/live-instruments.css">
+  <script type="module" src="./assets/studio.mjs"></script>
+  <title>AI 高斯重建工作室</title>
+</head>
+<body>
+  <a href="#stage" class="skip-link">跳到三维视口</a>
+  <header class="masthead">
+    <div class="app-title"><img src="./assets/app-icon.png" width="34" height="34" alt=""><strong>AI 高斯重建工作室</strong><span class="project-crumb" id="project-context">重建项目</span></div>
+    <div class="mast-actions">
+      <span class="status" id="system-status" role="status">正在连接本机工作区</span>
+      
+      <button type="button" class="primary" data-pick-photos>导入照片</button>
+      <input type="file" id="photos-input" accept="image/jpeg,image/png,.jpg,.jpeg,.png" multiple hidden>
+    </div>
+  </header>
+  <main class="workspace" id="workspace">
+    <nav class="activity" aria-label="工作区面板">
+      <div class="activity-head">
+        <button type="button" data-dock-button="photos" aria-controls="explorer" aria-pressed="true" title="来源照片"><span class="rail-icon photos-icon" aria-hidden="true"></span><span>照片</span></button>
+        <button type="button" data-dock-button="history" aria-controls="explorer" aria-pressed="false" title="运行版本"><span class="rail-icon history-icon" aria-hidden="true"></span><span>版本</span></button>
+        <button type="button" data-dock-button="quality" aria-controls="explorer" aria-pressed="false" title="照片质量"><span class="rail-icon quality-icon" aria-hidden="true"></span><span>质检</span></button>
+        <button type="button" data-dock-button="cameras" aria-controls="explorer" aria-pressed="false" title="已配准相机"><span class="rail-icon cameras-icon" aria-hidden="true"></span><span>相机</span></button>
+        <button type="button" data-dock-button="exports" aria-controls="explorer" aria-pressed="false" title="本机导出"><span class="rail-icon export-icon" aria-hidden="true"></span><span>导出</span></button>
+        <button type="button" data-dock-button="settings" aria-controls="explorer" aria-pressed="false" title="视口设置"><span class="rail-icon settings-icon" aria-hidden="true"></span><span>设置</span></button>
+      </div>
+      <button type="button" class="review-toggle" data-dock-button="knowledge" aria-controls="evidence" aria-pressed="true"><span class="rail-icon knowledge-icon" aria-hidden="true"></span>对象与导览</button>
+    </nav>
+    <aside class="explorer dock" id="explorer" aria-labelledby="explorer-title">
+      <div class="panel-head dock-head"><h2 id="explorer-title">项目资源</h2><button type="button" class="quiet dock-close" id="hide-explorer" aria-label="收起项目资源">×</button></div>
+      <section class="filmstrip dock-content" id="filmstrip" aria-labelledby="photos-heading">
+        <div class="panel-head explorer-section"><h3 id="photos-heading">来源照片</h3><span class="count" id="photo-count">0</span></div>
+        <div id="photo-strip" class="photos" role="list"></div>
+      </section>
+      <section class="revisions dock-content" id="revisions-panel" aria-labelledby="revision-heading" hidden>
+        <div class="panel-head explorer-section"><h3 id="revision-heading">运行版本</h3></div>
+        <div id="revisions"></div>
+      </section>
+      <section class="dock-content" id="quality-panel" hidden>
+        <p class="muted panel-intro" id="quality-note">导入照片并开始配准后，可逐张查看用于解算的图像和实测质量。</p>
+        <div class="photo-diagnostics" id="photo-quality-list"></div>
+      </section>
+      <section class="dock-content" id="camera-panel" hidden>
+        <p class="muted panel-intro" id="camera-note">相机成功配准后，可在这里选择视角并查看对应照片。</p>
+        <div class="photo-diagnostics" id="camera-list"></div>
+      </section>
+      <section class="dock-content" id="exports-panel" hidden>
+        <p class="muted panel-intro" id="exports-note">形成有效视口后，可以保存 PNG 和短片。已发布的高斯快照可导出 PLY。</p>
+        <div class="sidebar-actions">
+          <button type="button" class="quiet" id="panel-capture-png">保存视口 PNG</button>
+          <button type="button" class="quiet" id="panel-capture-clip">录制视口短片</button>
+          <button type="button" class="quiet" id="panel-export-ply" hidden>导出选定高斯 PLY</button>
+          <button type="button" class="quiet" id="panel-export-report" hidden>导出项目诊断</button>
+        </div>
+      </section>
+      <section class="dock-content" id="settings-panel" hidden>
+        <div class="panel-head explorer-section"><h3>导航方式</h3></div>
+        <div class="sidebar-actions nav-settings"><button type="button" class="quiet" data-nav-mode="orbit" aria-pressed="true">轨道旋转</button><button type="button" class="quiet" data-nav-mode="pan" aria-pressed="false">平移</button></div>
+        <label class="setting-row"><input id="motion-toggle" type="checkbox"> 减少视口动效</label>
+        <p class="muted panel-intro">减少动效会保留最新的真实记录，系统减弱动效设置始终生效。</p>
+      </section>
+    </aside>
+    <div class="splitter splitter-left" id="resize-explorer" role="separator" tabindex="0" aria-label="项目资源面板宽度" aria-orientation="vertical" aria-controls="explorer" aria-valuemin="150" aria-valuemax="340" aria-valuenow="224"></div>
+    <section class="stage" id="stage" aria-label="三维视口" tabindex="-1">
+      <div class="stage-head">
+        <div class="view-switch" role="group" aria-label="显示模式">
+          <button type="button" data-view="result" aria-pressed="true">场景</button>
+          <button type="button" data-view="alignment" aria-pressed="false" disabled>稀疏点云</button>
+          <button type="button" data-view="gaussian" aria-pressed="false" disabled>高斯点位</button>
+          <button type="button" data-view="coverage" aria-pressed="false" disabled>相机覆盖</button>
+        </div>
+        <div class="stage-tools">
+          <button type="button" class="quiet toggler" id="toggle-annotations" aria-pressed="true" hidden>三维标注</button>
+          <button type="button" class="quiet toggler" id="open-viewport-inspector" aria-controls="viewport-detail-inspector" aria-expanded="false" hidden>细节导览</button>
+          <button type="button" class="quiet toggler" id="toggle-clean-scene" aria-pressed="false" hidden>纯净视图</button>
+          <div class="stage-nav" role="group" aria-label="视口导航模式" id="stage-nav" hidden><button class="quiet" type="button" data-nav-mode="orbit" aria-pressed="true">旋转</button><button class="quiet" type="button" data-nav-mode="pan" aria-pressed="false">平移</button></div>
+          <label class="overlay-switch" id="overlay-switch" hidden><input type="checkbox" id="camera-overlay">相机叠加</label>
+          <select id="scene-view" aria-label="标准视角" hidden><option value="">自由视角</option><option value="front">正面</option><option value="back">背面</option><option value="left">左侧</option><option value="right">右侧</option><option value="top">顶面</option><option value="bottom">底面</option></select>
+          <div class="capture-tools" id="capture-tools" aria-label="视口留存" hidden>
+            <button type="button" class="quiet" id="capture-png" title="保存当前视口画面" aria-label="保存当前视口 PNG"><span class="capture-icon still-icon" aria-hidden="true"></span></button>
+            <button type="button" class="quiet" id="capture-clip" title="录制视口短片" aria-label="录制视口短片" aria-pressed="false"><span class="capture-icon clip-icon" aria-hidden="true"></span></button>
+          </div>
+          <button type="button" class="quiet toggler" id="intro-launch" title="重播开场动画" hidden>开场</button>
+          <button type="button" class="quiet toggler" id="toggle-presentation" aria-pressed="false">全景视图</button>
+        </div>
+      </div>
+      <div id="view-cube" class="view-cube-host" hidden></div>
+      <div class="viewpoint-hud" id="viewpoint-hud" hidden aria-label="当前视角实测">
+        <i aria-hidden="true"></i><div><span>方位</span><strong data-angle="azimuth">—</strong></div><div><span>仰角</span><strong data-angle="elevation">—</strong></div>
+        <button class="quiet" type="button" id="show-viewpoint" data-view-support>当前无法测量</button>
+      </div>
+      <section id="pose-callout" class="pose-callout" aria-label="当前模型朝向" hidden>
+        <span id="pose-callout-status"></span><button type="button" class="quiet" id="show-pose">检查朝向</button>
+      </section>
+      <div class="stage-atmosphere" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <div class="render-measure" id="render-measure" hidden><span id="render-fps"></span></div>
+      <canvas class="viewport" id="splat-canvas" aria-label="高斯场景。可用拖动或方向键旋转视口。" tabindex="0" hidden></canvas>
+      <canvas class="viewport" id="point-canvas" aria-label="实测相机与稀疏点云。可用拖动或方向键旋转视口。" tabindex="0" hidden></canvas>
+      <div class="stage-notice" id="stage-notice" role="status" hidden></div>
+      <div class="capture-status" id="capture-status" hidden><span class="live-dot" aria-hidden="true"></span><span id="capture-status-text"></span></div>
+      <span class="recording-status" id="recording-status" role="status" hidden>正在录制视口</span>
+      <section class="welcome" id="welcome" aria-label="照片导入">
+        <canvas class="optics" id="welcome-art" aria-hidden="true" width="500" height="500"></canvas>
+        <div class="welcome-copy">
+          <p class="intro-demo-label">流程演示 · 原创螺旋铸件</p>
+          <h1>从照片到<br><em>立体实景</em></h1>
+          <p>用多角度照片求解相机位置，在本机把实物或空间重建为可交互的高斯场景。</p>
+          <button type="button" class="primary launch" data-pick-photos>选择照片 <span aria-hidden="true">↗</span></button>
+          <span class="import-hint">也可将重叠拍摄的 JPG、PNG 拖入视口。</span>
+        </div>
+      </section>
+      <div class="viewport-inspector-spotlight" id="viewport-inspector-spotlight" aria-hidden="true" hidden><i></i></div>
+      <section class="viewport-inspector" id="viewport-detail-inspector" aria-labelledby="viewport-inspector-title" hidden>
+        <header class="viewport-inspector-header">
+          <div><p id="viewport-inspector-kind"></p><h2 id="viewport-inspector-title" tabindex="-1">场景细节</h2></div>
+          <button type="button" id="viewport-inspector-close" class="quiet" aria-label="关闭细节导览" title="关闭细节导览">×</button>
+        </header>
+        <div class="viewport-inspector-body">
+          <figure class="viewport-inspector-reference" id="viewport-inspector-reference">
+            <img id="viewport-inspector-photo" alt="" hidden>
+            <figcaption id="viewport-inspector-photo-name"></figcaption>
+          </figure>
+          <div class="viewport-inspector-readout">
+            <p id="viewport-inspector-proof"></p>
+            <div class="viewport-inspector-stats" aria-label="来源证据实测">
+              <div><span>来源照片</span><strong id="viewport-inspector-sources">—</strong></div>
+              <div><span>方向夹角</span><strong id="viewport-inspector-bearing">—</strong></div>
+            </div>
+            <div class="viewport-inspector-commands">
+              <button type="button" id="viewport-inspector-match" class="quiet">匹配拍摄方向</button>
+              <button type="button" id="viewport-inspector-original" class="quiet">查看原图</button>
+            </div>
+          </div>
+        </div>
+        <div class="viewport-inspector-film" id="viewport-inspector-film" role="group" aria-label="支持该细节的来源照片"></div>
+        <p class="viewport-inspector-context" id="viewport-inspector-context" aria-live="polite" hidden></p>
+        <details class="viewport-inspector-measure" id="viewport-inspector-measure" hidden>
+          <summary>局部高斯测量</summary>
+          <div class="viewport-inspector-measure-actions">
+            <label>对照检查点<select id="viewport-inspector-comparison"></select></label>
+            <button type="button" id="viewport-inspector-measure-run" class="quiet">测量所选区域</button>
+          </div>
+          <dl id="viewport-inspector-measure-result" aria-label="同一区域的实测统计"></dl>
+          <div class="viewport-inspector-radial" id="viewport-inspector-radial" hidden><span>中心距锚点分布</span><div role="img"></div></div>
+          <div class="viewport-inspector-isolation" id="viewport-inspector-isolation" hidden>
+            <button type="button" id="viewport-inspector-isolate" class="quiet" aria-pressed="false">仅显示测量区域</button>
+            <span id="viewport-inspector-isolate-status" role="status"></span>
+          </div>
+          <p id="viewport-inspector-measure-status" role="status"></p>
+        </details>
+        <nav class="viewport-inspector-tour" aria-label="按已验证细节导览">
+          <button type="button" id="viewport-inspector-previous" class="quiet">‹ 上一处</button>
+          <span id="viewport-inspector-progress" aria-live="polite"></span>
+          <button type="button" id="viewport-inspector-next" class="quiet">下一处 ›</button>
+        </nav>
+      </section>
+      <div class="scene-rail scene-rail-left" id="scene-rail-left" hidden>
+        <section class="scene-module nearby-sources" id="nearby-sources" aria-labelledby="scene-photos-title" hidden>
+          <div class="scene-module-head"><h3 id="scene-photos-title">邻近拍摄证据</h3><span id="scene-photos-count"></span></div>
+          <div id="nearby-photo-list"></div>
+          <p id="scene-photos-caption"></p>
+        </section>
+      </div>
+      <div class="scene-rail scene-rail-right" id="scene-rail-right" hidden>
+        <section class="scene-module viewpoint-diagram" id="viewpoint-diagram" hidden aria-labelledby="scene-view-title">
+          <div class="scene-module-head"><h3 id="scene-view-title">拍摄方向分布</h3><output id="scene-sector-count"></output></div>
+          <div class="scene-coverage-body">
+            <div class="viewpoint-dial" aria-hidden="true"><div class="viewpoint-markers"></div><i class="viewpoint-bearing"></i></div>
+            <p data-coverage-phrase></p>
+          </div>
+          <div id="viewpoint-sources" class="object-sources viewpoint-sources" aria-label="前往相邻相机的视角"></div>
+        </section>
+        <section class="scene-module scene-reading" id="scene-reading" aria-labelledby="scene-reading-title" hidden>
+          <div class="scene-module-head"><h3 id="scene-reading-title">探索线索</h3><span id="scene-reading-status"></span></div>
+          <strong id="scene-reading-feature"></strong>
+          <p id="scene-reading-text"></p>
+          <div class="scene-reading-actions" id="scene-reading-actions"></div>
+        </section>
+      </div>
+      <div class="scene-analysis-lead" id="scene-analysis-lead" aria-hidden="true" hidden></div>
+      <div class="stage-foot">
+        <div class="viewport-caption">
+          <span id="viewport-caption">等待照片</span><button type="button" class="quiet" id="replay-intro">重播开场</button>
+          <div class="viewport-legend" id="viewport-legend" aria-label="相机覆盖图例" hidden>
+            <span class="legend-good">已配准相机</span><span class="legend-gap">缺少方向</span><span class="legend-selected">当前选中</span>
+          </div>
+        </div>
+        <div class="viewport-actions" id="viewport-actions" hidden>
+          <button type="button" class="quiet" id="reset-view">回到正面</button>
+          <button type="button" class="quiet" id="save-front" title="把当前视角设为作品正面，并保存画面竖直方向">设为正面</button>
+          <button type="button" class="quiet" id="clear-orientation" title="恢复由来源相机推算的方向" hidden>自动方向</button>
+          <button type="button" class="quiet horizon" id="roll-left" title="逆时针校正画面倾斜" aria-label="逆时针转动画面">↶</button>
+          <button type="button" class="quiet horizon" id="roll-right" title="顺时针校正画面倾斜" aria-label="顺时针转动画面">↷</button>
+          <span id="viewport-navigation-hint">拖动旋转 · Shift + 拖动平移 · 滚动缩放 · F 聚焦</span>
+        </div>
+      </div>
+    </section>
+    <div class="splitter splitter-right" id="resize-evidence" role="separator" tabindex="0" aria-label="对象分析面板宽度" aria-orientation="vertical" aria-controls="evidence" aria-valuemin="300" aria-valuemax="470" aria-valuenow="360"></div>
+        <aside class="evidence dock" id="evidence" aria-labelledby="inspector-title">
+      <div class="panel-head dock-head"><h2 id="inspector-title">对象与导览</h2><button type="button" class="quiet dock-close" id="hide-evidence" aria-label="收起对象分析">×</button></div>
+      <div class="knowledge-panel" id="knowledge-panel">
+        <div class="knowledge-flow">
+          <div class="object-overview">
+            <section class="object-profile" aria-label="本机对象识别">
+              <span class="local-label">本机视觉</span>
+              <strong id="object-name">等待来源照片</strong><p id="object-status" role="status"></p>
+              <p id="object-summary" class="profile-summary" hidden></p>
+              <div id="object-features" class="object-features"></div>
+              <details id="object-source-details"><summary>识别证据</summary><div id="object-sources" class="object-sources"></div></details>
+            </section>
+          </div>
+          <details class="pose-panel" id="pose-panel" hidden>
+            <summary><span>作品朝向</span><span id="pose-badge" class="local-label"></span></summary>
+            <p id="pose-detail" class="muted"></p><div class="pose-candidates" id="pose-candidates"></div>
+            <button class="quiet" type="button" id="pose-confirm" hidden>确认并保存正面</button>
+          </details>
+          <section class="feature-inspector" id="feature-inspector" aria-label="已核对的三维标注">
+            <div class="panel-head"><h3>作品标注</h3><button type="button" class="quiet" id="clear-feature" hidden>清除选择</button></div>
+            <p class="muted" id="feature-status">配准后可检查带照片证据的三维位置。</p>
+            <div id="feature-list" class="feature-list" aria-label="可选的三维标注"></div>
+            <div id="feature-evidence" class="feature-evidence" hidden></div>
+          </section>
+        </div>
+        <section class="knowledge-activity conversation" id="knowledge-activity" aria-labelledby="conversation-heading">
+          <div class="conversation-header">
+            <div class="panel-head assistant-heading"><h3 id="conversation-heading">实时导览</h3><span id="conversation-count"></span><span class="local-label"><i class="guide-signal" aria-hidden="true"></i>Harnessless</span></div>
+            <div class="guide-status-line"><p class="knowledge-state" id="knowledge-state" role="status">等待证据</p><span id="guide-latency" class="guide-latency" hidden></span></div>
+          </div>
+          <div id="conversation-scroll" class="conversation-scroll" aria-label="时间顺序的解说与对话" tabindex="0">
+            <button id="conversation-earlier" class="quiet" type="button" hidden>载入更早的消息</button>
+            <p id="conversation-empty" class="muted">取得可核对的照片或重建记录后开始解说。</p>
+            <div id="knowledge-live" role="log" aria-live="polite" aria-relevant="additions"></div>
+          </div>
+          <button id="conversation-resume" class="quiet conversation-resume" type="button" hidden>返回最新 ↓</button>
+        </section>
+        <form id="knowledge-form" class="knowledge-form">
+          <label for="object-question" id="object-question-label">关于这件作品</label>
+          <textarea id="object-question" rows="1" maxlength="240" placeholder="例如：有哪些细节值得观察？" required></textarea>
+          <button type="submit" class="primary" id="object-ask" disabled>询问助手</button>
+        </form>
+      </div>
+    </aside>
+    <nav class="review-strip live-instruments" id="live-instruments" aria-label="实时重建、设备与助手">
+      <button type="button" class="review-item instrument" data-analysis="diagnostics" aria-controls="analysis-drawer" aria-expanded="false" aria-labelledby="instrument-reconstruction-title quick-diagnostics">
+        <span class="instrument-head"><span class="rail-icon diagnostic-icon" aria-hidden="true"></span><span id="instrument-reconstruction-title">重建与配准</span><span class="instrument-arrow" aria-hidden="true"></span></span>
+        <strong class="instrument-state" id="quick-diagnostics">等待照片</strong>
+        <span class="instrument-values">
+          <span><span data-instrument="geometry-main-label">已配准相机</span><b data-instrument="geometry-main">—</b></span>
+          <span><span data-instrument="geometry-detail-label">重投影误差</span><b data-instrument="geometry-detail">—</b></span>
+          <span><span data-instrument="geometry-rate-label">稀疏点</span><b data-instrument="geometry-rate">—</b></span>
+        </span>
+        <span class="instrument-trace"><span data-instrument="geometry-trace">配准相机历史 · 等待采样</span><canvas data-trace="geometry" width="160" height="22" role="img" aria-label="等待配准相机采样"></canvas></span>
+      </button>
+      <button type="button" class="review-item instrument" data-analysis="telemetry" aria-controls="analysis-drawer" aria-expanded="false" aria-labelledby="instrument-device-title quick-telemetry">
+        <span class="instrument-head"><span class="rail-icon monitor-icon" aria-hidden="true"></span><span id="instrument-device-title">设备与渲染</span><span class="instrument-arrow" aria-hidden="true"></span></span>
+        <strong class="instrument-state" id="quick-telemetry">等待设备采样</strong>
+        <span class="instrument-values">
+          <span><span>CPU</span><b data-instrument="cpu">—</b></span>
+          <span><span>统一内存</span><b data-instrument="memory">—</b></span>
+          <span><span>帧率</span><b data-instrument="fps">—</b></span>
+          <span><span>GPU</span><b data-instrument="gpu">不可采样</b></span>
+        </span>
+        <span class="device-traces">
+          <span class="instrument-trace"><span>CPU</span><canvas data-trace="cpu" width="80" height="22" role="img" aria-label="等待系统 CPU 采样"></canvas></span>
+          <span class="instrument-trace"><span>内存</span><canvas data-trace="memory" width="80" height="22" role="img" aria-label="等待统一内存采样"></canvas></span>
+          <span class="instrument-trace"><span data-instrument="frame-trace">帧间隔 · 等待采样</span><canvas data-trace="frames" width="80" height="22" role="img" aria-label="等待 WebGL 帧间隔采样"></canvas></span>
+        </span>
+      </button>
+      <button type="button" class="review-item instrument" data-analysis="assistant" aria-controls="analysis-drawer" aria-expanded="false" aria-labelledby="instrument-role-title quick-assistant">
+        <span class="instrument-head"><span class="rail-icon assistant-icon" aria-hidden="true"></span><span id="instrument-role-title">本机助手</span><span class="instrument-arrow" aria-hidden="true"></span></span>
+        <strong class="instrument-state" id="quick-assistant">等待本机角色</strong>
+        <span class="instrument-values">
+          <span><span>上次请求</span><b data-instrument="last-request">—</b></span>
+          <span><span>角色耗时</span><b data-instrument="last-role">—</b></span>
+          <span><span>近况中位</span><b data-instrument="median-role">—</b></span>
+        </span>
+        <span class="instrument-trace"><span data-instrument="role-trace">本次会话 · 尚无耗时记录</span><canvas data-trace="role" width="160" height="22" role="img" aria-label="等待本机角色成功请求耗时"></canvas></span>
+      </button>
+    </nav>
+    <section class="analysis-drawer" id="analysis-drawer" aria-labelledby="analysis-title" hidden>
+      <div class="panel-head dock-head"><h2 id="analysis-title">配准与诊断</h2><button class="quiet dock-close" type="button" id="close-analysis" aria-label="收起详细分析">×</button></div>
+      <div class="dock-content" id="diagnostics-panel" hidden>
+        <p class="muted panel-intro" id="evidence-intro">对齐后可检查已配准的相机、稀疏点云和缺少观测的方向。</p>
+        <dl class="measured" id="measured" hidden></dl>
+        <section class="coverage-panel" id="coverage-panel" hidden>
+          <h3>拍摄方向</h3><div class="coverage-bars" id="coverage-bars"></div><p class="muted" id="coverage-summary"></p>
+        </section>
+        <section class="recapture-comparison" id="recapture-comparison" hidden><h3>补拍后重新配准</h3><p id="comparison-text"></p><button type="button" class="quiet" id="comparison-baseline">查看补拍前的版本</button></section>
+        <section class="findings" id="findings" hidden><h3>补拍线索</h3><ul class="finding-list" id="finding-list"></ul></section>
+      </div>
+      <div class="dock-content" id="telemetry-panel" hidden>
+        <section class="live-measures" aria-label="优化运行指标">
+          <div><span>当前 / 目标步数</span><strong id="live-step-count">—</strong></div>
+          <div><span>实测高斯数量</span><strong id="live-splat-count">—</strong></div>
+          <div><span>估计剩余</span><strong id="live-eta">—</strong></div>
+        </section>
+        <progress id="native-progress" max="1" value="0" aria-label="真实训练步数进度" hidden></progress>
+        <section class="telemetry-series" id="runtime-series" hidden>
+          <h3>优化历史</h3><p class="muted" id="chart-sample-range"></p>
+          <figure id="step-history"><figcaption>优化步数</figcaption><canvas id="step-chart" role="img" aria-label="优化步数实测曲线"></canvas></figure>
+          <figure><figcaption>高斯数量</figcaption><canvas id="splat-chart" role="img" aria-label="高斯数量实测曲线"></canvas></figure>
+        </section>
+        <section class="runtime-panel"><h3>求解进程</h3><dl class="measured" id="runtime-stage-measures"></dl></section>
+        <section class="runtime-panel"><h3>设备测量</h3><dl class="measured" id="runtime-measures"></dl></section>
+      </div>
+      <div class="dock-content" id="assistant-panel" hidden>
+        <section class="ai-feed" aria-label="本机角色动态复核">
+          <div class="panel-head assistant-heading"><h3>过程复核</h3><span class="local-label">Harnessless</span></div>
+          <label class="setting-row"><input type="checkbox" id="ai-feed-switch" checked> 运行中按实测更新</label>
+          <label class="setting-row guide-interval" for="ai-interval">自动解说间隔 <select id="ai-interval"><option value="10">10 秒</option><option value="12">12 秒</option><option value="15">15 秒</option><option value="20">20 秒</option><option value="30">30 秒</option><option value="60">60 秒</option></select></label>
+          <p class="muted">有新证据或视点变化时按此节奏尝试更新。你提出的问题优先处理。</p>
+          <p id="ai-feed-status" class="ai-feed-status" role="status">等待实测证据</p><p class="muted" id="ai-feed-message"></p>
+          <details class="process-history"><summary>本轮过程测量与链接</summary><div id="ai-feed-entries" class="ai-feed-entries"></div></details>
+        </section>
+        <section class="advisor" id="advisor">
+          <div class="panel-head assistant-heading"><h3>补拍建议</h3></div>
+          <p class="muted" id="advisor-note">取得配准测量后，助手会根据本轮作品的覆盖与照片诊断提供建议。</p>
+          <button type="button" class="quiet" id="request-advice" hidden>请助手检查当前证据</button>
+          <div id="advice-result" role="status" hidden></div>
+        </section>
+      </div>
+    </section>
+    <div class="evidence-connection" id="evidence-connection" aria-hidden="true" hidden></div>
+    <section class="transport" aria-label="重建时间轴">
+      <div class="transport-main">
+        <div class="run-meta"><strong id="run-title">导入照片开始</strong><span id="run-message" role="status"></span></div>
+        <div class="run-live-summary" id="run-live-summary" hidden>
+          <span id="run-live-step"></span><span id="run-live-throughput"></span><span id="run-live-remaining"></span>
+        </div>
+        <div class="transport-controls">
+          <div class="quality-control" id="steps-label">
+            <label for="quality-preset">优化步数</label>
+            <select id="quality-preset"><option value="2500">2,500 · 快速预览</option><option value="7000">7,000 · 标准</option><option value="15000">15,000 · 精细</option><option value="30000">30,000 · 深度优化</option><option value="custom">自定</option></select>
+            <input id="steps" type="number" min="100" max="30000" step="1" inputmode="numeric" value="2500" aria-label="自定优化步数" hidden>
+          </div>
+          <button type="button" class="primary" id="align" disabled>开始对齐</button>
+          <button type="button" class="primary" id="train" hidden>开始优化</button>
+          <button type="button" class="quiet" id="retrain" hidden>沿用配准重新训练</button>
+          <button type="button" class="quiet" id="cancel" hidden>取消</button>
+          <a class="quiet button" id="export" hidden download>导出 PLY</a>
+          <a class="quiet button" id="export-project" hidden download>导出诊断</a>
+        </div>
+      </div>
+      <div class="quality-error" id="quality-error" role="alert" hidden></div>
+      <div class="process-line" id="process-line" aria-label="重建阶段">
+        <span data-phase="photos">照片</span><span data-phase="aligning">照片对齐</span><span data-phase="checkpoint">覆盖检查</span><span data-phase="training">高斯优化</span><span data-phase="complete">成果</span>
+      </div>
+      <div class="timeline" id="snapshots" hidden>
+        <div class="timeline-head"><span id="snapshot-label">重建记录</span><span class="timeline-position" id="timeline-position"></span><span class="timeline-time" id="timeline-time"></span></div>
+        <div class="timeline-controls">
+          <button type="button" class="quiet timeline-play" id="timeline-play" aria-label="播放重建记录">▶</button>
+          <button type="button" class="quiet" id="timeline-align-play" hidden>对齐回放</button>
+          <div class="timeline-track"><input type="range" id="timeline-scrub" aria-label="切换重建快照" min="0" max="0" step="1" value="0"><div class="timeline-ticks" id="timeline-ticks" aria-hidden="true"></div></div>
+          <button type="button" class="quiet" id="snapshot-live" aria-pressed="true">跟随最新</button>
+        </div>
+        <div class="snapshot-tabs" id="snapshot-tabs" role="group" aria-labelledby="snapshot-label"></div>
+      </div>
+    </section>
+  </main>
+  <dialog class="cinematic-opening" id="cinematic-opening" aria-labelledby="cinematic-title" aria-describedby="cinematic-description">
+    <canvas id="intro-art" aria-hidden="true"></canvas>
+    <div class="cinematic-top">
+      <span class="cinematic-brand"><img src="./assets/app-icon.png" width="32" height="32" alt="">AI 高斯重建工作室</span>
+      <button type="button" class="quiet" id="skip-opening" autofocus><span>跳过开场</span><kbd aria-hidden="true">Esc</kbd></button>
+    </div>
+    <div class="cinematic-copy">
+      <p class="cinematic-label">重建与导览 · 流程演示</p>
+      <h2 id="cinematic-title">从照片到<em>立体实景</em></h2>
+      <p id="cinematic-description">照片配准 · 高斯重建 · 本机助手导览</p>
+    </div>
+  </dialog>
+  <dialog id="photo-dialog" aria-labelledby="photo-title"><header class="panel-head"><h2 id="photo-title">来源照片</h2><form method="dialog"><button type="submit" class="quiet">关闭</button></form></header><img id="photo-preview" alt=""><p class="muted" id="photo-info"></p><div class="dialog-actions"><button type="button" class="quiet" id="focus-photo" hidden>查看相机位置</button><button type="button" class="quiet" id="remove-photo">从本轮照片移除</button></div></dialog>
+  <dialog id="risk-dialog" aria-labelledby="risk-title"><header class="panel-head"><h2 id="risk-title">继续优化当前照片？</h2></header><p class="muted" id="risk-message">当前采集诊断显示部分方向或照片缺少可用观测。可补充照片重新对齐，或使用现有证据继续。</p><form method="dialog" class="dialog-actions"><button value="close" class="quiet">返回检查</button><button value="continue" class="primary">继续优化</button></form></dialog>
+  <p class="toast" id="toast" role="alert" hidden></p>
+</body>
+</html>

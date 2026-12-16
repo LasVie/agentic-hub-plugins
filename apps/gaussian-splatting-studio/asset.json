@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "type": "app",
+  "name": "gaussian-splatting-studio",
+  "display_name": "AI 高斯重建工作室",
+  "description": "由多角度照片在本机重建三维高斯场景。检查或校正对象正面，回放真实优化快照，并通过 WorkSwarm 助手查看视点证据、对象导览与补拍建议。支持本机项目和 PLY 导出。",
+  "version": "1.0.0",
+  "publisher": "Cai Zhenze",
+  "category": "多模态与媒体",
+  "tags": ["三维重建", "摄影测量", "高斯泼溅", "本机 AI"]
+}

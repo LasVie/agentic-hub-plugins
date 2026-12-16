@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "session_groups": [
+    {
+      "id": "reconstruction_review",
+      "mode": "agent",
+      "session_description": "依据本机照片识别和配准、训练及视点测量，解读对象、实时进度及需要复核的方向。每次检查使用独立的本地会话，取消或关闭后清理会话。",
+      "roles": [
+        {
+          "id": "coverage_reviewer",
+          "name": "重建诊断助手",
+          "description": "在实际证据支持的观察中选择适合的解读，介绍对象、回答证据范围内的问题、跟随探索视点，并在需要时建议补拍。"
+        }
+      ]
+    }
+  ]
+}

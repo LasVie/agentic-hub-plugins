@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "mode": "ported",
+  "permission_status": "verified",
+  "audit_file": "SOURCE_REVIEW.md",
+  "sources": [
+    {
+      "url": "https://github.com/playcanvas/engine",
+      "revision": "eac1b5db64e563c0d60cc756e2d1ab993d5d2769",
+      "version": "2.24.4",
+      "license_expression": "MIT",
+      "license_evidence": [
+        {
+          "path": "licenses/playcanvas/LICENSE",
+          "sha256": "42fa51ddd556be151a29f381fb97ee975825dcc454e805ea3ea9c079cca04d34"
+        }
+      ]
+    }
+  ],
+  "reused_paths": ["vendor/playcanvas/renderer-core.mjs"],
+  "external_runtime": [
+    {"name": "COLMAP / PyCOLMAP", "version": "4.2.1", "revision": "bd1fcf654d2dd8fefa1466999c190a246f83f4b9", "distribution": "official wheel installed separately"},
+    {"name": "Brush", "version": "0.3.0", "revision": "3edecbb2fe79d3e2c87eeab85b15e0b1dd10d486", "distribution": "official macOS arm64 executable installed separately"},
+    {"name": "Apple Vision", "distribution": "macOS system framework linked by original arm64 probe"},
+    {"name": "OpenCV Python Headless", "version": "4.13.0.92", "distribution": "optional official wheel installed separately"},
+    {"name": "YuNet", "version": "2023mar", "revision": "d4938dfc9d4ec5d098bfa33e98b3f3345a236586", "distribution": "optional MIT-licensed ONNX weights installed separately"},
+    {"name": "SmolVLM-256M-Instruct Q8_0", "revision": "b9e4379657e1450d04d02eec8e345667265b0a00", "distribution": "optional Apache-2.0 GGUF model and projector installed separately"},
+    {"name": "llama.cpp", "version": "b12977", "distribution": "optional official macOS arm64 command-line runner installed separately"}
+  ],
+  "local_evidence": {
+    "dataset": "Buddha Dataset 1.0",
+    "license_expression": "CC-BY-4.0",
+    "source": "https://doi.org/10.5281/zenodo.1203283",
+    "revision": "9067f679eb5a772c3e818b7a12dc35882c071858",
+    "contained_in_distribution": false
+  }
+}
