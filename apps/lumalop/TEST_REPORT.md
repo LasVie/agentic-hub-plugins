@@ -4,7 +4,9 @@ Cai Zhenze · Task `AH-20261211-lumalop` · App `lumalop` · Simplified Chinese 
 
 The [current ZIP](release/1.0.0/lumalop-1.0.0.zip) is 5,196,784 bytes. Its SHA-256 is `9e1a6a82f27b70b4cbcaba48398c73ecf7e2cd2312e2db889ff3eb5134ec4531`. The [receipt](release/1.0.0/artifact.json) records all 55 native files and their SHA-256 hashes.
 
-**Acceptance scope.** On 2026-12-16 Cai Zhenze confirmed manual testing of ZIP `4fb71f1fa8318d7517afe213e18b75c765f633df47f8b190c929104e54c012a4` and waived original screenshots for this submission. This exception covers screenshot evidence only. The confirmation for the earlier ZIP does not extend to changed contents. The task report records the acceptance decision for each hash. See the [manual checks](MANUAL_TESTING.md) and [WorkSwarm installation record](NATIVE_VERIFICATION.md). Private photographs, derivatives, projects, recordings and local identifiers stay outside delivery.
+**Manual testing.** On 2026-12-16 Cai Zhenze confirmed that the corrected v1.0.0 ZIP identified above passed manual testing in WorkSwarm with no remaining blockers. Two original WorkSwarm screenshots are suitable for review. They show the opening animation and the bundled flower example with reference controls, a proposed adjustment and the preview. See the [manual checks](MANUAL_TESTING.md) and [WorkSwarm installation record](NATIVE_VERIFICATION.md). Private photographs, derivatives, projects, recordings and local identifiers stay outside delivery.
+
+The earlier confirmation and screenshot waiver applied to ZIP `4fb71f1fa8318d7517afe213e18b75c765f633df47f8b190c929104e54c012a4`. The corrected ZIP has its own confirmation and original evidence.
 
 ## Current ZIP checks on 2026-12-16
 
