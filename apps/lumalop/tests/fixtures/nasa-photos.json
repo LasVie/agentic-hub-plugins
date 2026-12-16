@@ -1,0 +1,112 @@
+[
+  {
+    "file": "ride.jpg",
+    "credit": "NASA",
+    "work": "Sally Ride 1979.jpg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Sally_Ride_1979.jpg",
+    "sha256": "73e43b21df3ffb4bba48be319ddbf6c774e4cf568d409d30628a33c21ae2b5a0",
+    "width": 500,
+    "height": 643
+  },
+  {
+    "file": "ochoa.jpg",
+    "credit": "NASA",
+    "work": "Ellen Ochoa.jpg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Ellen_Ochoa.jpg",
+    "sha256": "e200ab85665c969b0095641fb179515485712b98aed474cb453be957bcda2be8",
+    "width": 500,
+    "height": 625
+  },
+  {
+    "file": "williams.jpg",
+    "credit": "NASA",
+    "work": "Sunita Williams.jpg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Sunita_Williams.jpg",
+    "sha256": "dc5e7cff1df428f45dffc95f08cda8e682f8e051e435c94cb5fdbb445eb95b14",
+    "width": 500,
+    "height": 625
+  },
+  {
+    "file": "chawla.jpg",
+    "credit": "NASA",
+    "work": "Kalpana Chawla, official portrait.jpg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Kalpana_Chawla,_official_portrait.jpg",
+    "sha256": "f4c83f209b9588c3300ac26f015c89ad2bbedb7f78f07d3924750b4b8e867f35",
+    "width": 500,
+    "height": 625
+  },
+  {
+    "file": "higginbotham.jpg",
+    "credit": "NASA",
+    "work": "Joan Higginbotham portrait.jpg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Joan_Higginbotham_portrait.jpg",
+    "sha256": "c82f076b8dc4fe35eb0448ab4abadc84ed4e205897b5e8e8db2b787903195ed4",
+    "width": 236,
+    "height": 322
+  },
+  {
+    "file": "mukai.jpg",
+    "credit": "NASA",
+    "work": "Chiaki Mukai.jpg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Chiaki_Mukai.jpg",
+    "sha256": "bb7e0f7a7cc75c8ac7cc8e53ad2f335bec607f04b5ff1200904bea664794ad0e",
+    "width": 500,
+    "height": 607
+  },
+  {
+    "file": "crew.jpg",
+    "credit": "NASA",
+    "work": "STS-65 in-flight crew portrait.jpg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:STS-65_in-flight_crew_portrait.jpg",
+    "sha256": "d8bf642aba81fb2ed84cc66ff3da8827dd9815a9e66ef62e352ebb882db46694",
+    "width": 500,
+    "height": 340
+  },
+  {
+    "file": "meir.jpg",
+    "credit": "NASA",
+    "work": "Jessica Meir official portrait in an EMU (B&W).jpg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Jessica_Meir_official_portrait_in_an_EMU_(B%26W).jpg",
+    "sha256": "410694d919a7772f43f321567cc3367e0819a17c929efcf8889253bbad3966f0",
+    "width": 487,
+    "height": 650
+  },
+  {
+    "file": "schirra.jpg",
+    "credit": "NASA",
+    "work": "Wally Schirra 1962 portrait.jpg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Wally_Schirra_1962_portrait.jpg",
+    "sha256": "f6cab0b15df20e04f6af014c673b26aff752c3186ab2ed861bb6caf2ff008b38",
+    "width": 500,
+    "height": 632
+  },
+  {
+    "file": "ride-crew.jpg",
+    "credit": "NASA",
+    "work": "STS-7 Astronauts - GPN-2002-000208.jpg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:STS-7_Astronauts_-_GPN-2002-000208.jpg",
+    "sha256": "c19966ea1f13a2b64632dba3bae263c1279c6ee2c4b39ed58152f28ec1c03933",
+    "width": 500,
+    "height": 363
+  },
+  {
+    "file": "jemison.jpg",
+    "credit": "NASA",
+    "work": "Mae Carol Jemison.jpg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Mae_Carol_Jemison.jpg",
+    "sha256": "e273b9c8e7853e886693f584b04bdd4fa8595f2120be1ed99509cfda82a2c929",
+    "width": 500,
+    "height": 625
+  }
+]

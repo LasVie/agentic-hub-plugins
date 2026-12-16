@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "session_groups": [{
+    "id": "portrait_studio",
+    "mode": "agent",
+    "session_description": "每次画面观察使用独立的临时会话，提交真实测量与可预览方案。刷新保留编辑器存档；结论产生、任务取消或应用停止时关闭本轮角色会话。",
+    "roles": [{"id": "portrait_companion", "name": "绒光修图搭档", "description": "结合当前亮度、参考图特征和你的偏好，在真实可编辑的方案中选择下一步。", "avatar": "assets/app-icon.png"}]
+  }]
+}

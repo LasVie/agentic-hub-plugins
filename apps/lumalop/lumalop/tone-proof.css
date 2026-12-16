@@ -1,0 +1,83 @@
+/* The metering contact sheet is a stable work surface below the scrolling thread. */
+#toneProof {
+  color:#f8efed; flex:0 0 auto; position:relative; isolation:isolate; overflow:hidden;
+  margin:4px 12px 3px; padding:8px 10px 7px; border:1px solid #bda7b2; border-radius:12px;
+  background:radial-gradient(ellipse at 78% -50%,#9e7588 0,transparent 62%),linear-gradient(115deg,#37303e,#534050 71%,#4e3848);
+  box-shadow:inset 0 1px #fffae52b,0 3px 9px #4f304417;
+}
+#toneProof[hidden],.tone-finder[hidden] {display:none!important;}
+#toneProof::before {
+  content:""; position:absolute; z-index:-1; pointer-events:none; inset:0 0 auto; height:1px;
+  background:linear-gradient(90deg,transparent,#deb2bf55,#ffdfad 50%,#e8a4cc88,transparent);
+  background-size:58% 100%; background-repeat:no-repeat; animation:tone-rail 8s ease-in-out infinite alternate;
+}
+@keyframes tone-rail {from{background-position:0 0}to{background-position:100% 0}}
+#toneProof[data-working]::before {animation-duration:.9s;height:2px;}
+.tone-header,.tone-footer,.tone-actions {display:flex;align-items:center;gap:6px;}
+.tone-header,.tone-footer {justify-content:space-between;}
+.tone-header strong {display:inline-flex;align-items:center;gap:7px;font-size:12px;letter-spacing:.055em;line-height:1.3;}
+.tone-scale,.tone-scope {color:#e9d9dc;font-size:9px;}
+.tone-scale {font-variant-numeric:tabular-nums;}
+.tone-lens {
+  display:inline-grid; place-items:center; width:13px;height:13px;border:1px solid #f6d4c4;
+  border-radius:4px; transform:rotate(-8deg);box-shadow:inset 0 0 5px #ffcb9d2b;
+}
+.tone-lens:after {content:"";width:5px;height:5px;border-radius:50%;border:1px solid #f4ccb5;}
+.tone-cards {display:flex;gap:6px;margin:5px 0;}
+.tone-chip {
+  display:block;flex:1 1 0;min-width:0;padding:2px!important;overflow:hidden;position:relative;
+  color:#fff4eb;border:1px solid #b294a569!important;border-radius:7px!important;
+  background:#362938!important;text-align:left; transition:box-shadow .18s,border-color .18s,transform .18s;
+}
+.tone-chip canvas {display:block;width:100%;height:clamp(33px,4.1vh,54px);object-fit:cover;border-radius:4px;}
+.tone-chip:only-child canvas {object-fit:contain;background:linear-gradient(90deg,#392c37,#62505c,#392c37);}
+.tone-caption {display:flex;align-items:center;justify-content:space-between;gap:4px;color:#fff6ee;font-size:10px;line-height:1.3;padding:2px 4px 1px;white-space:nowrap;}
+.tone-caption b {font:500 10px/1.2 ui-monospace,Menlo,monospace;color:#f3d4bf;}
+.tone-chip[aria-pressed=true] {border-color:#f4cbaa!important;background:#624858!important;box-shadow:0 0 0 1px #f0bb8d44,0 1px 6px #f1bd9f27;}
+.tone-chip:hover,.tone-chip:focus-visible {border-color:#f6e5d3!important;transform:translateY(-1px);}
+.tone-actions {gap:4px;}
+.tone-action {min-height:21px;border:1px solid #cbaeb590!important;background:#f6e6e6!important;color:#4c3444!important;
+  border-radius:16px!important;padding:2px 9px!important;font:600 10px/1.3 system-ui;}
+.tone-action:hover,.tone-action:focus-visible {background:#fff5df!important;box-shadow:0 0 9px #ffecb82a;}
+.tone-finder {position:absolute;z-index:7;pointer-events:none;width:16.6667%;height:25%;border:1px dashed #fff5da;border-radius:3px;
+  box-shadow:0 0 0 1px #3826388c;animation:tone-find .35s ease-out;}
+@keyframes tone-find {from{opacity:0;transform:scale(1.09)}to{opacity:1;transform:scale(1)}}
+@media(min-width:741px) and (max-height:750px) {
+  #toneProof {padding:4px 7px;margin:2px 9px;}
+  .tone-cards {margin:3px 0;}
+  .tone-chip canvas {height:27px;}
+  .tone-header strong {font-size:11px;}
+}
+.companion-proofs {display:contents}
+@media(min-width:741px) {
+  .companion-proofs:has(#qualityReview[open]):has(#detailProof[open]) {
+    display:block;flex:0 1 auto;min-height:32px;max-height:34dvh;overflow-y:auto;scrollbar-width:thin
+  }
+}
+@media(min-width:741px) and (max-height:690px) {
+  .companion-proofs {display:block;flex:0 1 auto;max-height:34dvh;min-height:32px;overflow-y:auto;scrollbar-width:thin}
+}
+@media(max-width:740px) {
+  #assistantCard.companion {grid-template-rows:auto minmax(0,1fr) auto auto;}
+  .companion-proofs {display:block;min-height:0;max-height:clamp(60px,11.5dvh,102px);overflow-y:auto;scrollbar-width:thin}
+  body.chat-expanded .companion-proofs {max-height:22dvh}
+
+  #toneProof {display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:1px 4px;padding:3px 5px;margin:1px 6px;border-radius:6px;}
+  .tone-header {grid-column:1/-1;}
+  .tone-header strong,.tone-caption {font-size:9px;}
+  .tone-scale {font-size:8px;}
+  .tone-cards {gap:3px;margin:1px 0;}
+  .tone-chip {display:flex;align-items:center;border-radius:4px!important;padding:1px!important;}
+  .tone-chip canvas {width:27px;height:17px;object-fit:cover;}
+  .tone-caption {gap:3px;line-height:1;padding:1px 2px;}
+  .tone-caption b,.tone-scope {display:none;}
+  .tone-action {min-height:20px;padding:2px 5px!important;font-size:9px;}
+}
+
+@media(max-width:740px) and (max-height:720px) {
+  body:not(.chat-expanded) .workbench {grid-template-rows:minmax(0,1fr) clamp(238px,39dvh,265px)}
+  .companion-proofs {max-height:50px}
+
+  .desk #photoInsights {max-height:37px;overflow-y:auto}
+  .ref-panel.board-open .board-proofs figure {height:24px}
+}

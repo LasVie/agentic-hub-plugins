@@ -1,0 +1,12 @@
+name: lumalop
+display_name: 绒光修图 · LumaLop
+description: 在本机从多张参考照片提取光色，用 WorkSwarm 修图搭档协作，精修人像并导出成片。
+version: "1.0.0"
+runtime:
+  type: app
+metadata:
+  author: Cai Zhenze
+  tags: [摄影, 人像修图, 多图参考, 本地生成]
+  app:
+    requires_project: true
+    permissions: [ai]
