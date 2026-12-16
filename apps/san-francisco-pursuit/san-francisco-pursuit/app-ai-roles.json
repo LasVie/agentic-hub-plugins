@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "session_groups": [
+    {
+      "id": "district-voice",
+      "mode": "agent",
+      "session_description": "市民、司机、警员、守卫、装备商人和剧情人物共用一个会话。启用 WorkSwarm 后，输入的台词和游戏场景用于本轮作答。刷新页面复用运行中的会话，停止应用后清理。",
+      "roles": [
+        {"id": "district-voice", "name": "旧金山街区人物", "description": "回应玩家的即时对话，根据当前人物、区域、警戒级别和事件，选择有效的情报、态度或任务效果。"}
+      ]
+    },
+    {
+      "id": "watch-command",
+      "mode": "agent",
+      "session_description": "警务调度使用独立角色会话处理允许的搜索、增援和港防机关。刷新时复用运行中的会话，停止应用后清理。",
+      "roles": [
+        {"id": "watch-command", "name": "旧金山警务调度", "description": "按现场警戒和载具类别，从游戏给出的候选动作中选择应对并生成无线电播报。"}
+      ]
+    },
+    {
+      "id": "scene-director",
+      "mode": "agent",
+      "session_description": "街区导演与人物和警务调度分开。启用 WorkSwarm 后，导演按批次处理游戏事件。刷新页面复用已运行的会话，停止应用后清理。",
+      "roles": [
+        {"id": "scene-director", "name": "旧金山街区导演", "description": "根据近期游戏事件，在允许的补给标记、活动遭遇、任务提示和继续观察等选项中做出选择，并通过街区电台播报。"}
+      ]
+    }
+  ]
+}

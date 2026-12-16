@@ -1,0 +1,18 @@
+.stage[data-opening] #intro{visibility:hidden}
+.opening{position:absolute;inset:0;z-index:6;isolation:isolate;display:flex;align-items:end;justify-content:start;padding:0 clamp(26px,5.6vw,104px) clamp(42px,9vh,130px);background:linear-gradient(0deg,#0a1b2b 0%,#0a1b2bab 11%,transparent 51%),linear-gradient(90deg,#142b3c4d,transparent 66%);transition:opacity .29s ease}
+.opening::before,.opening::after{content:"";position:absolute;left:0;right:0;height:clamp(12px,3.5vh,40px);pointer-events:none;background:#091723;z-index:-1}
+.opening::before{top:0}
+.opening::after{bottom:0}
+.opening[data-ending="true"]{opacity:0;pointer-events:none}
+.opening-title{display:flex;gap:clamp(12px,2vw,30px);align-items:center;animation:opening-reveal .68s cubic-bezier(.2,.65,.25,1) .27s both;text-shadow:0 4px 14px #08151f}
+.opening-emblem{width:clamp(44px,7.2vw,94px);aspect-ratio:1;border:1px solid #f3d3ab85;border-radius:16%;box-shadow:0 7px 24px #081722cc}
+.opening-english{display:block;color:#dfb18e;font:700 clamp(9px,1.3vw,16px) ui-monospace,monospace;text-transform:uppercase;letter-spacing:.16em;margin:0 0 6px}
+.opening-name{display:block;color:#ffe9c6;font-weight:900;font-size:clamp(34px,7.25vw,108px);white-space:nowrap;line-height:1.01;text-shadow:0 4px #b98171,0 8px #152446,0 12px 20px #0b1820}
+.opening-copy{border-left:3px solid #fcbe7d;padding-left:clamp(9px,1.6vw,23px)}
+.opening-english{color:#ffd28f}
+.opening::before{border-bottom:1px solid #b4b3cf50;background:repeating-linear-gradient(90deg,#15213b 0 12px,#1c2b4a 12px 14px,#15213b 14px 17px)}
+.opening::after{border-top:1px solid #b4b3cf50}
+.opening-skip{position:absolute;top:calc(clamp(12px,3.5vh,40px) + 14px);right:clamp(13px,3vw,58px);padding:7px 14px;background:#142b38e8;border:1px solid #a1bcca86;color:#f9e5c4;font-weight:650;box-shadow:0 3px 16px #0d1f2bb5}
+.opening[data-still],.opening[data-still] .opening-title{animation:none;transition:none}
+@keyframes opening-reveal{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.opening,.opening-title{animation:none;transition:none}}

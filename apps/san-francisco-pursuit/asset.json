@@ -1,0 +1,10 @@
+{
+  "name": "san-francisco-pursuit",
+  "type": "app",
+  "version": "1.0.0",
+  "display_name": "旧金山追缉 · San Francisco Pursuit",
+  "asset_id": "repo:app:san-francisco-pursuit",
+  "candidate_id": "Not Applicable",
+  "task_id": "AH-20261210-rustbay-pursuit",
+  "author": "Cai Zhenze"
+}

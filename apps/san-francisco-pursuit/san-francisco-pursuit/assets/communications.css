@@ -1,0 +1,89 @@
+/* One stacked lane owns captions and notices so their heights cannot collide. */
+.flight-deck{position:absolute;inset:0 0 auto;z-index:3;pointer-events:none}
+.flight-deck .bar{position:relative}
+.airspace{margin:0 auto;width:min(690px,calc(100vw - 400px));display:grid;gap:8px}
+.stage:not([data-playing]) .airspace{visibility:hidden}
+.broadcast{--transmission:#ebbb81;position:relative;min-width:0;overflow:hidden;
+  padding:12px 16px 13px;border:1px solid #91b3c57a;border-left:3px solid var(--transmission);
+  background:linear-gradient(128deg,#203853f8,#13253ff7 58%,#102238fc);border-radius:5px;
+  box-shadow:0 4px #0e1b34,0 18px 36px #081329a8,inset 0 1px #ccdcff25}
+.broadcast[data-mode="WorkSwarm"],.conversation[data-mode="WorkSwarm"]{--transmission:#8af5d4}
+.broadcast[data-pending="true"],.conversation[data-mode="连接中"]{--transmission:#9cccff}
+.broadcast-head{display:flex;align-items:center;gap:9px;color:var(--transmission)}
+.broadcast-head strong{flex:1;min-width:0;color:#fff0d1;font-size:clamp(14px,1.45vw,21px);line-height:1.15;letter-spacing:.025em}
+.broadcast-head small,.person-header span{color:var(--transmission);font:700 10px ui-monospace,monospace;
+  background:#101d32;border:1px solid #8da8b448;padding:3px 6px;white-space:nowrap}
+.broadcast-head button{pointer-events:auto;padding:3px 8px;font-size:11px;white-space:nowrap}
+.broadcast-tower{width:28px;height:28px;display:grid;place-items:center;position:relative;flex:none;
+  border:1px solid #8bbeb575;border-radius:4px;background:#172c49;box-shadow:inset 0 0 11px #77e4be36}
+.broadcast-tower i{position:absolute;width:5px;height:5px;border:1px solid var(--transmission);transform:rotate(45deg)}
+.broadcast-tower i:nth-child(2){width:11px;height:11px;opacity:.75}
+.broadcast-tower i:nth-child(3){width:17px;height:17px;opacity:.38}
+.broadcast-signal{display:flex;align-items:center;gap:10px;padding:2px 8px;margin-top:7px;min-height:25px;
+  border-block:1px solid #86aabe4f;background:#0c1d357d}
+.broadcast-signal small{color:var(--transmission);font:700 10px ui-monospace,monospace;text-align:right}
+.broadcast p{margin:8px 0 0;line-height:1.45;min-height:22px;color:#e5edea;font-size:clamp(13px,1.2vw,17px);
+  overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.broadcast-wave{display:flex;align-items:center;justify-content:space-between;gap:2px;flex:1;max-width:450px;height:19px;overflow:hidden}
+.broadcast-wave i,.person-voice i{display:block;width:clamp(2px,.38vw,5px);height:15px;
+  transform:scaleY(.18);background:var(--transmission);opacity:.62;box-shadow:0 0 7px color-mix(in srgb,var(--transmission),transparent 64%)}
+.broadcast-wave i:nth-child(2n){height:9px}.broadcast-wave i:nth-child(3n){height:19px;animation-delay:-.38s}
+.broadcast-wave i:nth-child(4n){animation-delay:-.58s}.broadcast-wave i:nth-child(5n){animation-delay:-.82s}
+.broadcast[data-pending="true"] .broadcast-wave i,.broadcast[data-speaking="true"] .broadcast-wave i,
+.conversation[data-speaking="true"] .person-voice i,.radio[data-speaking="true"] .signal i{animation:sfp-wave .62s ease-in-out infinite alternate}
+.broadcast[data-pending="true"]::after,.broadcast[data-speaking="true"]::after{content:"";position:absolute;
+  inset:auto 0 0;height:2px;background:linear-gradient(90deg,transparent,var(--transmission),transparent);
+  animation:sfp-scan 1.65s ease-in-out infinite;pointer-events:none}
+.broadcast[data-speaking="true"] .broadcast-tower{box-shadow:0 0 14px color-mix(in srgb,var(--transmission),transparent 48%)}
+.airspace .toasts{position:static;transform:none;width:100%;display:flex;justify-content:center;gap:5px;min-width:0}
+.airspace .toast{margin:0;flex:0 1 auto;padding:3px 7px;line-height:1.25;min-width:0;overflow-wrap:anywhere}
+.conversation{--transmission:#ffce91;display:grid;grid-template-columns:106px 1fr;gap:12px;
+  width:min(630px,87vw);padding:13px;align-items:start;background:linear-gradient(135deg,#1e3650,#13243d);
+  border:1px solid #94b6b583;border-left:3px solid var(--transmission);box-shadow:0 5px #101b2e,0 15px 45px #0a152dd9}
+.person-portrait{width:106px;aspect-ratio:1;image-rendering:pixelated;border:1px solid #92b3b364;box-shadow:inset 0 0 14px #101e30}
+.person-header{display:flex;align-items:center;gap:5px}
+.person-header .person-voice{display:flex;gap:3px;height:18px;align-items:center;border:0;background:none}
+.person-header button{margin-left:auto;padding:1px 6px;font-size:16px}
+.person-interaction h2{margin:2px 0;font-size:19px;color:#ffe4be}
+#person-context{font-size:10px;margin:0 0 4px;color:#a9bfd0}
+#person-message{min-height:32px;margin:5px 0 8px;color:#e3f7eb;font-size:13px;padding:6px 9px;background:#101f36;
+  border-left:2px solid var(--transmission);max-height:95px;overflow:auto;overflow-wrap:anywhere}
+.conversation[data-mode="连接中"] #person-message{box-shadow:inset 0 0 15px #537ebf60;animation:sfp-signal 1.5s ease-in-out infinite alternate}
+#person-form{display:flex;gap:6px;margin-top:6px}
+#person-form input{min-width:0;flex:1;padding:6px 8px;border:1px solid #88a7b36e;border-radius:3px;color:#fff4dc;background:#111c31}
+#person-form button{padding:4px 9px}
+.conversation[data-line="0"] #person-message,.broadcast[data-line="0"] #broadcast-text{animation:sfp-reveal-left .28s ease-out}
+.conversation[data-line="1"] #person-message,.broadcast[data-line="1"] #broadcast-text{animation:sfp-reveal-right .28s ease-out}
+.power-hud{display:flex;justify-content:space-between;gap:6px;margin-top:7px;color:#adf9dd;font-size:10px;
+  padding:5px 6px;border:1px solid #79bfa78a;background:#16323b}
+.audio-mixer{border:1px solid #8aabb56b;background:#102337;padding:7px 10px 9px;margin:3px 0}
+.audio-mixer legend{padding:0 4px;color:#f0d1a4;font-weight:750}
+.audio-row{display:grid;grid-template-columns:6em minmax(60px,1fr) 3.25em max-content;
+  gap:8px;align-items:center;padding:3px 0;font-size:12px}
+.audio-row input[type="range"]{width:100%}.audio-row output{font-variant-numeric:tabular-nums;text-align:right}
+.settings .audio-mute{gap:4px;color:#afc7d2}
+.settings .director-setting{justify-content:space-between;padding:5px 8px;background:#142943;border:1px solid #8aabb557}
+.director-setting select{background:#101f34;color:#f4e6ce;border:1px solid #8aabb56b;padding:3px 6px}
+.gear-tabs{display:flex;gap:7px;margin-bottom:9px}
+.gear-tabs button[aria-pressed="true"]{border-color:#a9e6ca;color:#d3f6ed;background:#2e505d}
+.gear-ledger,.gear-result{color:#c4ddd8;margin-bottom:6px}
+.gear-rack{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.gear-card{display:flex;flex-direction:column;padding:6px;border:1px solid color-mix(in srgb,var(--gear-tone),transparent 58%);
+  background:#14293e;min-width:0}
+.gear-art{display:block;width:100%;image-rendering:pixelated;background:#132640}
+.gear-kind{color:var(--gear-tone);font-size:10px;margin-top:5px}
+.gear-card h3{font-size:13px;margin:2px 0;color:#ffe3ba}
+.gear-card p{font-size:11px}
+.gear-action{margin-top:auto;font-size:11px;padding:5px}
+@keyframes sfp-wave{from{transform:scaleY(.22);opacity:.54}to{transform:scaleY(1);opacity:1}}
+@keyframes sfp-scan{0%{transform:scaleX(.04)}70%{transform:scaleX(1)}100%{transform:scaleX(1);opacity:0}}
+@keyframes sfp-reveal-left{from{clip-path:inset(0 45% 0 0);opacity:.48;transform:translateY(3px)}to{clip-path:inset(0);opacity:1}}
+@keyframes sfp-reveal-right{from{clip-path:inset(0 42% 0 0);opacity:.46;transform:translateY(3px)}to{clip-path:inset(0);opacity:1}}
+@keyframes sfp-signal{from{opacity:.68}to{opacity:1}}
+@media(max-width:920px){.airspace{margin-left:22px;width:min(690px,calc(100vw - 224px))}}
+@media(max-width:760px){.airspace{margin-left:10px;width:calc(100vw - 158px)}.broadcast{padding:8px 10px}.conversation{bottom:100px;grid-template-columns:62px 1fr}
+  .person-portrait{width:62px}.gear-rack{grid-template-columns:1fr}.gear-art{width:124px}}
+@media(max-width:620px){.airspace{width:calc(100vw - 20px)}.overview{top:auto;bottom:159px;width:112px}
+  .broadcast-head button{padding:2px 4px}.broadcast p{-webkit-line-clamp:2}.airspace .toast{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.broadcast *,.conversation *,.broadcast::after{animation:none!important}}
+.broadcast[data-reduced="true"] *,.conversation[data-reduced="true"] *,.broadcast[data-reduced="true"]::after{animation:none!important}

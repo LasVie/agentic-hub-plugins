@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+test-packages/
+san-francisco-pursuit/data/
+san-francisco-pursuit/app.log
+san-francisco-pursuit/scripts/start.sh
+san-francisco-pursuit/scripts/stop.sh

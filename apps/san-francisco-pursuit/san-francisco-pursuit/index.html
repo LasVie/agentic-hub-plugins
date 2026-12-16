@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="application-name" content="旧金山追缉 · San Francisco Pursuit">
+  <meta name="application-version" content="1.0.0">
+  <meta name="description" content="在像素风的旧金山驾驶、漂移和飞行，体验动力装备、街区导演、人物互动与六星追缉。">
+  <meta name="theme-color" content="#111e28">
+  <link rel="icon" href="./assets/app-icon.png" type="image/png">
+  <link rel="stylesheet" href="./assets/app.css">
+  <link rel="stylesheet" href="./assets/armory.css">
+  <link rel="stylesheet" href="./assets/intro.css">
+  <link rel="stylesheet" href="./assets/communications.css">
+  <title>旧金山追缉 · San Francisco Pursuit</title>
+</head>
+<body>
+  <main id="stage" class="stage">
+    <canvas id="world" aria-label="旧金山城市地图" tabindex="0"></canvas>
+    <div class="scrim" aria-hidden="true"></div>
+    <div class="flight-deck">
+      <header class="bar">
+        <div class="brand">
+          <img src="./assets/app-icon.png" alt="" width="37" height="37">
+          <div><strong>旧金山追缉</strong><small id="area">旧金山</small></div>
+        </div>
+        <div id="tracker" class="tracker" aria-label="通缉等级" role="status">
+          <div id="stars" class="stars" aria-hidden="true">
+            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+          </div>
+          <span id="phase" class="phase">自由活动</span>
+        </div>
+        <nav class="toolbar" aria-label="游戏操作">
+          <button type="button" id="map-open"><span>地图</span><kbd>M</kbd></button>
+          <button type="button" id="jobs-open"><span>任务</span><kbd>J</kbd></button>
+          <button type="button" id="opts-open"><span>设置</span><kbd>Esc</kbd></button>
+        </nav>
+      </header>
+      <div class="airspace">
+        <section class="broadcast" id="broadcast" data-mode="本地" aria-label="城市导演电台">
+          <div class="broadcast-head">
+            <span class="broadcast-tower" aria-hidden="true"><i></i><i></i><i></i></span>
+            <strong id="broadcast-title">旧金山街区导演</strong>
+            <small id="broadcast-origin">本地</small>
+            <button type="button" id="broadcast-settings" aria-label="电台设置">电台设置</button>
+          </div>
+          <div class="broadcast-signal">
+            <span class="broadcast-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+            <small id="broadcast-state" role="status">等待开场</small>
+          </div>
+          <p id="broadcast-text" aria-live="polite">电台正在等待开场。</p>
+        </section>
+        <div id="toasts" class="toasts" aria-live="polite"></div>
+      </div>
+    </div>
+    <aside class="overview" aria-label="城市导航">
+      <div class="mini-label"><span id="mini-title">旧金山</span><span class="north">北 ↑</span></div>
+      <canvas id="minimap" width="344" height="212" aria-label="小地图"></canvas>
+    </aside>
+    <section class="status" aria-label="玩家状态">
+      <div class="readout">
+        <div class="readout-title"><span class="readout-label" id="health-title">生命</span><strong id="health-value">100</strong></div>
+        <div class="meter" aria-hidden="true"><div id="hp-bar"></div></div>
+        <div class="equipment-hud">
+          <button id="equipment-open" type="button" aria-label="打开武器装备">
+            <span id="weapon">拳击</span><kbd>K</kbd>
+          </button>
+          <div class="equipment-readout" id="equipment-readout">
+            <span id="ammo" aria-label="当前弹药">近身</span><span id="balance">¥ 0</span>
+          </div>
+          <div class="equipment-meter" id="equipment-meter" aria-hidden="true" hidden><span></span></div>
+        </div>
+        <div class="power-hud" id="power-hud" hidden><span id="power-name"></span><strong id="power-value"></strong></div>
+      </div>
+      <div class="vehicle-panel" id="vehicle-panel" hidden>
+        <div><span id="vehicle-name">车辆</span><strong id="vehicle-speed">0</strong></div>
+        <p id="vehicle-note"></p>
+      </div>
+    </section>
+    <div id="prompt" class="prompt" hidden><kbd>E</kbd><span id="prompt-text"></span></div>
+    <aside class="right-bottom">
+      <section id="objective" class="objective" aria-label="当前目标">
+        <span id="mission-title" class="objective-title">自由活动</span>
+        <strong id="mission-goal">车房附近可购买装备或接取任务。</strong>
+        <small id="mission-progress"></small>
+      </section>
+      <section id="radio" class="radio" aria-live="polite" aria-label="电台和对话">
+        <div class="radio-top"><span class="signal" aria-hidden="true"><i></i><i></i><i></i><i></i></span><strong id="radio-title">港口电台</strong><span id="radio-mode">本地</span></div>
+        <p id="radio-text">旧金山街区开放通行。靠近人物时可以交谈。</p>
+      </section>
+    </aside>
+
+    <section id="intro" class="intro" aria-label="开始菜单">
+      <div class="intro-panel">
+        <img src="./assets/app-icon.png" alt="" width="72" height="72">
+        <span class="english" lang="en">San Francisco Pursuit</span>
+        <h1>旧金山追缉</h1>
+        <p>驶过市场街和金门大桥。穿戴动力甲深入异常区，或驾驶飞行载具闯入断波要塞。</p>
+        <div class="intro-actions">
+          <button id="start-ai" type="button" class="primary">开启 AI 并进入 <span aria-hidden="true">→</span></button>
+          <button id="start" type="button">本地游玩</button>
+          <button id="start-controls" type="button">查看操作</button>
+        </div>
+        <small>v1.0.0 · 单人沙盒</small>
+      </div>
+    </section>
+
+    <dialog id="modal" aria-labelledby="modal-title"><div class="dialog-top"><h2 id="modal-title"></h2><button type="button" id="modal-close" aria-label="关闭">×</button></div><div id="modal-body"></div></dialog>
+    <section id="conversation" class="conversation" aria-label="街区人物对话" hidden>
+      <canvas id="person-portrait" class="person-portrait" width="48" height="48" aria-hidden="true"></canvas>
+      <div class="person-interaction">
+        <div class="person-header"><span id="person-rank"></span><span id="person-source">在场</span><span class="person-voice" aria-hidden="true"><i></i><i></i><i></i><i></i></span><button type="button" id="person-close" aria-label="结束对话">×</button></div>
+        <h2 id="person-name"></h2>
+        <p id="person-context"></p>
+        <p id="person-message" aria-live="polite"></p>
+        <div class="choices" id="person-choices" aria-label="选择回应"></div>
+        <form id="person-form" autocomplete="off">
+          <input id="person-input" maxlength="180" aria-label="写一句对话" placeholder="说点什么…" required>
+          <button id="person-send" type="submit">发送 ↗</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="./assets/game.mjs"></script>
+</body>
+</html>
