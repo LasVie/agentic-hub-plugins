@@ -1,0 +1,12 @@
+name: san-francisco-pursuit
+version: "1.0.0"
+display_name: 旧金山追缉 · San Francisco Pursuit
+description: 在像素风的旧金山驾驶、漂移和飞行，体验动力装备、街区导演、人物互动与六星追缉。
+runtime:
+  type: app
+metadata:
+  author: Cai Zhenze
+  tags: [街机动作, 开放世界, 驾驶, 飞行, 动力装备]
+  app:
+    requires_project: true
+    permissions: [ai]

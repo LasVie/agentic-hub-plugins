@@ -1,0 +1,79 @@
+{
+  "mode": "native",
+  "permission_status": "not_applicable",
+  "name": "san-francisco-pursuit",
+  "version": "1.0.0",
+  "sources": [],
+  "reviewed_interfaces": [
+    {
+      "url": "https://github.com/openJiuwen-ai/jiuwenswarm",
+      "version": "v0.2.10",
+      "reused_paths": []
+    },
+    {
+      "url": "https://github.com/openJiuwen-ai/skillhub",
+      "commit": "a74bed0b35f9e00fa7f87737702b122b36b17dd5",
+      "reused_paths": []
+    }
+  ],
+  "license_evidence": [],
+  "current_art_and_geography": {
+    "implementation": "Original top-down pixel art, landmarks, districts and street geometry",
+    "reference_only": [
+      "https://soulknight.chillyroom.com/et?activeIndex=0",
+      "https://store.steampowered.com/app/311690/Enter_the_Gungeon/",
+      "https://generalplan.sfplanning.org/Market_Octavia.htm",
+      "https://sfrecpark.org/facilities/facility/details/Coit-Tower-290/",
+      "https://www.goldengate.org/bridge/history-research/statistics-data/design-construction-stats/"
+    ],
+    "excluded_survey_sources": {
+      "roads": {
+        "url": "https://data.sf.gov/d/3psu-pn9h",
+        "license": "PDDL-1.0"
+      },
+      "right-of-way": {
+        "url": "https://data.sf.gov/d/h8n7-e4ns",
+        "license": "PDDL-1.0"
+      },
+      "nodes": {
+        "url": "https://data.sf.gov/d/gmfx-8h6i",
+        "license": "PDDL-1.0"
+      },
+      "buildings": {
+        "url": "https://data.sf.gov/d/ynuv-fyni",
+        "license": "PDDL-1.0"
+      },
+      "land-use": {
+        "url": "https://data.sf.gov/d/c5ge-t6pj",
+        "license": "CC0-1.0"
+      },
+      "shoreline": {
+        "url": "https://data.sf.gov/d/e2st-aufe",
+        "license": "PDDL-1.0"
+      },
+      "osm": {
+        "url": "https://www.openstreetmap.org/copyright",
+        "license": "ODbL-1.0"
+      }
+    }
+  },
+  "external_speech": {
+    "redistributed": false,
+    "engine": {
+      "url": "https://github.com/k2-fsa/sherpa-onnx/blob/v2.0.4/LICENSE",
+      "packages": [
+        "sherpa-onnx==2.0.4",
+        "sherpa-onnx-core==2.0.4"
+      ],
+      "license": "Apache-2.0"
+    },
+    "model": {
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh",
+      "license": "Apache-2.0",
+      "archive": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kokoro-int8-multi-lang-v1_1.tar.bz2",
+      "sha256": "259c9c8bc906d6078e4e0570421885dabb68b539c2f970fcbb890a58eeaf3e9c"
+    },
+    "voices": "https://k2-fsa.github.io/sherpa/onnx/tts/all/Chinese-English/kokoro-multi-lang-v1_1.html",
+    "system_fallback": "https://www.apple.com/legal/sla/docs/macOSTahoe.pdf#page=3"
+  }
+}
