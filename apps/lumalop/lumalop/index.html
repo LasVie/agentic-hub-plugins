@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>绒光修图 · LumaLop</title>
+    <meta name="application-name" content="绒光修图 · LumaLop" />
+    <meta name="application-version" content="1.0.0" />
+    <meta
+      name="description"
+      content="在本机融合参考照片的光色，逐层精修人像，导出你的成片。"
+    />
+    <link rel="icon" type="image/png" href="assets/app-icon.png" />
+    <link rel="stylesheet" href="studio.css" />
+    <link rel="stylesheet" href="atelier.css" />
+    <link rel="stylesheet" href="insights.css" />
+    <link rel="stylesheet" href="light-table.css" />
+    <link rel="stylesheet" href="inspector.css" />
+    <link rel="stylesheet" href="tone-proof.css" />
+    <link rel="stylesheet" href="photographic-notes.css" />
+  </head>
+  <body>
+    <svg id="analysisTrace" aria-hidden="true" hidden>
+      <path id="analysisTrack"></path>
+      <path id="analysisPulse"></path>
+    </svg>
+    <div id="intro" hidden>
+      <div class="intro-orbits" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="intro-portrait" data-animal="rabbit" aria-hidden="true"></div>
+      <div class="intro-signature"><strong>绒光修图</strong><i>LumaLop</i></div>
+      <button id="skipintro" type="button">跳过开场</button>
+    </div>
+    <header class="topbar">
+      <div class="brand">
+        <img src="assets/app-icon.png" alt="" /><strong>绒光修图</strong
+        ><i>LumaLop</i>
+      </div>
+      <span class="top-sep"></span>
+      <div class="project-title" id="projectTitle">花影人像 · 示例</div>
+      <div class="top-actions">
+        <button data-action="prefs" title="偏好设置" aria-label="偏好设置"><i data-icon="settings"></i></button>
+        <button data-action="openproject" title="打开保存的项目">
+          <i data-icon="folder"></i><span>打开项目</span></button
+        ><button data-action="save" title="保存可继续编辑的项目">
+          <i data-icon="save"></i><span>保存</span></button
+        ><button class="primary" data-action="export">
+          <i data-icon="export"></i>导出成片
+        </button>
+      </div>
+    </header>
+    <div class="workbench">
+      <main class="desk">
+        <div class="desk-title">
+          <div>
+            <div class="section-label">
+              <span class="pinkline"></span>
+              <span id="photoKind">本机示例项目</span>
+            </div>
+            <h1>人像工作台</h1><span class="desk-cat" data-animal="cat" aria-hidden="true"></span>
+          </div>
+          <div class="undo">
+            <button
+              id="undo"
+              data-action="undo"
+              aria-label="撤销"
+              title="撤销 ⌘Z"
+            >
+              <i data-icon="undo"></i></button
+            ><button
+              id="redo"
+              data-action="redo"
+              aria-label="重做"
+              title="重做 ⇧⌘Z"
+            >
+              <i data-icon="redo"></i>
+            </button>
+          </div>
+        </div>
+        <section class="canvas-card" aria-label="原片与编辑预览">
+          <div class="canvas-toolbar">
+            <button type="button" class="source-picker" data-action="import" title="导入或更换原片" aria-label="导入或更换原片">
+              <i data-icon="photo"></i><span>原片</span><b id="fileName">花影人像</b><i data-icon="plus"></i>
+            </button>
+            <div class="canvas-views">
+              <button id="photoNotesToggle" type="button" aria-pressed="true" aria-controls="photoNotes" title="显示或隐藏摄影标注"><i data-icon="spark"></i><span>摄影标注</span></button>
+              <button data-action="compare" id="compare" aria-pressed="false">
+                <i data-icon="compare"></i>前后对比</button
+              ><button data-action="fit" id="zoom" title="切换原大/适应">
+                <i data-icon="zoom"></i><span>适应</span>
+              </button>
+            </div>
+          </div>
+          <div class="viewfinder" id="viewfinder">
+          <div id="stage" class="stage">
+            <div id="sheet">
+              <canvas id="preview" aria-label="已编辑照片"></canvas
+              ><canvas id="before" aria-label="原始照片"></canvas
+              ><canvas id="overlay" aria-label="画笔和区域标记"></canvas
+              ><span id="divider"></span><span id="regionCue" class="region-cue" aria-hidden="true" hidden></span>
+            </div>
+            <div id="stageEmpty" hidden>
+              <i data-icon="photo"></i>
+              <h2>把第一张照片拖到这里</h2>
+              <p>从一张原片开始，参考照片随时可加。</p>
+              <button class="primary" data-action="import">选择本地照片</button
+              ><button data-action="demo">打开花影示例</button>
+            </div>
+            <input
+              id="split"
+              type="range"
+              min="0"
+              max="100"
+              value="50"
+              aria-label="前后对比分隔位置"
+              hidden
+            />
+          </div>
+          <aside id="referenceMonitor" class="reference-monitor" aria-label="参考照片并看" hidden>
+            <div class="monitor-caption"><label for="referenceChoice">参考照片</label><select id="referenceChoice" aria-label="选择并看的参考照片"></select><button id="closeReference" type="button" aria-label="关闭参考并看"><i data-icon="close"></i></button></div>
+            <img id="referenceImage" alt="" />
+            <div class="monitor-readout"><span>全图采样均值 · sRGB</span><output id="referenceValues"></output><button id="compareMeter" type="button">搭档对照明暗</button></div>
+          </aside>
+          </div>
+          <section id="photoNoteDetail" aria-label="摄影标注对照" hidden></section>
+          <div class="canvas-meta">
+            <span
+              ><span class="live-dot"></span
+              ><span id="dim">本机画布</span></span
+            ><span id="currentRGB" hidden></span><span id="viewStatus">成片预览</span>
+          </div>
+        </section>
+        <button hidden class="mobile-insight" data-action="togglepanel">
+          <img src="assets/rabbit.png" alt="" /><span id="mobileInsight"
+            >绒光搭档</span
+          ><i data-icon="right"></i>
+        </button>
+        <section class="ref-panel" id="refPanel">
+          <header>
+            <h2><button id="referenceBoardButton" type="button" data-action="referenceboard" aria-expanded="false" aria-controls="refWorkspace" title="展开或收起参考分工"><span class="film-rabbit" aria-hidden="true"><i></i></span>灵感参考板 <span aria-hidden="true">⌄</span></button></h2>
+            <div class="board-header-actions">
+              <button type="button" class="text-btn" data-action="sourceWithRefs" title="为另一张原片创建项目，沿用本板的参考照片、分工和权重" disabled><i data-icon="photo"></i>沿用参考换片</button>
+              <button id="referenceView" type="button" aria-pressed="false" aria-controls="referenceMonitor" disabled title="放大参考，与画布并排查看"><i data-icon="compare"></i><span>放大并看</span></button>
+              <button data-action="addref" class="text-btn">
+              <i data-icon="plus"></i>添加参考
+              </button>
+            </div>
+          </header>
+          <div id="refs" class="ref-list" aria-label="参考照片"></div>
+          <section id="refWorkspace" aria-label="参考分工与对照" hidden></section>
+        </section>
+        <section id="photoInsights" aria-label="影像分析与探索"></section>
+      </main>
+      <aside class="inspector" id="inspector" aria-label="编辑工具">
+        <div class="inspector-top">
+          <div><h2>调色与精修</h2></div>
+          <button data-action="togglepanel" title="收起或展开编辑面板" aria-label="收起或展开编辑面板">
+            <i data-icon="sliders"></i>
+          </button>
+        </div>
+        <div class="tabs" id="tabs" role="tablist" aria-label="编辑工具"></div>
+        <div class="tool-scroll" id="controls"></div>
+      </aside>
+      <aside class="companion" id="assistantCard" aria-label="绒光搭档">
+        <div id="assistantResize" role="separator" aria-label="调整搭档工作区宽度" tabindex="0" aria-orientation="vertical" aria-valuemin="290" aria-valuemax="640" aria-valuenow="360"></div>
+        <header class="companion-head">
+          <div class="atelier-sky" aria-hidden="true">
+            <i class="sky-orbit"></i><i class="sky-orbit orbit-small"></i>
+            <i class="gem gem-one"></i><i class="gem gem-two"></i><i class="gem gem-three"></i>
+            <i class="glint glint-one"></i><i class="glint glint-two"></i><i class="glint glint-three"></i>
+          </div>
+          <div class="assistant-id">
+            <div class="local-label"><span class="status-jewel"></span>本机摄影助理</div>
+            <h2>绒光搭档</h2>
+            <small id="aiStatus">本机图像分析</small>
+          </div>
+          <div class="rabbit-scene" data-animal="rabbit" aria-hidden="true"></div>
+          <button id="expandChat" class="expand-chat" type="button" title="展开搭档工作区" aria-label="展开搭档工作区" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m8 0h4v-4"/></svg></button>
+        </header>
+        <div class="chat-workspace">
+          <div class="thread-bar"><h3><i data-icon="message"></i>修图对话</h3><label class="inspiration-frequency">灵感<select id="inspirationRate" aria-label="空闲时的创作建议频率"><option value="90">偶尔</option><option value="45">活跃</option><option value="0">关闭</option></select></label><button class="companion-cta" data-action="auto"><i data-icon="spark"></i>融合参考光色</button></div>
+          <div class="conversation-scroll" tabindex="0" aria-label="对话与当前建议">
+            <div id="chatThread" role="log" aria-live="polite" aria-relevant="additions"></div>
+            <div class="current-insight">
+              <div id="aiMsg" role="status" aria-live="polite">载入照片后，可从光色与肤感开始。</div>
+              <div id="aiProposal"></div>
+            </div>
+          </div>
+          <section id="contactSheet" aria-label="当前照片的搭档试片" hidden>
+            <header><span class="film-rabbit" aria-hidden="true"><i></i></span><strong>搭档试片夹</strong><small>选择一张，请搭档试调</small></header>
+          </section>
+        </div>
+        <div class="companion-proofs" role="region" aria-label="成片复核与局部校样">
+        <section id="toneProof" aria-label="光阶试片台"></section>
+        <details id="detailProof" class="detail-proof" open>
+          <summary><span><i data-icon="zoom"></i>局部校样</span><small id="proofRegion">画面细节</small></summary>
+          <div class="detail-proofs">
+            <figure><canvas id="detailBefore" width="180" height="95" aria-label="原片取样细节"></canvas><figcaption>原片</figcaption></figure>
+            <figure><canvas id="detailAfter" width="180" height="95" aria-label="当前画面取样细节"></canvas><figcaption>当前预览</figcaption></figure>
+          </div>
+          <div class="sampling-actions"><span id="detailRGB">中心像素</span>
+            <button id="pickDetail" type="button" aria-pressed="false">在照片上取样</button></div>
+        </details>
+        </div>
+        <div class="composer-foot">
+          <div id="chatPrompts" class="prompt-chips" aria-label="建议指令">
+            <button type="button" data-prompt="分析这张照片的光线，并推荐一项能保留肤质的调整。"><i data-icon="sun"></i>看光线</button>
+            <button type="button" data-prompt="参考这组照片给我冷暖两种可比较的色调，保留原有肤色。"><i data-icon="palette"></i>找色调</button>
+            <button type="button" data-prompt="根据参考图推荐自然的唇色，保留我的脸型和皮肤纹理。"><i data-icon="drop"></i>试妆感</button>
+          </div>
+          <form id="chatForm" class="composer" aria-label="给绒光搭档的指令">
+            <label for="chatInput">编辑指令</label>
+            <textarea id="chatInput" name="instruction" rows="2" maxlength="360" placeholder="说说你想要的光线、妆感或氛围…" autocomplete="off"></textarea>
+            <div class="composer-actions">
+              <span class="local-privacy"><i data-icon="lock"></i>仅在本机处理</span>
+              <button id="chatRetry" type="button" hidden>重试</button>
+              <button id="chatCancel" type="button" hidden>取消请求</button>
+              <button id="chatSend" type="submit" aria-label="发送指令" title="发送指令"><span>发送</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 15 15.3 4.5m-8.8.2 9.2-.9-.9 9.3"/></svg></button>
+            </div>
+          </form>
+        </div>
+      </aside>
+    </div>
+    <footer class="statusbar">
+      <span><i data-icon="lock"></i>本地工作空间</span
+      ><span id="eventText" role="status">就绪</span>
+    </footer>
+    <button id="mobileTools" data-action="togglepanel">
+      <i data-icon="sliders"></i>编辑工具
+    </button>
+    <dialog id="dialog">
+      <form method="dialog" class="dialog-head">
+        <h2 id="dialogTitle"></h2>
+        <button aria-label="关闭" title="关闭">
+          <i data-icon="close"></i>
+        </button>
+      </form>
+      <div id="dialogBody"></div>
+    </dialog>
+    <input id="sourceInput" type="file" accept="image/*" hidden /><input
+      id="refInput"
+      type="file"
+      accept="image/*"
+      multiple
+      hidden
+    /><input id="sourceWithRefsInput" type="file" accept="image/*" hidden /><input id="projectInput" type="file" accept=".lumalop,.json" hidden />
+    <script src="icons.js" defer></script>
+    <script src="engine.js" defer></script>
+    <script src="document.js" defer></script>
+    <script src="studio.js" defer></script>
+    <script src="conversation.js" defer></script>
+    <script src="assistant.js" defer></script>
+    <script src="category-tools.js" defer></script>
+    <script src="tools-ui.js" defer></script>
+    <script src="insights.js" defer></script>
+    <script src="quality-review.js" defer></script>
+    <script src="light-table.js" defer></script>
+    <script src="tone-proof.js" defer></script>
+    <script src="photographic-notes.js" defer></script>
+    <script src="atelier-motion.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,52 @@
+/* The photograph keeps its own native proportions. Either shape of spare
+   surround becomes a small proofing rail when the photograph leaves room. */
+#stage[data-surround=sides],#stage[data-surround=horizontal] {
+  background:radial-gradient(ellipse at 50% 35%,#46404a,#302d35 78%);
+}
+#photoNotes {position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:2}
+#photoNotes[hidden],#photoNoteDetail[hidden],#photoPointList[hidden],.stage.picking-detail #photoNotes,.stage.painting #photoNotes,.stage.comparing #photoNotes {display:none}
+#photoNotes>svg {position:absolute;inset:0;width:100%;height:100%;overflow:hidden;filter:drop-shadow(0 1px 1px #21182690)}
+#photoNotes path {stroke:#ffe9daab;fill:none;stroke-width:1;vector-effect:non-scaling-stroke}
+#photoNotes circle {fill:#f4d4b4;stroke:#3f303e;stroke-width:1.2}
+#photoNotes path.on {stroke:#fff0c8;stroke-width:1.6;stroke-dasharray:9 4;animation:note-flow 3.6s linear infinite}
+#photoNotes.note-thinking path {stroke-dasharray:9 4;animation:note-flow .72s linear infinite}
+.role-in-flight #photoNotes .on {animation:note-flow .72s linear infinite}
+#photoNotes circle.on {fill:#ffecc7;stroke:#85475d;stroke-width:1.8}
+.photo-pin {box-sizing:border-box;position:absolute;left:0;top:0;width:var(--pin-w);height:var(--pin-h);padding:2px 5px 2px 8px;
+  display:grid;align-content:center;text-align:left;gap:0;overflow:hidden;pointer-events:auto;touch-action:manipulation;
+  font:10px/1.15 -apple-system,"PingFang SC",sans-serif;color:#fff5ed;background:linear-gradient(115deg,#332935ed,#63515be8);
+  border:1px solid #debead9c;border-radius:6px;box-shadow:0 2px 6px #1f172b2b;isolation:isolate;
+  transition:background-color .15s,border-color .15s,box-shadow .15s}
+.photo-pin b {font-size:10px;line-height:1.25;font-weight:600;white-space:nowrap;text-shadow:0 1px 2px #1d121d}
+.photo-pin small {color:#efdfd7;font:8px/1.18 ui-monospace,Menlo,monospace}
+.photo-pin>canvas {display:none}
+.photo-pin::before {content:"";position:absolute;top:4px;bottom:4px;width:2px;left:3px;background:var(--ink);border-radius:2px}
+.photo-pin:hover,.photo-pin:focus-visible,.photo-pin[aria-pressed=true] {color:#fff;border-color:#fff0cc;background:#4a3449;box-shadow:0 0 0 1px #aa7e8f,0 0 9px #ecd4ad80}
+.pins-plates .photo-pin {padding-top:25px}
+.pins-plates .photo-pin>canvas {display:block;position:absolute;inset:0 0 auto;width:100%;height:25px;object-fit:cover}
+.pins-plates .photo-pin::before {top:28px}
+.pins-small .photo-pin {padding:2px}
+.pins-small .photo-pin::before,.pins-small .photo-pin small {display:none}
+.pins-small .photo-pin b {text-align:center;font-size:9px}
+#photoPointList {width:44px;min-width:0;border:1px solid #927988;color:#f3e7e1;background:#483a48;border-radius:4px;font-size:10px}
+.canvas-card:has(#photoNoteDetail:not([hidden])) {grid-template-rows:31px minmax(0,1fr) auto 23px}
+#photoNoteDetail {display:flex;align-items:center;gap:5px;min-width:0;flex-wrap:wrap;background:linear-gradient(95deg,#fbf2eb,#f0e5ec);
+  border-top:1px solid #c6a9b4;color:#44333e;padding:4px 8px;font-size:10px;line-height:1.15}
+#photoNoteDetail select {max-width:100px;padding:2px;color:#4f3849;border:1px solid #ccbac4;background:#fff8f6;border-radius:4px;font-size:10px}
+.note-readings {display:flex;align-items:center;gap:5px}
+.note-reading {display:grid;grid-template-columns:12px auto;column-gap:3px;align-items:center}
+.note-reading i {grid-row:span 2;width:12px;height:16px;border:1px solid #0002;border-radius:4px}
+.note-reading small,.note-reference-status {font-size:9px;color:#6d5363}
+.note-reading b {font:9px/1.08 ui-monospace,Menlo,monospace}
+.note-role {margin-left:auto;padding:4px 8px;background:#634458;color:#fff4ec;border-radius:5px;font-size:10px}
+.note-close {padding:2px 4px;font-size:14px}
+#stage #split {z-index:3}
+@keyframes note-flow {to{stroke-dashoffset:-39}}
+@media(max-width:950px){#photoNoteDetail .note-reading b {display:none}#photoNoteDetail{gap:3px}}
+@media(max-width:740px){
+  .canvas-card:has(#photoNoteDetail:not([hidden])) {grid-template-rows:25px minmax(0,1fr) auto 18px}
+  #photoNotesToggle i {display:none}.canvas-views #photoNotesToggle {padding:2px 3px}
+  #photoPointList {width:36px}#photoNoteDetail{padding:2px 4px}#photoNoteDetail select{max-width:66px}
+}
+@media(prefers-reduced-motion:reduce){#photoNotes path.on,#photoNotes.note-thinking path,.role-in-flight #photoNotes .on{animation:none}}
+body.quiet-motion #photoNotes path {animation:none}

@@ -1,0 +1,97 @@
+{
+  "mode": "ported",
+  "permission_status": "verified",
+  "audit_file": "SOURCE_REVIEW.md",
+  "independent_spec": "NATIVE_DESIGN.md",
+  "sources": [
+    {
+      "url": "https://github.com/websocket-client/websocket-client",
+      "revision": "v1.8.0",
+      "license_expression": "Apache-2.0",
+      "license_evidence": [
+        {
+          "path": "licenses/websocket-client/LICENSE",
+          "sha256": "453e6a69427ed9ff92a03ef2d7b21ef1db41fdf56d62307a49ba85059f7a0c62"
+        }
+      ]
+    },
+    {
+      "url": "https://www.kaggle.com/models/google/arbitrary-image-stylization-v1/tfLite/256-fp16-prediction/1",
+      "revision": "256-fp16-prediction/1",
+      "license_expression": "Apache-2.0",
+      "license_evidence": [
+        {
+          "path": "licenses/magenta/LICENSE",
+          "sha256": "a778100806f278aa9d80fb7609414d26fae3d29c5e6afcc7bd8b852213061ca6"
+        }
+      ]
+    },
+    {
+      "url": "https://www.kaggle.com/models/google/arbitrary-image-stylization-v1/tfLite/256-fp16-transfer/1",
+      "revision": "256-fp16-transfer/1",
+      "license_expression": "Apache-2.0",
+      "license_evidence": [
+        {
+          "path": "licenses/magenta/LICENSE",
+          "sha256": "a778100806f278aa9d80fb7609414d26fae3d29c5e6afcc7bd8b852213061ca6"
+        }
+      ]
+    },
+    {
+      "url": "https://www.pexels.com/photo/8183927/",
+      "revision": "Pexels image 8183927",
+      "license_expression": "LicenseRef-Pexels",
+      "license_evidence": [
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "sha256": "40b3a422b0338490b2baa78c72cbf9564f26faf67eb74336c4f0fb76f26ae265"
+        }
+      ]
+    },
+    {
+      "url": "https://www.pexels.com/photo/30373229/",
+      "revision": "Pexels image 30373229",
+      "license_expression": "LicenseRef-Pexels",
+      "license_evidence": [
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "sha256": "40b3a422b0338490b2baa78c72cbf9564f26faf67eb74336c4f0fb76f26ae265"
+        }
+      ]
+    },
+    {
+      "url": "https://www.pexels.com/photo/29609552/",
+      "revision": "Pexels image 29609552",
+      "license_expression": "LicenseRef-Pexels",
+      "license_evidence": [
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "sha256": "40b3a422b0338490b2baa78c72cbf9564f26faf67eb74336c4f0fb76f26ae265"
+        }
+      ]
+    }
+  ],
+  "reused_paths": [
+    "scripts/vendor/websocket/__init__.py",
+    "scripts/vendor/websocket/_abnf.py",
+    "scripts/vendor/websocket/_app.py",
+    "scripts/vendor/websocket/_cookiejar.py",
+    "scripts/vendor/websocket/_core.py",
+    "scripts/vendor/websocket/_exceptions.py",
+    "scripts/vendor/websocket/_handshake.py",
+    "scripts/vendor/websocket/_http.py",
+    "scripts/vendor/websocket/_logging.py",
+    "scripts/vendor/websocket/_socket.py",
+    "scripts/vendor/websocket/_ssl_compat.py",
+    "scripts/vendor/websocket/_url.py",
+    "scripts/vendor/websocket/_utils.py",
+    "licenses/websocket-client/LICENSE",
+    "generative/prediction.tflite",
+    "generative/transfer.tflite",
+    "licenses/magenta/LICENSE",
+    "assets/flower-portrait.jpg",
+    "assets/afternoon.jpg",
+    "assets/blue-hour.jpg"
+  ],
+  "scope": "Original native App, with licensed third-party client, weights and sample photographs."
+}
